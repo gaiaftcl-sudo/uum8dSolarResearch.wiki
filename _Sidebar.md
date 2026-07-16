@@ -7,7 +7,7 @@
 - [Model shear — the finished discriminant](Eclipse-2026-Model-Shear)
 - [**Blind spots — five stories**](Eclipse-2026-Blind-Spots)
 - [Data archives](Eclipse-2026-Data-Archives)
-- [Game 3 architecture](Eclipse-2026-Game-3-Architecture)
+- [Substrate architecture](Eclipse-2026-Substrate-Architecture)
 - [Benchmark results (2024, sealed)](Eclipse-2026-Benchmark-Results)
 - [**Prediction registry (sealed 27 days ahead)**](Eclipse-2026-Prediction-Registry)
 - [**Success criteria — the shear game-changer**](Eclipse-2026-Success-Criteria)
