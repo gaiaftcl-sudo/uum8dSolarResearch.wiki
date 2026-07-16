@@ -15,3 +15,12 @@
 - [Operations runbook](Eclipse-2026-Operations-Runbook)
 
 *Data tables are generated from the substrate's ledger — the wiki IS the experiment.*
+
+## 🌊 Shear studies (open charters)
+
+- [**Program index — one method, many skies**](Shear-Studies-Index)
+- [02 · Launch ionospheric holes](Study-02-Launch-Ionospheric-Holes)
+- [03 · Solar-flare SIDs](Study-03-Solar-Flare-SIDs)
+- [04 · Tsunami vs storm surge](Study-04-Tsunami-vs-Storm-Surge)
+- [05 · Forbush decreases](Study-05-Forbush-Decreases)
+- [06 · Explosion vs earthquake](Study-06-Explosion-vs-Earthquake)
