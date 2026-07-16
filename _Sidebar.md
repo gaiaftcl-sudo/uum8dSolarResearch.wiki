@@ -10,6 +10,7 @@
 - [Substrate architecture](Eclipse-2026-Substrate-Architecture)
 - [Benchmark results (2024, sealed)](Eclipse-2026-Benchmark-Results)
 - [**Prediction registry (sealed 27 days ahead)**](Eclipse-2026-Prediction-Registry)
+- [**Satellite & aviation advisory**](Eclipse-2026-Satellite-Aviation-Advisory)
 - [**Success criteria — the shear game-changer**](Eclipse-2026-Success-Criteria)
 - [Operations runbook](Eclipse-2026-Operations-Runbook)
 
