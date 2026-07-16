@@ -5,6 +5,7 @@
 - [Science research](Eclipse-2026-Science-Research)
 - [Historical corpus](Eclipse-2026-Historical-Corpus)
 - [Model shear — the finished discriminant](Eclipse-2026-Model-Shear)
+- [**Blind spots — five stories**](Eclipse-2026-Blind-Spots)
 - [Data archives](Eclipse-2026-Data-Archives)
 - [Game 3 architecture](Eclipse-2026-Game-3-Architecture)
 - [Benchmark results (2024, sealed)](Eclipse-2026-Benchmark-Results)
