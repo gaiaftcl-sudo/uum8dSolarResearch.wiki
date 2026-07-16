@@ -9,6 +9,7 @@
 - [Game 3 architecture](Eclipse-2026-Game-3-Architecture)
 - [Benchmark results (2024, sealed)](Eclipse-2026-Benchmark-Results)
 - [**Prediction registry (sealed 27 days ahead)**](Eclipse-2026-Prediction-Registry)
+- [**Success criteria — the shear game-changer**](Eclipse-2026-Success-Criteria)
 - [Operations runbook](Eclipse-2026-Operations-Runbook)
 
 *Data tables are generated from the substrate's ledger — the wiki IS the experiment.*
