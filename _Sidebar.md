@@ -15,11 +15,11 @@
 
 ## 🌊 Shear studies
 
+- [**Readers’ guide**](Shear-Studies-Readers-Guide)
 - [**White paper**](Shear-Studies-White-Paper)
 - [**Program index**](Shear-Studies-Index)
+- [Study 07 — Results (Milky Way)](Study-07-SgrA-Milky-Way-Results)
+- [Study 07 — Charter](Study-07-SgrA-Milky-Way-Raw-Visibilities)
+- [Study 08 — Gaia BH1](Study-08-Gaia-BH1-Astrometric-Shear)
 - [Study 02 — Launch holes](Study-02-Launch-Ionospheric-Holes)
-- [Study 07 — Sgr A* Milky Way raw](Study-07-SgrA-Milky-Way-Raw-Visibilities)
-- [Study 07 — Results](Study-07-SgrA-Milky-Way-Results)
-- [Study 07 — Corpus](Study-07-SgrA-Milky-Way-Corpus)
-- [Study 07 — Registry](Study-07-SgrA-Milky-Way-Registry)
 
