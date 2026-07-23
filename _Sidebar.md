@@ -18,4 +18,7 @@
 - [**Program index**](Shear-Studies-Index)
 - [Study 02 — Launch holes](Study-02-Launch-Ionospheric-Holes)
 - [Study 07 — Sgr A* Milky Way raw](Study-07-SgrA-Milky-Way-Raw-Visibilities)
+- [Study 07 — Results](Study-07-SgrA-Milky-Way-Results)
+- [Study 07 — Corpus](Study-07-SgrA-Milky-Way-Corpus)
+- [Study 07 — Registry](Study-07-SgrA-Milky-Way-Registry)
 
