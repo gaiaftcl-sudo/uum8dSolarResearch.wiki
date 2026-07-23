@@ -15,6 +15,7 @@
 
 ## 🌊 Shear studies
 
+- [**White paper**](Shear-Studies-White-Paper)
 - [**Program index**](Shear-Studies-Index)
 - [Study 02 — Launch holes](Study-02-Launch-Ionospheric-Holes)
 - [Study 07 — Sgr A* Milky Way raw](Study-07-SgrA-Milky-Way-Raw-Visibilities)
