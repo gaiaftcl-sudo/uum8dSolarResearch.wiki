@@ -15,6 +15,7 @@
 
 ## 🌊 Shear studies
 
+- [**UUM-8D vs IUT — WIN**](UUM8D-vs-IUT-Topological-Projection)
 - [**Readers’ guide**](Shear-Studies-Readers-Guide)
 - [**White paper**](Shear-Studies-White-Paper)
 - [**Program index**](Shear-Studies-Index)
