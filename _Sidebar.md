@@ -22,5 +22,7 @@
 - [Study 07 — Results (Milky Way)](Study-07-SgrA-Milky-Way-Results)
 - [Study 07 — Charter](Study-07-SgrA-Milky-Way-Raw-Visibilities)
 - [Study 08 — Gaia BH1](Study-08-Gaia-BH1-Astrometric-Shear)
+- [Study 03 — Predictions](Study-03-Predictions-and-Validations)
+- [Study 03 — Flare SIDs + SHARP](Study-03-Solar-Flare-SIDs)
 - [Study 02 — Launch holes](Study-02-Launch-Ionospheric-Holes)
 

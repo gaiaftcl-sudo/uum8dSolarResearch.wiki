@@ -29,7 +29,7 @@ None of this geometry is left to the reader's almanac: the solar-declination and
 
 The eclipse program's obscuration track asked *where the shadow is now*. This study asks *where the Sun is up right now* — a computation of the same kind, run in reverse: flares step total electron content **up** across the whole instantaneous sunlit cap at once; eclipses carve it **down** inside a small traveling shadow.
 
-![Sunlit-cap forcing geometry with its GOES X-ray clock](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-03-forcing.svg)
+![Sunlit-cap forcing geometry with its GOES X-ray clock](images/study-03-forcing.svg)
 *The forcing and its clock: one GOES X-ray minute and one subsolar point fix the entire scoring geometry — sunlit cap, terminator band, night control.*
 
 ---
@@ -67,7 +67,7 @@ Every study in this program must name the thing that **mimics magnitude but not 
 2. **Confinement.** The flare response is physically confined to the sunlit hemisphere (χ < 90°) and ordered by cos χ; it is scored only at χ < 80°, per the zone table. Storm response is global — night and day — and organizes by magnetic latitude and local time, not solar zenith angle.
 3. **Shape.** A flare is an impulsive step-and-decay lasting roughly the flare duration up to ~3 h. A storm is a slow multi-hour ramp. And the radio-burst artifact does not produce a coherent SZA-ordered TEC step — it produces loss-of-lock and data gaps, a *negative-quality* signature. On any live 2026 event the VLF SuperSID witness (which never touches L-band) records the real D-region disturbance in parallel; the SuperSID network postdates the 2003 and 2006 fossils (deployment began ~2008), so the witness is prospective-only, and historical D-region corroboration, where used, must come from era-appropriate archives.
 
-![True flare shape versus storm and radio-burst adversary shapes](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-03-shear.svg)
+![True flare shape versus storm and radio-burst adversary shapes](images/study-03-shear.svg)
 *Same size on a ruler, different geometry: the flare steps with the X-ray clock inside the sunlit cap; the storm ramps for hours, day and night, with no X-ray clock; the radio burst leaves gaps, not a step.*
 
 The adversary matches the number. It cannot match the cone, the clock, and the cap at once.
@@ -168,7 +168,7 @@ Each criterion is decidable from the named public archives and the sealed intege
 3. **S3 — Threshold sealed before scoring.** The detection threshold equals the largest sunlit-band magnitude step on the cleaned negative windows (flare-exclusion zones discarded per the derivation plan), the night-side negative floor equals the largest |χ>100° band magnitude step| on the same cleaned windows, and the dropout threshold is derived from the same corpus; each is recorded as an exact integer with its derivation and frozen before any 2026 flare is scored. Any post-hoc adjustment voids the study.
 4. **S4 — Pre-registered live event.** The next qualifying ≥X1 disk-center flare passes both legs of the standing law: positive onset step in the first 5-min epoch at or after the peak minute, sunlit magnitude step ≥ the sealed threshold, SZA-ordered, night control silent. If either leg fails, the failure is published raw as the study's finding.
 
-![Animation of the discriminating shape: simultaneous sunlit step versus traveling storm ramp](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-03-shear.gif)
+![Animation of the discriminating shape: simultaneous sunlit step versus traveling storm ramp](images/study-03-shear.gif)
 *The discriminating shape in motion — every sunlit band steps in the same five-minute epoch, the night side stays silent, and the storm fails the clock twice.*
 
 ---
@@ -187,13 +187,53 @@ A sudden ionospheric disturbance is not an abstraction. The D-region electrons t
 
 ---
 
+## Layer B — SHARP integer crossing-count helicity (extends this study)
+
+Layer A (above) grades the **ionosphere after** the flare. Layer B grades **magnetic topology before** the flare — same GOES clock, same program recipe, not a new domain. Full prediction/validation IDs: [Study 03 — Predictions and validations](Study-03-Predictions-and-Validations).
+
+### Torsion ≠ linking (doctrine line)
+
+Affine **torsion** is local and continuous (\(T^\lambda{}_{\mu\nu}=\Gamma^\lambda{}_{\mu\nu}-\Gamma^\lambda{}_{\nu\mu}\)). **Linking number** is global and integer. Both express non-closure at different levels. This study does **not** say “torsion is our Jordan bond.” It says: our sealed invariant sits **where torsion sits in the affine hierarchy**, realized where physics already equates continuum non-closure with integer topology —
+
+1. **Dislocations** (Kondo 1952; Bilby–Bullough–Smith 1955; Kröner): torsion ↔ dislocation density; Burgers circuit → lattice (integer) Burgers vector; lines link in 3D.
+2. **Magnetic helicity** (Moffatt 1969; Berger & Field): \(H=\int\mathbf{A}\cdot\mathbf{B}\) **is** field-line linking; two tubes \(H=2\Phi_1\Phi_2\,\mathrm{Lk}\). Winding / pairwise-crossing forms on magnetograms are combinatorial.
+
+Einstein–Cartan torsion–spin coupling is **not** an experiment here (empirically inert at accessible densities). The Sun is the accessible analog.
+
+### Four-piece recipe (Layer B)
+
+| Piece | Instantiation |
+|---|---|
+| Clock | GOES flare onsets / class (same catalogs as Layer A) |
+| Raw archive | SDO/HMI **SHARP** via JSOC (~12 min/AR; public from 2010-05; early years alone ~2,071 ARs / ~1.5×10⁶ patches — REPORTED scale) |
+| Adversary | **Large-flux ARs that do not flare** — the field’s open problem; magnitude forgeable, topology the shear |
+| Integer seal | Signed field-line **crossing count** on rationalized coordinates — exact integer, not float ∫A·B |
+
+### Contribution
+
+Everyone’s helicity integral is a float (gauge- and model-sensitive). SHARP parameters are proxies. This layer freezes a **combinatorial crossing-count** and asks whether it separates flaring ARs from **flux-matched quiet** nulls better than the **SWAN-SF** community baseline — checkable by anyone with JSOC data.
+
+![Integer crossing helicity vs float ∫A·B; quiet big AR as adversary](images/study-03-sharp-helicity.svg)
+
+### Predictions / validations (summary)
+
+| Layer B | See |
+|---|---|
+| P-B1…P-B4 | Forecast skill on matched-magnitude nulls; byte-identical integers; SWAN-SF comparison |
+| V-B1…V-B5 | Corpus digests, freeze-before-test, adversary FP bound, baseline table, holdout |
+
+Status of Layer B moves only when its own corpus freezes — independent of Layer A’s TEC freeze.
+
+---
+
 ## Limits
 
-- **This is not a flare forecaster.** Nothing here predicts *when* a flare erupts — only what the ionosphere must do in the minutes after one, and what it must not do when there is none.
+- **Layer A is not a flare forecaster.** Nothing in Layer A predicts *when* a flare erupts — only what the ionosphere must do in the minutes after one, and what it must not do when there is none.
+- **Layer B is a methodological forecast shear**, not a claim of Einstein–Cartan detection.
 - **This is not a storm model.** Storms appear here only as the adversary. Their inner structure (SED plumes, penetration fields) is out of scope beyond "the detector stays silent."
 - **Cross-era classes are not commensurable.** GOES-R science fluxes run ~1.4× the pre-2020 SWPC-scaled values; thresholds are sealed per calibration era, and 2003-vs-2024 class comparisons are never made on a single scale.
 - **The measurement can die at the peak.** An extreme flare or radio burst may leave gaps instead of a step. Dropout-rate is a co-detection channel and the VLF witness stands by on live events, but a false negative from receiver blinding remains possible and would be recorded as such.
 - **A limb X-flare may legitimately under-shoot.** EUV center-to-limb attenuation means the 60° disk-position gate excludes some real flares from scoring — a narrower target set, accepted openly.
 - **The wait may be long.** SC25 is past its maximum interval; the standing law persists until the target arrives. It does not expire and it is not relaxed.
 
-**Status: OPEN — charter published, corpus not yet ingested. Nothing here is sealed until the corpus runs.**
+**Status: OPEN — charter published (Layer A TEC SID + Layer B SHARP integer helicity). Corpora not yet ingested. Thresholds not frozen. Predictions/validations spelled out in [Study-03-Predictions-and-Validations](Study-03-Predictions-and-Validations).**
