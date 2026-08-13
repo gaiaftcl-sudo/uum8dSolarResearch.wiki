@@ -10,7 +10,7 @@
 - [Benchmark results (2024, sealed)](Eclipse-2026-Benchmark-Results)
 - [**Prediction registry (sealed 27 days ahead)**](Eclipse-2026-Prediction-Registry)
 - [Operations runbook](Eclipse-2026-Operations-Runbook)
-- [**Autopsy — the first 27 days**](Eclipse-2026-Autopsy)
+- [**The first 27 days — full review**](Eclipse-2026-First-27-Days-Review)
 
 *Data tables are generated from the substrate's ledger — the wiki IS the experiment.*
 
