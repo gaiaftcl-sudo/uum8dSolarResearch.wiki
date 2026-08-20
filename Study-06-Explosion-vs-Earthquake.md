@@ -28,7 +28,7 @@ The forcing is a zero-free-parameter point track under a fixed catalog clock: **
 
 The three-dimensional picture: a single fixed point at the surface of the crust, an instant fixed by the catalog before any window is cut, and cones of compressional and shear energy expanding through known rock at known speeds toward fixed stations. Every window is cut before any waveform is opened. That is the whole track. Nothing is fitted by this program — the only fitted quantity, the catalog clock, is inherited from the agency and jitter-controlled on both classes.
 
-![Point-source forcing geometry: one epicenter at Punggye-ri, a 10-millisecond catalog clock, and the four-phase arrival ladder expanding toward stations MDJ and INCN](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-06-forcing.svg)
+![Point-source forcing geometry: one epicenter at Punggye-ri, a 10-millisecond catalog clock, and the four-phase arrival ladder expanding toward stations MDJ and INCN](images/study-06-forcing.svg)
 *One fixed point, one catalog clock, four wave speeds — every window is cut before any waveform is opened.*
 
 ---
@@ -68,7 +68,7 @@ And one event mimics both classes at once: the **2017-09-03T03:38:31.810Z ml 4.1
 
 **Why shape defeats it — the shear.** The shape test never asks "what is the scalar amplitude ratio of this waveform in isolation." It asks: *does energy sit confined inside the arrival ladder predicted from a FIXED catalog clock and a POINT depth-0 track?* An announced explosion has zero free parameters — clock fixed, epicenter known, depth 0, compressional-first everywhere — so integer energy must land inside the predicted Pn/Pg windows while the Sn/Lg windows stay starved. An earthquake's clock is fitted the same way (both classes' clocks are catalog products — which is why the jitter control runs on both sides), but it radiates shear with directivity (the Lg and Sn windows flood), and it sits at nonzero depth. A ripple-fired blast violates confinement **in time**: its source function is seconds long, so P-window energy leaks past the point-source window edge. The mimic can fake any single scalar; it cannot fake confinement to a point track it does not share. This is the same shear geometry that separated the superstorm from the eclipse in [Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear): magnitude copied, shape betrayed.
 
-![True forcing shape versus adversary shapes: the P-confined ladder-rider contrasted with the Lg-flooding shallow earthquake and the time-smeared ripple-fired blast](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-06-shear.svg)
+![True forcing shape versus adversary shapes: the P-confined ladder-rider contrasted with the Lg-flooding shallow earthquake and the time-smeared ripple-fired blast](images/study-06-shear.svg)
 *The mimic copies the magnitude; the ladder exposes the shape — flooded shear windows on one side, leaked P-window time on the other.*
 
 ---
@@ -222,7 +222,7 @@ The four items are not all gates. **S1 and S2 are gates** with sealed decision r
 - **S3 — Future event, pre-committed.** For the next event to enter ComCat within the standing-law radius whose `type` string is in the sealed qualifying list (`nuclear explosion`, `explosion` — catalog type is the entire trigger; no external notion of "announced" enters it; a future DPRK test is the anticipated case, and the quarry-blast fallback clause is removed, since no eventtype-labeled blast within the radius has been verified to exist), the sealed Form issues its verdict from the catalog clock and raw counts alone, with the Form's `sealed_at` timestamp — a required field; S3 is not live until it exists — preceding the event's origin time. Verdict published either way. There has been no DPRK test since 2017-09-03 and the event may never occur, so S3 carries a decidable standing check: an annual attestation, recorded raw, that the Form still re-verifies and that zero qualifying events entered ComCat that year.
 - **S4 — The contested holdout (published finding, not a gate).** The 2010-05-12 event is scored by the sealed Form — never trained on — using the Zhang & Wen 2015 origin time as its clock, transcribed as a verbatim numeric origin time into the Form's holdout field before scoring (the paper is REPORTED, not fetched; a citation is not a clock), waveform-fitted, hence jittered exactly like the earthquake-side clocks — and its integer verdict published, alongside the note that expert ground truth there is itself unresolved. Before scoring, usable waveforms at the sealed stations must be verified present in the FDSN archive; an Lg-1.44 event sits at or below the single-station noise floor at Δ ≈ 370 km, so `NO-SIGNAL` is decided by a sealed integer rule, not a judgment call: the verdict is `NO-SIGNAL` when the sealed STA/LTA detector fails to trigger inside both predicted windows, or when any miniSEED gap intersects either window — an incomplete window maps to `NO-SIGNAL`, never to a spuriously small sum — with its raw bucket values recorded, not renamed.
 
-![Animation of the discriminating shape: integer energy landing inside the predicted P window while the Sn and Lg windows stay starved, then an earthquake flooding those same windows](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-06-shear.gif)
+![Animation of the discriminating shape: integer energy landing inside the predicted P window while the Sn and Lg windows stay starved, then an earthquake flooding those same windows](images/study-06-shear.gif)
 *The discriminant in motion — confinement inside the predicted windows is the explosion's signature; flooding is the earthquake's.*
 
 ---
@@ -258,3 +258,7 @@ What this study is **not**:
 ---
 
 **Status: OPEN — charter published, corpus not yet ingested. Nothing here is sealed until the corpus runs.**
+
+---
+
+**Status: LAW FROZEN 2026-08-20T19:45:00Z — IC.MDJ historical 6/6 WIN + 3/3 adversary reject. See [Results](Study-06-Explosion-vs-Earthquake-Results).**

@@ -1,29 +1,32 @@
+## ⚡ Paradigm
+
+- [**Zero Float · Zero Shear**](Zero-Float-Zero-Shear-Paradigm)
+- [UUM-8D vs IUT — WIN](UUM8D-vs-IUT-Topological-Projection)
+- [Readers’ guide](Shear-Studies-Readers-Guide)
+- [White paper](Shear-Studies-White-Paper)
+- [Program index](Shear-Studies-Index)
+
+## ✅ Sealed results
+
+- [Study 07 — Milky Way Results](Study-07-SgrA-Milky-Way-Results)
+- [Study 06 — Explosion Results](Study-06-Explosion-vs-Earthquake-Results)
+- [Study 10 — Fermi / Dark Matter](Study-10-Fermi-Gamma-Shear-Dark-Matter)
+- [Study 04 — Tsunami (partial)](Study-04-Tsunami-vs-Storm-Surge-Results)
+
 ## ☀️🌑 Eclipse 2026
 
-- [**Home — the experiment**](Home)
-- [Overview — the three staged wins](Eclipse-2026-Overview)
-- [Science research](Eclipse-2026-Science-Research)
+- [**Home**](Home)
+- [Overview](Eclipse-2026-Overview)
+- [First 27 Days](Eclipse-2026-First-27-Days-Review)
 - [Historical corpus](Eclipse-2026-Historical-Corpus)
-- [Model shear — the finished discriminant](Eclipse-2026-Model-Shear)
-- [Data archives](Eclipse-2026-Data-Archives)
-- [Game 3 architecture](Eclipse-2026-Game-3-Architecture)
-- [Benchmark results (2024, sealed)](Eclipse-2026-Benchmark-Results)
-- [**Prediction registry (sealed 27 days ahead)**](Eclipse-2026-Prediction-Registry)
-- [Operations runbook](Eclipse-2026-Operations-Runbook)
-- [**The first 27 days — full review**](Eclipse-2026-First-27-Days-Review)
+- [Model shear](Eclipse-2026-Model-Shear)
+- [Benchmark results](Eclipse-2026-Benchmark-Results)
+- [Prediction registry](Eclipse-2026-Prediction-Registry)
+- [Success criteria](Eclipse-2026-Success-Criteria)
 
-*Data tables are generated from the substrate's ledger — the wiki IS the experiment.*
+## 🌊 Open charters
 
-## 🌊 Shear studies
-
-- [**UUM-8D vs IUT — WIN**](UUM8D-vs-IUT-Topological-Projection)
-- [**Readers’ guide**](Shear-Studies-Readers-Guide)
-- [**White paper**](Shear-Studies-White-Paper)
-- [**Program index**](Shear-Studies-Index)
-- [Study 07 — Results (Milky Way)](Study-07-SgrA-Milky-Way-Results)
-- [Study 07 — Charter](Study-07-SgrA-Milky-Way-Raw-Visibilities)
-- [Study 08 — Gaia BH1](Study-08-Gaia-BH1-Astrometric-Shear)
-- [Study 03 — Predictions](Study-03-Predictions-and-Validations)
-- [Study 03 — Flare SIDs + SHARP](Study-03-Solar-Flare-SIDs)
 - [Study 02 — Launch holes](Study-02-Launch-Ionospheric-Holes)
-
+- [Study 03 — Flare SIDs](Study-03-Solar-Flare-SIDs)
+- [Study 05 — Forbush](Study-05-Forbush-Decreases)
+- [Study 08 — Gaia BH1](Study-08-Gaia-BH1-Astrometric-Shear)

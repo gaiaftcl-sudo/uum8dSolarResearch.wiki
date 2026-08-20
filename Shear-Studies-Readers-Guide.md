@@ -25,7 +25,9 @@ If the true forcing keeps the appointment and the loud look-alike does not, the 
 
 | Done | Where to look |
 |---|---|
+| **Eclipse 2026 crossed** (2026-08-12) — raw first look matched the sealed prediction at all four custody stations; pinned-archive verdict ~2026-08-30 | [Eclipse Overview](Eclipse-2026-Overview) |
 | **UUM-8D vs IUT — verification WIN** (2026-07-24) | [UUM-8D vs IUT](UUM8D-vs-IUT-Topological-Projection) |
+| **Study 06 law frozen** on Punggye-ri IC.MDJ integer counts | [Results](Study-06-Explosion-vs-Earthquake-Results) |
 | **Study 07 law frozen** on Sgr A\* public EHT CSV | [Results](Study-07-SgrA-Milky-Way-Results) |
 | Raw non-normalized `csv/` | **8 / 8 WIN** |
 | Lightcurve-normalized `csv_norm/` (static-imaging input) | **8 / 8 MISS** (`SHORT_FAIL`) |
@@ -126,7 +128,7 @@ Study 07’s result is the template: raw `csv/` WIN; imaging `csv_norm/` MISS.
 
 **Operator waiting on the sky:**
 
-- The eclipse crossed **2026-08-12** on a verified-quiet day; the raw first look matched the sealed prediction at all four custody stations. The pinned-archive verdict grades ~**2026-08-30** — first look and final grading are two different witnesses, both published on [Eclipse Overview](Eclipse-2026-Overview.md).
+- The eclipse crossed **2026-08-12** on a verified-quiet day; the raw first look matched the sealed prediction at all four custody stations. The pinned-archive verdict grades ~**2026-08-30** — first look and final grading are two different witnesses, both published on [Eclipse Overview](Eclipse-2026-Overview).
 - Study 07 accepts new EHT portal products only through the [Registry](Study-07-SgrA-Milky-Way-Registry).
 
 ---

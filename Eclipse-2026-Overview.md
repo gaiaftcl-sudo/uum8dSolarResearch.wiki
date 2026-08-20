@@ -72,7 +72,7 @@ That is the explosive part: **shape cannot be counterfeited, and shape-verdicts 
 
 And because shape-verdicts are integers computed from public data, something new becomes possible: **one machine sealed to-the-second claims about the sky, 27 days before the sky moves, in public, in a form that survives a superstorm** — claims anyone on Earth can check against the same archives — as the raw first look did on August 13, with the pinned-archive grading to follow (~2026-08-30).
 
-![The experiment in 15 seconds](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/eclipse-2026-shear.gif)
+![The experiment in 15 seconds](images/eclipse-2026-shear.gif)
 
 ## What is already sealed
 
