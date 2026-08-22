@@ -25,6 +25,7 @@ That is the new paradigm — and it is already running.
 | **[UUM-8D vs IUT](UUM8D-vs-IUT-Topological-Projection)** | **WIN SEALED** | 500-page hand-checked bridges | Runtime topology: invalid states reject |
 | **Eclipse 2026** | Crossed 2026-08-12 · Forms intact | Ruler TEC % | Shape on the umbral clock (pinned archive ~08-30) |
 | **[Study 10 — Fermi / 43 GeV](Study-10-Fermi-Gamma-Shear-Dark-Matter)** | **CHARTER** — Inner Galaxy null kills canonical DM | Dark-matter particle mass from a stacked line | Cluster stack = continuous shear; middle silent = DM annihilation illegal |
+| **[Study 11 — Ehrhart volume](Study-11-Ehrhart-Volume-Results)** | **5/5 WIN** · **5/5** float adversary MISS | Volume = float integral of \(\mathbb{R}^d\) | Volume = leading coeff of integer count polynomial |
 
 These are not opinions. They are **frozen integer laws** on **public raw archives**, with **named adversaries** graded raw.
 
@@ -100,9 +101,11 @@ No float. No shear-as-object. No GPU tax for the verdict. No qubit theater for a
 
 1. [Study 07 Results — Milky Way table vs ring](Study-07-SgrA-Milky-Way-Results)  
 2. [Study 06 Results — explosion ladder in integer counts](Study-06-Explosion-vs-Earthquake-Results)  
-3. [Study 10 — Fermi / dark-matter shear](Study-10-Fermi-Gamma-Shear-Dark-Matter)  
-4. [UUM-8D vs IUT — verification WIN](UUM8D-vs-IUT-Topological-Projection)  
-5. Live OS: [https://affine.earth](https://affine.earth)
+3. [Study 11 Results — Ehrhart volume without floats](Study-11-Ehrhart-Volume-Results)  
+4. [Study 10 — Fermi / dark-matter shear](Study-10-Fermi-Gamma-Shear-Dark-Matter)  
+5. [Conjecture alignment — Ehrhart / QPR / Connes / RH](Conjecture-Alignment-UUM8D)  
+6. [UUM-8D vs IUT — verification WIN](UUM8D-vs-IUT-Topological-Projection)  
+7. Live OS: [https://affine.earth](https://affine.earth)
 
 ---
 

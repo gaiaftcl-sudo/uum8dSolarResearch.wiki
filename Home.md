@@ -18,6 +18,7 @@ Math · science · compute — exact lattice, Jordan bonds, dead-cat prune.
 | **Punggye-ri explosions** | **6/6 WIN** · **3/3** adversary reject | [Study 06 Results](Study-06-Explosion-vs-Earthquake-Results) |
 | **UUM-8D vs IUT** | **WIN SEALED** — runtime topology | [UUM-8D vs IUT](UUM8D-vs-IUT-Topological-Projection) |
 | **Fermi 43 GeV / dark matter** | Inner Galaxy null ⇒ **canonical DM annihilation not possible** | [Study 10 Charter](Study-10-Fermi-Gamma-Shear-Dark-Matter) |
+| **Ehrhart volume / lattice** | **5/5 WIN** integer counts · **5/5** float adversary MISS | [Study 11 Results](Study-11-Ehrhart-Volume-Results) |
 
 Program board: [Shear Studies Index](Shear-Studies-Index) · [Readers’ guide](Shear-Studies-Readers-Guide) · [White paper](Shear-Studies-White-Paper)  
 Live OS: [affine.earth](https://affine.earth)
