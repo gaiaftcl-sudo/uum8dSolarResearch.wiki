@@ -25,14 +25,15 @@ If the true forcing keeps the appointment and the loud look-alike does not, the 
 
 | Done | Where to look |
 |---|---|
-| **Eclipse 2026 crossed** (2026-08-12) — raw first look matched the sealed prediction at all four custody stations; pinned-archive verdict ~2026-08-30 | [Eclipse Overview](Eclipse-2026-Overview) |
-| **UUM-8D vs IUT — verification WIN** (2026-07-24) | [UUM-8D vs IUT](UUM8D-vs-IUT-Topological-Projection) |
-| **Study 06 law frozen** on Punggye-ri IC.MDJ integer counts | [Results](Study-06-Explosion-vs-Earthquake-Results) |
-| **Study 07 law frozen** on Sgr A\* public EHT CSV | [Results](Study-07-SgrA-Milky-Way-Results) |
+| **The lattice holds** (2026-08-22) — volume, probability, rigidity graded off the continuum; float adversary MISS on every row | [The lattice holds](The-Lattice-Holds) · [11](Study-11-Ehrhart-Volume-Results) · [12](Study-12-Quantum-Parallel-Repetition-Results) · [13](Study-13-Connes-Rigidity-Results) |
+| **Eclipse 2026 crossed** (2026-08-12) — raw first look matched the sealed prediction at all four custody stations; pinned-archive verdict ~2026-08-30 | [Eclipse Overview](Eclipse-2026-Overview.md) |
+| **UUM-8D vs IUT — verification WIN** (2026-07-24) | [UUM-8D vs IUT](UUM8D-vs-IUT-Topological-Projection.md) |
+| **Study 06 law frozen** on Punggye-ri IC.MDJ integer counts | [Results](Study-06-Explosion-vs-Earthquake-Results.md) |
+| **Study 07 law frozen** on Sgr A\* public EHT CSV | [Results](Study-07-SgrA-Milky-Way-Results.md) |
 | Raw non-normalized `csv/` | **8 / 8 WIN** |
 | Lightcurve-normalized `csv_norm/` (static-imaging input) | **8 / 8 MISS** (`SHORT_FAIL`) |
-| Full program synthesis | [White paper](Shear-Studies-White-Paper) |
-| Program status board | [Index](Shear-Studies-Index) |
+| Full program synthesis | [White paper](Shear-Studies-White-Paper.md) |
+| Program status board | [Index](Shear-Studies-Index.md) |
 
 **IUT one-liner:** paper path stalls on hand-checked inter-universal bridges; UUM-8D compiles the same job into 8D embedding + Jordan bonds + vQbit gates — invalid states reject at runtime.
 
@@ -66,14 +67,14 @@ Five stages, in order: Charter → Corpus → Frozen law → Pre-registration �
 
 | # | Name | Everyday picture | Status |
 |---|---|---|---|
-| 1 | [Eclipse 2026](Eclipse-2026-Overview) | Moon’s shadow dents the ionosphere; storms dig deeper holes but have no shadow track | **Crossed 2026-08-12** — first look matched; archive verdict ~2026-08-30 |
-| 2 | [Launch holes](Study-02-Launch-Ionospheric-Holes) | Rocket exhaust punches a ~900 km hole on a published liftoff second | Charter sealed |
-| 3 | [Flare SIDs](Study-03-Solar-Flare-SIDs) | Solar flare steps the sunlit sky on the X-ray clock | Charter sealed |
-| 4 | [Tsunami vs surge](Study-04-Tsunami-vs-Storm-Surge) | Quake wave keeps travel-time appointments at tide gauges; surge does not | Charter sealed |
-| 5 | [Forbush decreases](Study-05-Forbush-Decreases) | One solar-wind shock minute drops cosmic-ray counts worldwide | Charter sealed |
-| 6 | [Explosion vs quake](Study-06-Explosion-vs-Earthquake) | Blast energy climbs a P-wave ladder; quakes flood shear windows | Charter sealed |
-| 7 | [Sgr A\* raw visibilities](Study-07-SgrA-Milky-Way-Raw-Visibilities) | Galactic-center radio **table** vs ring **picture** | **Law frozen — graded** |
-| 8 | [Gaia BH1 astrometric shear](Study-08-Gaia-BH1-Astrometric-Shear) | Closest “black hole” claim from star wobble — raw astrometry vs mass-model adversary | Charter sealed (new) |
+| 1 | [Eclipse 2026](Eclipse-2026-Overview.md) | Moon’s shadow dents the ionosphere; storms dig deeper holes but have no shadow track | **Crossed 2026-08-12** — first look matched; archive verdict ~2026-08-30 |
+| 2 | [Launch holes](Study-02-Launch-Ionospheric-Holes.md) | Rocket exhaust punches a ~900 km hole on a published liftoff second | Charter sealed |
+| 3 | [Flare SIDs](Study-03-Solar-Flare-SIDs.md) | Solar flare steps the sunlit sky on the X-ray clock | Charter sealed |
+| 4 | [Tsunami vs surge](Study-04-Tsunami-vs-Storm-Surge.md) | Quake wave keeps travel-time appointments at tide gauges; surge does not | Charter sealed |
+| 5 | [Forbush decreases](Study-05-Forbush-Decreases.md) | One solar-wind shock minute drops cosmic-ray counts worldwide | Charter sealed |
+| 6 | [Explosion vs quake](Study-06-Explosion-vs-Earthquake.md) | Blast energy climbs a P-wave ladder; quakes flood shear windows | Charter sealed |
+| 7 | [Sgr A\* raw visibilities](Study-07-SgrA-Milky-Way-Raw-Visibilities.md) | Galactic-center radio **table** vs ring **picture** | **Law frozen — graded** |
+| 8 | [Gaia BH1 astrometric shear](Study-08-Gaia-BH1-Astrometric-Shear.md) | Closest “black hole” claim from star wobble — raw astrometry vs mass-model adversary | Charter sealed (new) |
 
 ---
 
@@ -115,21 +116,22 @@ Study 07’s result is the template: raw `csv/` WIN; imaging `csv_norm/` MISS.
 
 **New reader (30 minutes):**
 
-1. This page.
-2. [White paper](Shear-Studies-White-Paper) — full synthesis.
-3. [Study 07 Results](Study-07-SgrA-Milky-Way-Results) — the graded Milky Way table.
-4. [Eclipse Overview](Eclipse-2026-Overview) — why shape beats storms.
+1. [Home](Home) — the lattice hold, stated at its true size.
+2. [The lattice holds](The-Lattice-Holds) — Einstein’s continuum vs Eisenstein whole integers.
+3. [Study 11 · 12 · 13](Study-11-Ehrhart-Volume-Results) — volume, probability, rigidity.
+4. [Study 07 Results](Study-07-SgrA-Milky-Way-Results.md) — the graded Milky Way table.
+5. [Eclipse Overview](Eclipse-2026-Overview.md) — why shape beats storms.
 
 **Technical reader:**
 
-1. [Index](Shear-Studies-Index) — status board.
+1. [Index](Shear-Studies-Index.md) — status board.
 2. Study charter → Corpus → Results → Registry for the study you care about.
 3. `corpus/study-07/study07_ledger.json` in the research repo for byte digests and per-file integers.
 
 **Operator waiting on the sky:**
 
-- The eclipse crossed **2026-08-12** on a verified-quiet day; the raw first look matched the sealed prediction at all four custody stations. The pinned-archive verdict grades ~**2026-08-30** — first look and final grading are two different witnesses, both published on [Eclipse Overview](Eclipse-2026-Overview).
-- Study 07 accepts new EHT portal products only through the [Registry](Study-07-SgrA-Milky-Way-Registry).
+- The eclipse crossed **2026-08-12** on a verified-quiet day; the raw first look matched the sealed prediction at all four custody stations. The pinned-archive verdict grades ~**2026-08-30** — first look and final grading are two different witnesses, both published on [Eclipse Overview](Eclipse-2026-Overview.md).
+- Study 07 accepts new EHT portal products only through the [Registry](Study-07-SgrA-Milky-Way-Registry.md).
 
 ---
 
