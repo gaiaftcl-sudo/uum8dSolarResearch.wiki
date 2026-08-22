@@ -34,7 +34,9 @@ No float crosses a seal.
 | `unit_triangle` | 2 | 1/2 | 91 | 72 | MISS | **WIN** |
 | `simplex3` | 3 | 1/6 | 455 | 288 | MISS | **WIN** |
 | `hle_poly_d2` | 2 | 1/1 | 169 | 216 | MISS | **WIN** |
-| `hle_poly_d3` | 3 | 2/3 | 1469 | 1152 | MISS | **WIN** |
+| `hle_poly_d3` | 3 | 2/3 | 1469 | 2304 | MISS | **WIN** |
+
+Numbers are the public Python grader (`corpus/study-11/study11_grade.py`). Re-run that script to reproduce the table.
 
 ### Reference Ehrhart polynomials (sealed)
 
@@ -72,17 +74,17 @@ The float triangulation adversary predicts lattice counts from \(\mathrm{round}(
 | `unit_triangle` | 91 | 72 | −19 |
 | `simplex3` | 455 | 288 | −167 |
 | `hle_poly_d2` | 169 | 216 | +47 |
-| `hle_poly_d3` | 1469 | 1152 | −317 |
+| `hle_poly_d3` | 1469 | 2304 | +835 |
 
 ---
 
-## What this proves for UUM-8D
+## What this WIN means
 
 | Layer | Result |
 |---|---|
 | **Math** | Volume is the leading coefficient of an integer count polynomial — not a float integral |
 | **Science** | Lattice polytopes carry exact appointments; continuous volume is the wrong reader |
-| **Compute** | AArch64 integer facet enumeration seals what GPU float triangulation cannot |
+| **Compute** | Integer facet enumeration seals what GPU float triangulation cannot |
 
 Ehrhart's Volume Conjecture in the UUM-8D reading: **the volume of a lattice polytope is recovered exactly from its integer dilation counts** — and float geometry is the named adversary that fails.
 

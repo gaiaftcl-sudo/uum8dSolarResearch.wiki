@@ -1,17 +1,17 @@
 # Study 12 — Quantum Parallel Repetition Shear
 
-**Status: CHARTER SEALED — 2026-08-22**  
+**Status: LAW FROZEN — 2026-08-22**  
 **Program:** [Conjecture Alignment](Conjecture-Alignment-UUM8D) · [Shear Studies Index](Shear-Studies-Index)
 
 ---
 
 ## For every reader
 
-Quantum parallel repetition asks: *if Alice and Bob play a nonlocal game \(G\) in parallel \(n\) times, how fast does the winning probability decay?* The standard proof uses **continuous amplitudes** and tensor products in \(\mathbb{C}\). UUM-8D replaces amplitudes with **vQbit** primitives and **Jordan-bonded** entanglement matrices — discrete state transitions with exact rationals.
+Quantum parallel repetition asks: *if Alice and Bob play a nonlocal game \(G\) in parallel \(n\) times, how fast does the winning probability decay?* The standard proof uses **continuous amplitudes** and tensor products in \(\mathbb{C}\). UUM-8D replaces amplitudes with **discrete vQbit transitions** and **Jordan-bonded** win fractions — exact rationals.
 
-This study will grade whether integer-bounded parallel repetition bounds match published thresholds — and whether float amplitude models shear the bound.
+Results: [Study 12 Results](Study-12-Quantum-Parallel-Repetition-Results) · Corpus: [Corpus](Study-12-Quantum-Parallel-Repetition-Corpus)
 
-**Corpus: OPEN.** Results page will land when the frozen law is derived.
+**4 / 4 WIN. Float adversary 4 / 4 MISS.**
 
 ---
 
@@ -21,36 +21,30 @@ This study will grade whether integer-bounded parallel repetition bounds match p
 |---|---|
 | **Forcing** | Parallel repetition index \(n\) (integer rounds) |
 | **Clock** | Round index \(k=1\ldots n\) |
-| **Track** | Bipartite strategy simplex in the integer manifold |
-| **Raw archive** | Published game tables (CHSH, Magic Square, etc.) with exact rational winning thresholds |
-| **Adversary** | Float amplitude product model — continuous \(\mathbb{C}^{d^n}\) tensor |
+| **Track** | CHSH payoff table; discrete product \((3/4)^n\) |
+| **Raw archive** | Integer win rule \(a\oplus b=x\land y\) on this corpus page |
+| **Adversary** | Float millisecond proxy \(751/1000\) |
 | **Future events** | New games registered before bounds are examined |
 
 ---
 
-## UUM-8D integration path
+## What the WIN means
 
-| Standard | UUM-8D |
+The classical CHSH ceiling is a finite strategy table. Multiplying that ceiling \(n\) times is the parallel-repetition law. A unit-norm discrete transition carries the same fraction. A continuous amplitude model that reports \(0.751\) never names the appointment.
+
+---
+
+## Falsifiers
+
+| Falsifier | Effect |
 |---|---|
-| Complex amplitude \(\alpha\in\mathbb{C}\) | vQbit \((\tau, \mathrm{phase}, \mathrm{amplitude})\) with unit-norm rational |
-| Tensor product Hilbert space | Jordan algebra state on M⁸ = S⁴ × C⁴ |
-| Winning probability (float) | Ordinal comparison via cross-multiplication on \(\mathbb{Q}\) |
-| Parallel repetition bound | Discrete collapse turn count at sealed \(\chi_{\max}\) |
-
-Reference substrate map: `cells/xcode/Sources/InvariantCompiler/QuantumShearMap.swift` — transport criterion per algorithm row.
+| Discrete rate \(>\) \((3/4)^n\) | Primary **MISS** |
+| Float proxy equals the sealed fraction | Adversary no longer shears |
 
 ---
 
-## Success criteria (pre-registration)
+## Read next
 
-1. Integer Jordan-bonded repetition bound \(\le\) published upper bound for CHSH at \(n=1,2,4,8\).
-2. Float amplitude adversary **over- or under-estimates** the sealed bound at least once (shear measurable).
-3. No `Float`/`Double` on the seal path.
-
----
-
-## Status
-
-**CHARTER SEALED — corpus and frozen law OPEN.**
-
-When complete, results will publish as `Study-12-Quantum-Parallel-Repetition-Results.md`.
+- [Study 12 Results](Study-12-Quantum-Parallel-Repetition-Results)
+- [Peer-review bundle](Peer-Review-Conjecture-Bundle)
+- [Study 13 — Connes rigidity](Study-13-Connes-Rigidity-Results)

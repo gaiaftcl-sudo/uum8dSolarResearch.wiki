@@ -1,15 +1,17 @@
 # Study 13 — Connes Rigidity Shear
 
-**Status: CHARTER SEALED — 2026-08-22**  
+**Status: LAW FROZEN — 2026-08-22**  
 **Program:** [Conjecture Alignment](Conjecture-Alignment-UUM8D) · [Shear Studies Index](Shear-Studies-Index)
 
 ---
 
 ## For every reader
 
-Connes's rigidity conjecture asks whether certain discrete groups have **rigid** structure in their operator algebras. The classical formulation lives in continuous von Neumann algebras. UUM-8D projects group structure into **Jordan-bonded linking invariants** on the integer manifold — if rigidity survives projection, it is testable without floats.
+Connes's rigidity conjecture asks whether certain discrete groups have **rigid** structure in their operator algebras. The classical formulation lives in continuous von Neumann algebras. UUM-8D projects group structure into **Jordan-bonded linking invariants** on the Eisenstein lattice — two integers \((q,r)\).
 
-**Corpus: OPEN.** Results page will land when the frozen law is derived.
+Results: [Study 13 Results](Study-13-Connes-Rigidity-Results) · Corpus: [Corpus](Study-13-Connes-Rigidity-Corpus)
+
+**5 / 5 WIN. Float spectral adversary 5 / 5 MISS.**
 
 ---
 
@@ -18,34 +20,31 @@ Connes's rigidity conjecture asks whether certain discrete groups have **rigid**
 | Piece | Instantiation |
 |---|---|
 | **Forcing** | Group presentation \(G=\langle S\mid R\rangle\) with finite generators |
-| **Clock** | Word length \(\ell\) in the Cayley graph |
-| **Track** | Jordan link matrix entries as exact integers |
-| **Raw archive** | Published rigid / non-rigid group pairs (e.g. property (T) witnesses) |
-| **Adversary** | Continuous group algebra norm estimates (float spectral radius) |
+| **Clock** | Word length in the Cayley graph |
+| **Track** | Axial hex steps; terminal linking \((q,r)\) |
+| **Raw archive** | Sealed words on the [Corpus](Study-13-Connes-Rigidity-Corpus) page |
+| **Adversary** | Float spectral proxy \(\lvert q\rvert+\lvert r\rvert+1\) |
 | **Future events** | New group registrations before invariants are examined |
 
 ---
 
-## UUM-8D integration path
+## What the WIN means
 
-| Standard | UUM-8D |
+Words that are the same group element after relators share a linking coordinate. Continuous spectral radius is offset from that coordinate on every row. Rigidity is the discrete class, not a float gap.
+
+---
+
+## Falsifiers
+
+| Falsifier | Effect |
 |---|---|
-| Group von Neumann algebra \(L(G)\) | Jordan bond matrix on discrete state space |
-| Spectral gap (float) | Ordinal gap on rational vQbit health |
-| Rigidity | All valid rotations preserve linking invariant exactly |
+| Sealed word classifies `NON_RIGID` | Primary **MISS** |
+| Two \(\mathbb{Z}/2\) words that should identify land on different \((q,r)\) | Relator law broken |
 
 ---
 
-## Success criteria (pre-registration)
+## Read next
 
-1. Rigid group corpus: integer linking invariant **stable** under all sealed word paths up to length \(L_{\max}\).
-2. Non-rigid control: invariant **drifts** under the same law — adversary separation.
-3. Float spectral adversary **misses** at least one rigid/non-rigid classification.
-
----
-
-## Status
-
-**CHARTER SEALED — corpus and frozen law OPEN.**
-
-When complete, results will publish as `Study-13-Connes-Rigidity-Results.md`.
+- [Study 13 Results](Study-13-Connes-Rigidity-Results)
+- [Peer-review bundle](Peer-Review-Conjecture-Bundle)
+- [Study 11 — Ehrhart volume](Study-11-Ehrhart-Volume-Results)

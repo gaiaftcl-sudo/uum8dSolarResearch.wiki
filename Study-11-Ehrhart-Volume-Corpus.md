@@ -17,7 +17,7 @@ All vertices are integer tuples in \(\mathbb{Z}^d\). No float coordinates. Repro
 | `hle_poly_d2` | 2 | `(0,0),(1,0),(0,1),(-1,1)` | 1 |
 | `hle_poly_d3` | 3 | `(0,0,0),(1,0,0),(0,1,0),(0,0,1),(-1,0,1),(0,-1,1)` | 2/3 |
 
-The `hle_poly_*` rows are the Humanity's Last Exam polytope family (integer lattice formulation in \(\mathbb{R}^d\)).
+The `hle_poly_*` rows are the Humanity's Last Exam polytope family (integer lattice formulation).
 
 ---
 
@@ -27,8 +27,7 @@ The `hle_poly_*` rows are the Humanity's Last Exam polytope family (integer latt
 |---|---|
 | Grade script | `corpus/study-11/study11_grade.py` |
 | Sealed ledger JSON | `corpus/study-11/study11_ledger.json` |
-
-Re-run:
+| Boundary schema | `corpus/peer-review-conjecture/schemas/ehrhart_polytope_boundary.json` |
 
 ```bash
 python3 corpus/study-11/study11_grade.py
