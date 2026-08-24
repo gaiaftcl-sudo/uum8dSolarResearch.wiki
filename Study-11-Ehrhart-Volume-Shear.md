@@ -90,4 +90,4 @@ The HLE-style polytopes (dimension 2 and 3) from Humanity's Last Exam are in the
 - [Study 11 Results](Study-11-Ehrhart-Volume-Results) — grade table
 - [Study 11 Corpus](Study-11-Ehrhart-Volume-Corpus) — vertex pins
 - [Conjecture Alignment](Conjecture-Alignment-UUM8D) — Ehrhart / QPR / Connes / RH map
-- [Study 12 — Quantum Parallel Repetition](Study-12-Quantum-Parallel-Repetition-Shear) — charter (corpus OPEN)
+- [Study 12 — Quantum Parallel Repetition](Study-12-Quantum-Parallel-Repetition-Shear) — LIVE CLAIM

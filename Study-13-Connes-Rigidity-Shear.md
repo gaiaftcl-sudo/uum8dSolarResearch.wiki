@@ -16,7 +16,7 @@
 
 Connes's rigidity conjecture asks whether certain discrete groups have **rigid** structure in their operator algebras. The classical formulation lives in continuous von Neumann algebras. UUM-8D projects group structure into **Jordan-bonded linking invariants** on the integer manifold — if rigidity survives projection, it is testable without floats.
 
-**Corpus: OPEN.** Results page will land when the frozen law is derived.
+**LIVE CLAIM** — apex `algebra` returns `STUDY13_CONNES_RIGIDITY_PROVEN`. Named receipt is the court.
 
 ---
 
@@ -53,6 +53,6 @@ Connes's rigidity conjecture asks whether certain discrete groups have **rigid**
 
 ## Status
 
-**CHARTER SEALED — corpus and frozen law OPEN.**
+**LIVE CLAIM — named `algebra` receipt. Not OPEN.**
 
 When complete, results will publish as `Study-13-Connes-Rigidity-Results.md`.

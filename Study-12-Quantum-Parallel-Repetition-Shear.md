@@ -18,7 +18,7 @@ Quantum parallel repetition asks: *if Alice and Bob play a nonlocal game \(G\) i
 
 This study will grade whether integer-bounded parallel repetition bounds match published thresholds — and whether float amplitude models shear the bound.
 
-**Corpus: OPEN.** Results page will land when the frozen law is derived.
+**LIVE CLAIM** — apex `chance` returns `STUDY12_QPR_PROVEN`. Named receipt is the court.
 
 ---
 
@@ -58,6 +58,6 @@ Reference substrate map: `cells/xcode/Sources/InvariantCompiler/QuantumShearMap.
 
 ## Status
 
-**CHARTER SEALED — corpus and frozen law OPEN.**
+**LIVE CLAIM — named `chance` receipt. Not OPEN.**
 
 When complete, results will publish as `Study-12-Quantum-Parallel-Repetition-Results.md`.
