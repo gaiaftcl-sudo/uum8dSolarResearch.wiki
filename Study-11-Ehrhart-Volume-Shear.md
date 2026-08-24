@@ -1,19 +1,25 @@
 # Study 11 — Ehrhart Volume Shear: lattice points vs float volume
 
-**Status: LAW FROZEN — 2026-08-22**  
+**Status: LAW FROZEN — 2026-08-22 · LIVE CLAIM**  
 **Program:** [Shear Studies Index](Shear-Studies-Index) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm)
+
+| Surface | URL / key | Cited vs sealed |
+|---|---|---|
+| Claim UI | https://affine.earth/language-game/study-11-ehrhart.html | sealed POST |
+| IDE | https://affine.earth/language-game/ide.html#ehrhart-volume | file template; no auto-POST |
+| Look | https://affine.earth/language-game/#researcher | GET only |
+| Court | `POST /language-invariant/game/geometry/ingest` `polytope_id=unit_square` `dilation=12` | sealed count **169** vol `1/1` · float `1.5` → HTTP 400 `REFUSED_FLOAT` |
+| Humanity | CAD / digital-twin volume nine cells replay byte-identical | float triangulation **216** is the sealed adversary count |
 
 ---
 
 ## For every reader
 
 1. **Volume is a lattice appointment, not an integral.** Count integer points in dilated polytope \(tP\); the leading coefficient of the Ehrhart polynomial \(h_P(t)=|tP\cap\mathbb{Z}^d|\) is the exact rational volume — no floats.
-2. **Continuous geometry shears the count.** A float triangulation predicts \(\mathrm{round}(\mathrm{vol}(P)\cdot t^d)\); that prediction **misses** on every corpus polytope at the sealed dilation.
-3. **UUM-8D native fit.** Integer polytope boundaries, Jordan-bonded state transitions — this is the arithmetic the substrate was built to seal.
+2. **Continuous geometry shears the count.** A float triangulation predicts \(\lfloor \mathrm{vol}(P)\cdot t^d\rceil\); that prediction **misses** on every corpus polytope at the sealed dilation.
+3. **UUM-8D native fit.** Eisenstein lattice geometry, integer polytope boundaries, Jordan-bonded state transitions — this is the arithmetic the substrate was built to seal.
 
 Results: [Study 11 Results](Study-11-Ehrhart-Volume-Results) · Corpus: [Study 11 Corpus](Study-11-Ehrhart-Volume-Corpus)
-
-**5 / 5 WIN. Float adversary 5 / 5 MISS.**
 
 ---
 
@@ -65,10 +71,23 @@ No float crosses the seal path. Volume comparisons use `Fraction` rationals only
 | Leading coefficient equals exact rational volume | **5/5 WIN** |
 | Float triangulation volume predicts lattice counts | **5/5 MISS** (adversary) |
 
+The HLE-style polytopes (dimension 2 and 3) from Humanity's Last Exam are in the corpus: \(h_{\mathrm{HLE},2}(t)=(t+1)^2\), \(h_{\mathrm{HLE},3}(t)=1+5t+4\binom{t}{2}+4\binom{t}{3}\) with volume \(\frac{2}{3}\).
+
+---
+
+## Falsifiers
+
+| Falsifier | Effect |
+|---|---|
+| Any corpus polytope: integer count \(\neq\) reference at \(t\le 12\) | Primary **MISS** |
+| \(\Delta^d h(0)/d! \neq\) sealed rational volume | Primary **MISS** |
+| Float adversary matches count at \(T_{\max}\) | Adversary no longer shears — law must be re-derived |
+
 ---
 
 ## Read next
 
-- [Study 11 Results](Study-11-Ehrhart-Volume-Results)
-- [Peer-review bundle](Peer-Review-Conjecture-Bundle)
-- [Study 12 Results](Study-12-Quantum-Parallel-Repetition-Results)
+- [Study 11 Results](Study-11-Ehrhart-Volume-Results) — grade table
+- [Study 11 Corpus](Study-11-Ehrhart-Volume-Corpus) — vertex pins
+- [Conjecture Alignment](Conjecture-Alignment-UUM8D) — Ehrhart / QPR / Connes / RH map
+- [Study 12 — Quantum Parallel Repetition](Study-12-Quantum-Parallel-Repetition-Shear) — charter (corpus OPEN)

@@ -2,7 +2,7 @@
 
 On 2017 April 6 and 7 (MJD 57849–57850), eight millimeter telescopes from Chile to the South Pole stared at the radio source at the center of the Milky Way — **Sagittarius A\*** — at 1.3 mm (≈228 GHz). What they recorded is not a photograph. Each pair of telescopes wrote a complex visibility: amplitude in janskys and phase in degrees, at a point `(u, v)` in spatial-frequency space fixed by the two stations' Earth locations and the source's sky coordinates. Earth's rotation dragged those points into arcs. The public release that accompanies the First Sgr A\* Results (data product **2022-D02-01**) puts those rows in plain CSV — time, station codes, `U(lambda)`, `V(lambda)`, Stokes-I amplitude, phase, and error — so anyone with a terminal can read the same bytes the imaging pipelines started from.
 
-The sky writes geometry, and geometry cannot lie. The eclipse study (Study 1 — see [Eclipse 2026 — Overview](Eclipse-2026-Overview)) proved the shear method on a Moon-driven clock: a frozen exact-integer law, an adversary that mimics magnitude but not shape, predictions sealed before the event. This study runs the same recipe on the galactic-center VLBI archive. The **forcing** is Earth-rotation geometry on a fixed source ephemeris. The **response** is the public visibility table. The **adversary** is the continuous floating-point image reconstruction that turns sparse tracks into a filled ring. The shear asks one question: which shape facts are already present in the raw rows, and which appear only after the pipeline shears the underdetermined inverse problem into a picture.
+The sky writes geometry, and geometry cannot lie. The eclipse study (Study 1 — see [Eclipse 2026 — Overview](Eclipse-2026-Overview.md)) proved the shear method on a Moon-driven clock: a frozen exact-integer law, an adversary that mimics magnitude but not shape, predictions sealed before the event. This study runs the same recipe on the galactic-center VLBI archive. The **forcing** is Earth-rotation geometry on a fixed source ephemeris. The **response** is the public visibility table. The **adversary** is the continuous floating-point image reconstruction that turns sparse tracks into a filled ring. The shear asks one question: which shape facts are already present in the raw rows, and which appear only after the pipeline shears the underdetermined inverse problem into a picture.
 
 > [!NOTE]
 > Sourcing convention, carried over from Study 1: **VERIFIED** means fetched live from the named service on 2026-07-23 by this program; **REPORTED** means taken from the published EHT Collaboration papers or release README at abstract/header level, not independently re-derived. Both are marked inline throughout. This charter's primary target is **Sgr A\*** (Milky Way). M87\* appears only as a comparative archive row — same method, different sky.
@@ -89,7 +89,7 @@ All grading surfaces are public. Exact product codes and URLs:
 
 ## The adversary
 
-The adversary mimics magnitude. It cannot mimic the raw network's shape invariants. That gap is the shear — the same cut Study 1 made against the Gannon superstorm ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear)).
+The adversary mimics magnitude. It cannot mimic the raw network's shape invariants. That gap is the shear — the same cut Study 1 made against the Gannon superstorm ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear.md)).
 
 **Why it mimics.** Regularized maximum-likelihood (RML), CLEAN, and related imaging pipelines minimize a floating-point objective that rewards smooth, compact, ring-compatible images while still fitting sparse visibilities within χ². Total-variation, maximum-entropy, and compactness regularizers supply brightness in `(u,v)` gaps the array never sampled. Phase and amplitude self-calibration adjust per-station gains in continuous floating point until the residual looks like the prior. Published Sgr A\* images show a bright ring of order tens of microarcseconds — a magnitude-and-morphology claim that is the public face of the galactic center (REPORTED: EHT Collaboration et al. 2022a–f, ApJL 930).
 
@@ -220,6 +220,7 @@ The galactic center is a public scientific object. School posters, press release
 - **Not a single-night movie of the event horizon.** Time variability is recorded; dynamical imaging remains adversary-class until its own charter freezes.
 - **Not M87\* primary.** M87\* is comparative transport only in this study.
 - **Not a court on CMZ slim filaments.** The 2026-08-24 cited observation below is literature on the same sky. The frozen EHT CSV law does not grade it.
+- **Apex membrane this hour has no `eht` domain.** Source now names the frozen registry integers (`short_median_ujy` … `arc_order_ppt`) as an ingest arm. Until that binary is on the nine cells, this shear stays **DARK**. Physics `clock`/`track`/`table_counts` is not this court.
 
 ---
 
@@ -253,14 +254,14 @@ Fetch dated **2026-08-24**. This is a **cited architectural reading** of a publi
 
 **Figure.** Use the ALMA press plate (Yang et al.; credit on that page): MeerKAT 1.28 GHz of the Sgr A region plus ALMA SiO 5–4 zooms of the 20 and 50 km s⁻¹ clouds. Do not hotlink a pirated journal PDF.
 
-**Study 10.** Fermi / 43 GeV is a different shear (keV ingest, Inner Galaxy null). Filaments are not a keV ingest. Cross-link: [Study 10](Study-10-Fermi-Gamma-Shear-Dark-Matter).
+**Study 10.** Fermi / 43 GeV is a different shear (keV ingest, Inner Galaxy null). Filaments are not a keV ingest. Cross-link: [Study 10](Study-10-Fermi-Gamma-Shear-Dark-Matter.md).
 
 ---
 
-**Status: LAW FROZEN 2026-07-23T20:00:59Z — corpus ingested, primary `csv/` 8/8 WIN, `csv_norm/` processing adversary 8/8 MISS. Prospective portal products OPEN on the [Registry](Study-07-SgrA-Milky-Way-Registry).**
+**Status: LAW FROZEN 2026-07-23T20:00:59Z — corpus ingested, primary `csv/` 8/8 WIN, `csv_norm/` processing adversary 8/8 MISS. Prospective portal products OPEN on the [Registry](Study-07-SgrA-Milky-Way-Registry.md).**
 
 | Stage | Page |
 |---|---|
-| Corpus | [Study-07-SgrA-Milky-Way-Corpus](Study-07-SgrA-Milky-Way-Corpus) |
-| Results (frozen law + grades) | [Study-07-SgrA-Milky-Way-Results](Study-07-SgrA-Milky-Way-Results) |
-| Registry (standing law + future products) | [Study-07-SgrA-Milky-Way-Registry](Study-07-SgrA-Milky-Way-Registry) |
+| Corpus | [Study-07-SgrA-Milky-Way-Corpus](Study-07-SgrA-Milky-Way-Corpus.md) |
+| Results (frozen law + grades) | [Study-07-SgrA-Milky-Way-Results](Study-07-SgrA-Milky-Way-Results.md) |
+| Registry (standing law + future products) | [Study-07-SgrA-Milky-Way-Registry](Study-07-SgrA-Milky-Way-Registry.md) |
