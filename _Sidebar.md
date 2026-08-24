@@ -43,3 +43,5 @@
 - [Study 03 — Flare SIDs](Study-03-Solar-Flare-SIDs)
 - [Study 05 — Forbush](Study-05-Forbush-Decreases)
 - [Study 08 — Gaia BH1](Study-08-Gaia-BH1-Astrometric-Shear)
+- [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold)
+- [Study 15 — Skala DFT shear](Study-15-Skala-DFT-Shear)
