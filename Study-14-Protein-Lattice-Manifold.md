@@ -1,11 +1,12 @@
 # Study 14 — Protein lattice manifold
 
-**Status: CHARTER — 2026-08-24 · DARK — no occupancy key**  
+**Status: LOOK LIVE · CHARTER WITH ARCHIVE · CLAIM DARK — 2026-08-24**  
 **Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 15 — Skala DFT shear](Study-15-Skala-DFT-Shear.md) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm.md)
 
 | Surface | URL / key | Cited vs sealed |
 |---|---|---|
-| Look | https://affine.earth/language-game/#researcher | GET only |
+| Look | https://affine.earth/language-game/#researcher · [catalog GET](https://affine.earth/language-game/discoveries/catalog.json) | GET only. credentials omit. |
+| Review ledger | [Known molecular discoveries](Known-Molecular-Discoveries.md) · IDE `#discovery-review` | **LOOK LIVE** — measured PDB holdings **258616** VERIFIED 2026-08-24. Claim stays **DARK**. |
 | Court | none — no occupancy / residue / pocket key on the running membrane | **DARK** |
 | `health` court | `mass_milli` / `vol_milli` | PK **dose**. Not a binding pocket. Not ozone. |
 | Study 11 `geometry` | `polytope_id` + `dilation` | Ehrhart volume. **Not** a protein fold. |
@@ -92,7 +93,28 @@ One page, two scales. A third study number is not required.
 | **Small molecule** | Ligand occupancy vs a declared pocket mask; dose still `health` `mass_milli`/`vol_milli` | No pocket key. Health is not the pocket. |
 | **Large molecule / biologic** | Chain appointment (Jordan link) + fold occupancy vs a Cryo-EM mask | No residue key. AlphaFold is the adversary, not the method. |
 
-Humanity: discovery without a moving DFT baseline. The same four Falcon acts apply — Look, Claim, Build, Share — once a key exists. Today only Look and Share (this wiki).
+Humanity: discovery without a moving DFT baseline. The same four Falcon acts apply — Look, Claim, Build, Share — once a key exists. Today Look is the public catalog; Share is this wiki + the GET record; Claim stays DARK; Build is the IDE template that opens a fetched record.
+
+---
+
+## Review ledger — how a researcher walks thousands of named public discoveries
+
+This is Look → Claim → Build → Share applied to a **public discovery ledger**. It does not invent rows. It does not write a cookbook.
+
+| Act | What happens | Status this hour |
+|---|---|---|
+| **LOOK** | `GET /language-game/discoveries/catalog.json` — index of public PDB ids + source URL template. No visitor data. `credentials: omit`. | **LIVE** — hosted `index_n=258616` from RCSB holdings HTTP 200, fetched 2026-08-24T17:13:23Z. Example fact sheets (4HHB, aspirin CID 2244 / CHEMBL25, DailyMed insulin human) are fields that came from those fetches. |
+| **CLAIM** | Integer appointment about a *named* discovery (id, occupancy class, dose if health court). `source`+`role`. | **DARK** — no occupancy / residue / pocket key. Health `mass_milli`/`vol_milli` is PK dose, not this molecule. |
+| **BUILD** | IDE template `#discovery-review` GETs the catalog and opens one record (id, name, source URL, manufacture class when the source stated it, known-facts from the fetch). | **LIVE** template. No hallucinated IC50. |
+| **SHARE** | Receipt names `source`. GET view of the record (this wiki + the catalog JSON). | **LIVE** GET |
+
+**Instructions** means public, labeled, cited: INN, indication (on the source document), PDB / PubChem / ChEMBL / DailyMed id, manufacture *class* (recombinant / chemical / extracted) from FDA / EMA / label / PDB, and links to that document. It does **not** mean a step-by-step synthesis. C-007: no pathogen enhancement, no military, no unpublished manufacture.
+
+Walk: [Known molecular discoveries](Known-Molecular-Discoveries.md) · [catalog JSON](https://affine.earth/language-game/discoveries/catalog.json) · [IDE `#discovery-review`](https://affine.earth/language-game/ide.html#discovery-review) · Look panel [\#researcher](https://affine.earth/language-game/#researcher) (GET links only). Local ERIC archive (generated labels, not PDB): [ERIC Ultimate ingest review](ERIC-Ultimate-Ingest-Review.md).
+
+### Skala contrast (one paragraph)
+
+Sheared tools — Skala, float MD, AlphaFold — are **not accurate due to shear**. Using them as the molecule **may be dangerous**: a kcal/mol miss or a predicted fold treated as the sealed structure is a spatial collision (wrong pocket, wrong bond, wrong dose). They are not called useless. Study 15 cites their GMTKN55 **2.72 / 2.8 kcal/mol** from their pages. Affine refuses the float or seals the integer. Pocket Claim stays DARK. Honest edge word on an unbound fold: ***not known***.
 
 ---
 
@@ -105,9 +127,11 @@ Humanity: discovery without a moving DFT baseline. The same four Falcon acts app
 - Does not call Skala, DFT+DL, float MD, or AlphaFold **useless** — they shear; using the shear as the molecule **may be dangerous**
 - Does not POST Study 11 geometry as a protein fold
 - Does not treat the health court as a binding pocket
+- Does not invent discovery rows or IC50
+- Does not write a synthesis cookbook — instructions are source links + cited manufacture class
 
-Cross-link: [Study 15](Study-15-Skala-DFT-Shear.md) measures Skala 1.1 from their pages and contrasts methods. Edge word on unbound mass / fold remains ***not known***.
+Cross-link: [Study 15](Study-15-Skala-DFT-Shear.md) · [Known molecular discoveries](Known-Molecular-Discoveries.md) measures Skala 1.1 from their pages and contrasts methods. Edge word on unbound mass / fold remains ***not known***.
 
 ---
 
-**Status: CHARTER SEALED — occupancy court OPEN / DARK. The grammar is public; the key is not.**
+**Status: LOOK LIVE · CHARTER WITH ARCHIVE · CLAIM DARK.** Occupancy integers are absent so Claim stays DARK. OPEN is false — the PDB id list is ingested.
