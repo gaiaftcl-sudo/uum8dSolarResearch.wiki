@@ -12,6 +12,7 @@
 - [Readers’ guide](Shear-Studies-Readers-Guide)
 - [White paper](Shear-Studies-White-Paper)
 - [Program index](Shear-Studies-Index)
+- [**Language-games study board**](Language-Games-Study-Board)
 
 ## ✅ Sealed results
 
