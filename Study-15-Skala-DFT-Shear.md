@@ -1,11 +1,12 @@
 # Study 15 — Skala DFT shear
 
-**Status: CHARTER — 2026-08-24 · DARK — no GMTKN55 integer court**  
-**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold.md) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm.md)
+**Status: CITED · court DARK — GMTKN55 2.72 / 2.8 kcal/mol fetched 2026-08-24**  
+**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold.md) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm.md) · [Fourier Phantom](Impact-Study-Fourier-Phantom.md)
 
 | Surface | URL / key | Cited vs sealed |
 |---|---|---|
-| Look | https://affine.earth/language-game/#researcher | GET only |
+| Look | https://affine.earth/language-game/#researcher · [families GET](https://affine.earth/language-game/discoveries/families.json) | GET only. credentials omit. |
+| IDE | https://affine.earth/language-game/ide.html#skala-cited | LOOK template. No kcal POST. |
 | Court | none — no kcal / XC / GMTKN55 key | **DARK** |
 | Study 11 `geometry` (contrast) | `polytope_id=unit_square` `dilation=12` | LIVE Ehrhart: count **169** vol `1/1` · `dilation=1.5` → HTTP 400 `REFUSED_FLOAT` |
 | Humanity | A moving XC baseline treated as the molecule | **Using something that is not accurate (because it shears) may not be useless — it may be dangerous.** |
@@ -19,6 +20,8 @@ This page **contrasts methods**. It does not write a 2D verdict that Skala “is
 Microsoft Skala 1.1 is a deep-learning exchange-correlation functional for DFT. Their own pages publish a GMTKN55 weighted error and a “continuously improving” release rule: each version supersedes the last. Affine.Earth OS freezes integer law. A float on the wire is refused. Nine cells replay the same Swift bytes. Study 11 at dilation 12 still returns count **169** volume `1/1`.
 
 **Using something that is not accurate (because it shears) may not be useless — it may be dangerous.** A kcal/mol miss treated as the molecule is a spatial collision: wrong pocket, wrong bond, wrong dose. GMTKN55 “2.8 kcal/mol average error” is that danger, **cited from their page**, not a dunk.
+
+Same continuum court as Anima’s FNO DFT (Aug 2026 — **their** 82,500-atom Mg / B300 claim). Skala shears the kcal. Anima shears the density via Fourier. Affine’s replacement is not a second XC functional: [Study 11](Study-11-Ehrhart-Volume-Shear.md) counts, [Study 12](Study-12-Quantum-Parallel-Repetition-Shear.md) locks state as rationals, [Study 13](Study-13-Connes-Rigidity-Shear.md) locks the Jordan link. Addendum: [Fourier Phantom](Impact-Study-Fourier-Phantom.md). Affine has not sealed an 82,500-atom Mg density.
 
 ---
 
@@ -66,7 +69,7 @@ Adversary: the “continuously improving” functional — a baseline that moves
 3. **Replay on nine cells.** Same Swift membrane. No GPU FMA as the law.
 4. **Name the health court.** PK is `mass_milli` / `vol_milli` (dose). It is not a binding pocket and it is not a Skala energy.
 
-Study 14 states the protein / ligand grammar. This page states why a sheared XC baseline is the **adversary**, not a dunk target.
+Study 14 states the protein / ligand grammar. The public discovery index is [Known molecular discoveries](Known-Molecular-Discoveries.md) — Look LIVE, Claim DARK. This page states why a sheared XC baseline is the **adversary**, not a dunk target.
 
 ---
 
@@ -81,4 +84,4 @@ Study 14 states the protein / ligand grammar. This page states why a sheared XC 
 
 ---
 
-**Status: CHARTER SEALED — GMTKN55 integer court OPEN / DARK. Their numbers are cited; our chemistry key is not.**
+**Status: CITED · court DARK.** Their GMTKN55 numbers are on this page. No kcal game_id. **Not OPEN.**
