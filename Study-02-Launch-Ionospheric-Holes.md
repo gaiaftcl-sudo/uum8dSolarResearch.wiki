@@ -4,10 +4,100 @@ A rocket's second stage burns through the one layer of the sky that carries long
 
 That is the shape this study grades. A hole ~900 km across, punched along a published track, opening 5–15 minutes after a liftoff second the operator announces in advance, and healing by plasma diffusion in 1–3 hours (Falcon-9-class F-region holes; the Saturn-V-class founding event ran ~4 h). Around it, on the biggest events, a ring: circular shock-acoustic waves expanding at 629–726 m/s (FORMOSAT-5, 2017 — the largest on record).
 
-The sky writes geometry, and geometry cannot lie. The eclipse study (Study 1 — see [Eclipse 2026 — Overview](Eclipse-2026-Overview)) proved the method on a Moon-driven clock: a frozen exact-integer law, an adversary that mimics magnitude but not shape, predictions sealed 27 days ahead. This study runs the same shear recipe on a forcing with a *weekly* clock instead of a yearly one — the fastest forcing cadence in the program.
+The sky writes geometry, and geometry cannot lie. The eclipse study (Study 1 — see [Eclipse 2026 — Overview](Eclipse-2026-Overview.md)) proved the method on a Moon-driven clock: a frozen exact-integer law, an adversary that mimics magnitude but not shape, predictions sealed 27 days ahead. This study runs the same shear recipe on a forcing with a *weekly* clock instead of a yearly one — the fastest forcing cadence in the program.
 
+## This morning — Starlink Group 10-49 (DATA, not OPEN)
 
-## Live surfaces, tools, and courts (2026-08-24)
+Fetched **2026-08-25T20:33:34Z**. The morning launch **is** Starlink Group 10-49. It is not a different Falcon 9.
+
+| Field | Measured this hour | Source |
+|---|---|---|
+| Mission | **Falcon 9 Block 5 \| Starlink Group 10-49** | Launch Library 2 `ad501ebd-a357-4305-90c1-c46c6feb2ecf` HTTP **200** |
+| Status | Launch Successful | LL2 `status.id=3` |
+| Liftoff UTC | **2026-08-25T09:33:38Z** (second precision) | LL2 `net` (yesterday's NET was `09:33:17Z`; actual is 21 s later — inside the sealed 10-minute VOID-by-slip tolerance) |
+| Local | 05:33 EDT / 09:33 UTC | SpaceX `https://www.spacex.com/launches/sl-10-49` HTTP **200**; Spaceflight Now; Space.com |
+| Pad | **SLC-40**, Cape Canaveral SFS | LL2 `28.56194122, −80.57735736` → **28561941 / −80577357 µ°** |
+| Payload | 29 Starlink · booster B1067 flight 37 · ASOG droneship | SpaceX + Next Spaceflight |
+| Jellyfish / twilight plume | Photographed FL → NY / DC / NC / GA–SC | Florida Today 2026-08-25; Capital Weather (DC); WXII; WJCL. Visual = sunlit H₂O/CO₂ exhaust while the ground is still dark. That is the F-region quench chemistry (H₂O/CO₂ + O⁺), not a TEC court. |
+| NOAA SWPC nowcast (`-1` / `0`) | Feed only. Current `0` DateStamp **2026-08-25** 20:32:00 R=0 S=0 G=0. Yesterday `-1` R=2. | `https://services.swpc.noaa.gov/products/noaa-scales.json` HTTP **200**. Quiet nowcast does not void a launch hole. Storm gate remains 3×Kp at t0. |
+
+Yesterday's freeze (`2026-08-24T12:19:23Z`) named this same NET. The weekly clock this study grades **fired**.
+
+### Float heatmap is the old court (do not seal it)
+
+Standard viz paints a 10–70% TEC drop as a continuous color gradient. Smoothing the depletion boundary injects spatial uncertainty. Subtracting that gradient from a cosmic shear baseline leaves artifact noise later named dark matter.
+
+**Affine does not publish a float heatmap as the seal.** The 2023 charter 70% / 900 km numbers stay **cited founding-event integers**. They are not this morning's measured hole. Health remains PK dose 70/100. Fluids remain Φ. Physics remains clock / track / table_counts.
+
+Mass / DM edge word: ***not known***. This page does **not** say ΛCDM is invalidated and does **not** say dark matter is disproved. Terrestrial shear is subtracted so a plasma hole is **not mistaken for** cosmological lensing. That is de-bias.
+
+The constrained block is **locked out** of the cosmic baseline for **τ ∈ [09:35, 11:30] UTC 2026-08-25** so a plasma hole cannot be read as cosmological shear. Study 07 (Sgr A\* / EHT, MJD 57849–57850 = 2017 April 6–7) is the cosmic baseline to quarantine **against**. **NO INTERSECTION MEASURED** with East Coast 09:35–10:15 UTC this morning — no in-tree EHT/Euclid visibility table intersects that window. Do not invent Sgr A\* pointing.
+
+### Lattice void (UUM-8D) — not Affine Assembler
+
+Phase-delay **strings** route through the Swift 6.4 membrane / integer ingest that already exists. No Affine Assembler. No `binfmt`. No `/var/affine/manifold.db`.
+
+| Quantity | Grade this hour |
+|---|---|
+| Spatial diameter ~900 km | **CITED founder scale / NOT MEASURED.** Madrigal world TEC (kindat 3500, instrument 8000) for 2026-08-25 returned HTTP **200** and **0 bytes**. Control: 2026-08-12 experiment list HTTP **200**, 702 bytes (eclipse-day files exist). Do **not** seal 900 as CALORIE. |
+| Cylinder 200–300 km · Cape → coastal Carolinas | **CITED.** Northeast track from Spaceflight Now. CORS this hour is Miami (FLF1) → COLB / NCLL → HNPT → NYST / NYBP → WES2. Cape pad hourly `ccv6` / `cccs` / `ksc1` HTTP **404**. |
+| TEC drop threshold 1/10 … 7/10 | **NOT APPLIED.** No Madrigal TEC numerators for this window. A 0.10–0.70 percent field would be `REFUSED_FLOAT`. Rational conversion is legal only when the source data exists. |
+| Window lockout | **Presented** integers: `window_start=935` `window_end=1130` `constrained=1` (HHMM). Temporal lockout of the cosmic baseline — not a measured TEC void CALORIE. |
+| IGR Rapid orbit | **WAIT** until **~2026-08-26T17:00Z** (17–24 h latency from 09:33 UTC). Not ingested today. Second increment calendared then. |
+
+### CORS RINEX — LIVE integer ingest (09–11 UTC)
+
+Public path measured: `https://geodesy.noaa.gov/corsdata/rinex/2026/237/{ssss}/{ssss}237{h}.26o.gz` (h = j/k/l = 09/10/11 UTC). NGS published **RINEX 2.11**, not RINEX 3, on this index. Hourly files exist (index HTTP **200**). Named Eastern Seaboard list only — no brute scan.
+
+**7 stations × 3 hours = 21 files. First-epoch L1/L2 as integer milli-cycles. `REFUSED_FLOAT` = 0.**
+
+Puller: `scripts/study-02-cors-integer-phase.sh` — decimal-string shift, presented first epoch only.
+
+| Site | Where (verified) | Hour j L1 / L2 milli-cycles | Hour k | Hour l |
+|---|---|---|---|---|
+| FLF1 | Miami / Richmond FL (site log) | 108457668731 / 84512448562 | 110639339950 / 86212452296 | 117983716024 / 91935337954 |
+| COLB | Columbia SC (ECEF) | 132098480845 / 102933980505 | 131430874164 / 98146481686 | 110762098322 / 86308080798 |
+| NCLL | North Carolina (ECEF) | 131465531640 / 102440817370 | 132158508246 / 102980798433 | 110587326128 / 86172031537 |
+| HNPT | Maryland Eastern Shore (IGS 38.59N, 76.13W) | 105945820596 / 82555189889 | 110854825817 / 86380387239 | 121187288685 / 94431648559 |
+| NYST | Saratoga NY | 24308663980 / 127742905757 | 24250055940 / 127434911542 | 21580256820 / 113405040707 |
+| NYBP | New York | 119544768442 / 93151769331 | 123182283919 / 95808427016 | 121862410698 / 94781855367 |
+| WES2 | Westford MA / Haystack | 120769576147 / 94106077730 | 110061794331 / 85762355177 | 105536335394 / 82236022930 |
+
+P011 hourly files exist but the header is **Arizona** (36.15N, 109.52W). Excluded from the East Coast map. Cape stations in the presented list were **404**.
+
+Constraint goal: raw transient baseline variance is the electronic shadow of the hole. These integers are the presented first-epoch limbs, **not** a TEC map and **not** a 900 km CALORIE.
+
+SHA-256 of every `.26o.gz` is in `evidence/study-02-falcon-20260825/cors/downloads.tsv`. FoT on the ledger claim: **hashes + 21 integer pairs are on disk in evidence. No multi-GB SQLite block was written.** A `SELECT COUNT(*)` of a invented vQbit slab would be a lie.
+
+### Madrigal Haystack — API live, this window GAP
+
+`https://cedar.openmadrigal.org/getExperimentsService.py?code=8000&startyear=&startmonth=&startday=&starthour=0&startmin=0&startsec=0&endyear=&endmonth=&endday=&endhour=0&endmin=0&endsec=0&local=0`
+
+| Day | HTTP | Bytes | Grade |
+|---|---|---|---|
+| 2026-08-25 (launch) | 200 | **0** | GAP — world TEC not posted at T+11 h |
+| 2026-08-24 | 200 | **0** | GAP |
+| 2026-08-23 | 200 | **0** | GAP |
+| 2026-08-12 (control) | 200 | **702** | API works; eclipse-day `gps/12aug26` listed (Anthea Coster / Haystack) |
+
+Founder note that CORS L1/L2 had propagated through Madrigal is **not measured as a 2026-08-25 kindat-3500 file this hour**. NGS CORS is live. Haystack TEC for today is empty. Do not fake the file.
+
+### Court seals this hour (2026-08-25T20:38:38Z)
+
+| Arm | Body | HTTP | Receipt |
+|---|---|---|---|
+| physics lockout | `clock=1 track=1 table_counts=70 rinex_n=21 stations_n=7 window_start=935 window_end=1130 constrained=1 liftoff_hhmmss=93338 pad_lat_micro_deg=28561941 pad_lon_micro_deg=-80577357` | 200 | `CALORIE_GAME_INGEST` · `CONTRACT` · `PHYSICS_TABLE_IS_THE_COURT`. Extra integers accepted (no float). Court still grades the table appointment — membrane was **not** rolled. |
+| float adversary | `clock=1.5` | 400 | `REFUSED_FLOAT` |
+| health | `mass_milli=70 vol_milli=100` | 200 | `WIN` `HEALTH_DOSE_IS_RATIONAL` `70/100` |
+| fluids | `phi_in=4 phi_out=4` | 200 | `WIN` `FLUID_INTEGER_FLUX` residual 0 |
+| Eisenstein | `GET /language-invariant/eisenstein/seal` | 200 | `ok=true` · `AFFINE_EISENSTEIN_WIRE_SEAL_V1` · 12 checks pass. Metric-tensor quench law for this hole is **LAW FROZEN** on the integer path; no new F-region Eisenstein CALORIE invented. |
+| NOAA space | MCP `noaa_goes_r_weather` `lane=space` | 200 | `isError=false` |
+
+Swift 6.4 + CORS integer ingest stress: **PASS** — 7 stations × 3 hours × integer L1/L2, zero float. That is **not** Affine Assembler.
+
+Evidence: `evidence/study-02-falcon-20260825/VERDICT.json`. Claim: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html). IDE: [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage).
+
+## Live surfaces, tools, and courts (2026-08-25)
 
 Look does not claim. Claim does not look. The charter stays an F-region hole. The health court is PK dose. Ozone is **cited**, not a court key.
 
@@ -20,8 +110,8 @@ Look does not claim. Claim does not look. The charter stays an F-region hole. Th
 | MCP | `POST https://affine.earth/language-invariant/mcp` | Registry `earth.affine/math-court` **2026.8.24**. |
 | Public clients | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp | Bind trees. They POST. They do not evaluate a lattice. |
 | Glama | https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote | Connector **approved**. **Not tested.** No invented email. Do not claim a Glama test ran. |
-| Prove | `evidence/researcher-ide-falcon-loop-20260824T121306Z/VERDICT.json` | Marker `RESEARCHER_IDE_FALCON_LOOP`. Driver: `bash scripts/prove-researcher-ide-loop.sh`. Commit `fd535178`. |
-| Assembler / kernel | https://affine.earth/language-game/#story/Affine-Assembler-Kernel-Path | Debian is the HAL. The law is the Swift membrane. No `binfmt :vQbit:` on hel-00. Evidence: `evidence/affine-assembler-kernel-path-20260824`. |
+| Prove | `evidence/study-02-falcon-20260825/VERDICT.json` | Marker `STUDY02_FALCON_1049_TERRESTRIAL_DEBIAS`. CORS integer ingest + lockout appointment. Prior loop: `evidence/researcher-ide-falcon-loop-20260824T121306Z`. |
+| CORS integer puller | `scripts/study-02-cors-integer-phase.sh` | Presented first-epoch L1/L2 milli-cycles. `REFUSED_FLOAT` on sci-notation. Not Affine Assembler. |
 
 ### Fifteen live MCP tools (measured `tools/list` = 15)
 
@@ -60,11 +150,11 @@ ISO stamp **2026-08-24T12:19:19Z**. Every integer POST carried `source=researche
 
 Charter integers already on the claim page (founding event **2023-07-19** — keep as charter, not this seal): Vandenberg **34632000 / −120611000 µ°** · Houston **30000000 µ°** · hole **900 km** · burn **286 km** · quench **70%**.
 
-### Fresh public datum (same hour)
+### Fresh public datum (2026-08-24 freeze — superseded by liftoff above)
 
-Launch Library 2 prod [`https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&search=Falcon`](https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&search=Falcon) fetched **2026-08-24T12:19:23Z**, HTTP 200, `count=125`. Nearest Falcon-class NET at second precision: **Falcon 9 Block 5 | Starlink Group 10-49**, `net=2026-08-25T09:33:17Z`, `net_precision=Second`, status **Go for Launch**, pad SLC-40 Cape Canaveral. Next Vandenberg: **Starlink Group 15-22**, `net=2026-08-26T09:27:00Z`, Minute, SLC-4E. That is the weekly clock this study grades.
+Launch Library 2 prod fetched **2026-08-24T12:19:23Z**, HTTP 200: **Falcon 9 Block 5 | Starlink Group 10-49**, then `net=2026-08-25T09:33:17Z`, status **Go for Launch**, SLC-40. That freeze was correct. Liftoff measured this morning is **09:33:38Z**. Next Vandenberg on that fetch: **Starlink Group 15-22**, `net=2026-08-26T09:27:00Z`, Minute, SLC-4E.
 
-NOAA SWPC scales (public, **not** a court key) [`https://services.swpc.noaa.gov/products/noaa-scales.json`](https://services.swpc.noaa.gov/products/noaa-scales.json) fetched **2026-08-24T12:19:44Z**, HTTP 200, current (`-1`) DateStamp **2026-08-23** TimeStamp **12:18:00**: R=0, S=0, G=0. The MCP receipt already carried `sources_ok` including `NOAA_SWPC_SCALES`. Quiet nowcast scales do not void a launch hole; the storm gate is 3×Kp at t0.
+NOAA SWPC re-fetched **2026-08-25T20:33:34Z** — see the this-morning table. Quiet nowcast scales do not void a launch hole; the storm gate is 3×Kp at t0.
 
 ## Why this study matters to humanity
 
@@ -74,7 +164,7 @@ Two layers. Do not mix them.
 
 **2. Cited (literature the TEC ledger must inform — NOT court keys).** Hyperscale launch and re-entry is unregulated geoengineering in the published argument: stratospheric soot, alumina, **cited** ozone / UV-B (melanoma, cataracts, immune), **cited** jet-stream / crop lock-in, **cited** phytoplankton baseline. The health court is PK dose **70/100**, not DU. Ozone, jet-slow **35/1000**, and phytoplankton are **cited**. The health court did not grade ozone.
 
-LAW 1: the win is the verified bond, not coins. No 2D “dark matter disproven.”
+LAW 1: the win is the verified bond, not coins. No 2D “dark matter disproven.” This morning’s hole is terrestrial de-bias. Edge: *not known*.
 
 ---
 
@@ -93,7 +183,7 @@ Minute-level precision at freeze time is not a weakness: the response rises at T
 > [!NOTE]
 > Nothing in the clock or the track comes from the response data. The forcing is fully specified by public manifests and orbital mechanics before the first response bin exists. That independence is what the shear cuts along.
 
-![Diagram of the launch-hole forcing geometry: pad, second-stage burn arc, ±3° corridor, and the T+5 to T+15 minute onset clock](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-02-forcing.svg)
+![Diagram of the launch-hole forcing geometry: pad, second-stage burn arc, ±3° corridor, and the T+5 to T+15 minute onset clock](images/study-02-forcing.svg)
 *The forcing in one frame: a published pad, a reconstructed burn arc, a ±3° corridor, and a clock that starts at a liftoff second announced in advance.*
 
 ---
@@ -118,7 +208,7 @@ Kindat 3500 is the primary grading surface. Kindat 3505 is used only for high-re
 
 ## The adversary
 
-The adversary mimics magnitude. It cannot mimic shape. That gap is the shear — the same cut the eclipse study made against the Gannon superstorm ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear)).
+The adversary mimics magnitude. It cannot mimic shape. That gap is the shear — the same cut the eclipse study made against the Gannon superstorm ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear.md)).
 
 **Why it mimics.** Geomagnetic-storm negative phases deplete midlatitude total electron content (TEC — the column count of free electrons a radio signal must cross, measured in TEC units, TECu) by tens of TECu for hours — the Gannon G5 superstorm (2024-05-10, SSC 17:05 UT, Dst −412 nT, Kp 9) drove −20 to −25 TECu over Europe and daytime depletions exceeding −35 TECu persisting 18 h at 30–50°N. That is deeper and 6–10× longer-lived than any launch hole. Storm LSTIDs — large-scale traveling ionospheric disturbances (TIDs) — and impulsive-event TIDs travel at 300–1000 m/s (REPORTED via search) — the same band as launch shock-acoustic waves (FORMOSAT-5: 629–726 m/s). A TEC dip of 2–70% with wave activity is, pointwise, indistinguishable from a launch signature. Magnitude alone decides nothing here.
 
@@ -128,7 +218,7 @@ The adversary mimics magnitude. It cannot mimic shape. That gap is the shear —
 2. **Corridor.** The hole (~900 km) sits ON the published second-stage ground track. Storm depletion is continental and organized by magnetic latitude; natural TIDs move THROUGH the corridor rather than being confined to it. In-corridor vs control-corridor shear ratio ~1 for storms, large for launches.
 3. **Recovery.** Falcon-9-class launch holes refill in 1–3 h by plasma diffusion (Saturn-V-class events ran ~4 h); storm negative phases persist 6–24+ h (REPORTED via search). Kp/Dst gating — windows with 3×Kp ≥ 12 (Kp ≥ 4 in exact thirds) are pre-declared VOID-by-storm — removes the residual tail; per S2 this gate is disabled for adversary grading, so the adversary is graded on shape, not gated away.
 
-![Contrast of the true forcing shape versus the adversary shape: a corridor-confined launch hole that heals in hours beside a continental storm depletion that lingers](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-02-shear.svg)
+![Contrast of the true forcing shape versus the adversary shape: a corridor-confined launch hole that heals in hours beside a continental storm depletion that lingers](images/study-02-shear.svg)
 *Same depth of depletion, different shape: the launch hole sits on its published track and refills in hours; the storm spans continents, ignores every corridor, and lingers.*
 
 Three named adversary events stand ready for raw grading, exactly as Study 1 graded the Gannon shear:
@@ -236,7 +326,7 @@ All four are decidable — integer verdicts against sealed rules, no judgment ca
 - **S3 — Prospective predictions sealed and graded.** Every pre-registered launch frozen at T−1h receives exactly one verdict — WIN, MISS, or VOID (exactly one class from the LAW's sealed VOID enumeration: scrub, slip, storm, baseline, control, crowding, data) — from the sealed law at T+7 days, with the integer anomaly and baseline pairs (in-corridor and control, deci-TECu — depth grades by cross-multiplication and is never stored as a divided percent) and onset/recovery bin indices recorded for each. Decidable by the presence and completeness of the ledger row.
 - **S4 — Shape separates on the prospective ledger.** After the first N non-VOID graded launches (integer N sealed with the Form, e.g. N = 100): WINs ≥ W (integer W sealed with the Form) while shifted-epoch and shifted-corridor control firings ≤ floor(N/20), and the sealed onset structure holds with a sealed quantifier — onset (the smallest bin in +1..+18 whose corridor statistic passes T_stratum) falls in bins +1..+3 on ≥ K of the WINs, integer K sealed with N and W; recovery by bin +36 is already part of every WIN by the sealed WIN condition. Otherwise S4 is FAIL and the MISS ledger stands exactly as recorded. Decidable by the same integer counts the threshold was defined on.
 
-![Animation of the discriminating shape: a corridor-confined depletion opening at T+5 minutes and refilling by T+3 hours while the control corridor stays flat](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-02-shear.gif)
+![Animation of the discriminating shape: a corridor-confined depletion opening at T+5 minutes and refilling by T+3 hours while the control corridor stays flat](images/study-02-shear.gif)
 *The shape the sealed law grades, in motion: open on the clock, confined to the corridor, gone within hours — while the control corridor never moves.*
 
 ---
