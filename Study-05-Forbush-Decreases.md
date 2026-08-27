@@ -26,7 +26,7 @@ L1-to-magnetopause propagation adds ~30–60 min depending on shock speed (gener
 
 Published Forbush-decrease physics predicts the response is ordered along exactly this track: magnitude falling as R꜀^−γ (rigidity spectrum, γ roughly 0.4–1.2, event-dependent), onset quasi-simultaneous globally within about an hour — ordered by rigidity and viewing cone, **not** by station longitude and **not** by local weather. Each station's own pre-shock 24 h is its own baseline. The cross-station rigidity ordering is the computable track; the L1 shock minute is the clock that strobes it.
 
-![The forcing geometry: an ICME shock crossing L1 stamps the minute-precise clock, while each neutron monitor's asymptotic viewing cone and cutoff rigidity set the track the response must follow](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-05-forcing.svg)
+![The forcing geometry: an ICME shock crossing L1 stamps the minute-precise clock, while each neutron monitor's asymptotic viewing cone and cutoff rigidity set the track the response must follow](images/study-05-forcing.svg)
 *One shock minute at L1, fifty magnetic funnels on the ground: the clock is upstream, and the track is ordered by rigidity, not by longitude.*
 
 ---
@@ -71,7 +71,7 @@ The adversary is the atmosphere, compounded by the daily breathing of the cosmic
 
 Regress per-station onset lag and amplitude jointly on longitude/local-time phase, local pressure tendency, and cutoff rigidity: the FD loads on rigidity with near-zero longitude-lag slope; every adversary loads on longitude or pressure. No weather system and no diurnal wave can produce a rigidity-ordered, longitude-flat, shock-minute-locked global step. And the study computes this from **uncorrected** counts plus the raw `pressure_mbar` channel — refusing the baked-in correction entirely, so the adversary is faced raw, not pre-subtracted by the very assumption under test.
 
-![Shape contrast in the station graph: a rigidity-ordered, longitude-flat global step versus a diurnal wave crawling 15 degrees of longitude per hour and a pressure depression that travels with a weather front](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-05-shear.svg)
+![Shape contrast in the station graph: a rigidity-ordered, longitude-flat global step versus a diurnal wave crawling 15 degrees of longitude per hour and a pressure depression that travels with a weather front](images/study-05-shear.svg)
 *The true forcing shape against the adversary shapes: the signal steps with the forcing clock, while every impostor moves with the ground frame.*
 
 This is the same shear geometry the eclipse study proved out against its superstorm adversary ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear)): the adversary is a wave that moves with the ground frame; the signal is a step that moves with the forcing clock.
@@ -158,7 +158,7 @@ Each criterion is decidable — a yes/no readable by anyone re-running the publi
 3. **S3 — Live pre-registered strike.** For the next qualifying L1 shock after sealing (speed step ≥50 km/s plus |B| step ≥5 nT, each measured as the difference between consecutive 10-minute medians of the 1-min RTSW samples under the sealed integer arithmetic above, the two steps completing within 10 minutes of each other; Ebre-confirmed), the standing prediction rows are pushed to the study's public git repository (URL sealed in the Form; the push timestamp is the arbiter) **before** the deadline. Two clocks, stated explicitly: the **deadline clock** is the live RTSW trigger minute T_RTSW — decidable at push time — and the push must land before T_RTSW + 90 min; the **scored response window** is [T_shock, T_shock + 90 min] keyed to the Ebre SSC minute, which arrives days later and governs scoring only, never the deadline. The verdict — fire or no-fire — is computed from the same public NEST URLs anyone can pull. Integer decision rule: push timestamp in whole UTC seconds strictly less than T_RTSW + 90 min in whole UTC seconds, and the verdict bit computed by the sealed pipeline over the Ebre-keyed window.
 4. **S4 — Negative half of the law.** Across the sealed scoring window (explicit start date and duration sealed in the Form at registration), partitioned into UTC days: a day is labeled no-shock iff the Ebre SC/SSC list carries no entry for it and the S3 RTSW trigger does not fire on it. Replay rule (sealed): the RTSW JSON is a rolling ~days window with no permanent archive, so the live watch snapshots every RTSW pull verbatim into the public repository at fetch time (commit timestamp as arbiter); S4's trigger labels replay from those committed snapshots, cross-checked against the archived NCEI L1 NetCDF. Version rule (sealed): no-shock labels are scored against the Ebre list as snapshotted on the sealed snapshot date; a later definitive list that flips a day (preliminary p → definitive d) is recorded as a dated amendment with both labels shown — never a silent re-label. Every no-shock day (quiet days and pressure-storm days alike) yields no verdict; every verdict traces to an Ebre-confirmable shock. Integer decision rule: the count of no-shock days with a verdict and the count of verdicts without an Ebre-confirmable shock both equal exactly 0. Any miss in either direction is recorded raw as a finding, with the full integer tuple attached — never renamed, never re-thresholded after the fact.
 
-![Animation of the discriminating shape: station deviations from crucible positives collapsing onto the rigidity ordering while the adversary panel's deviations stay loaded on the longitude and pressure axes](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-05-shear.gif)
+![Animation of the discriminating shape: station deviations from crucible positives collapsing onto the rigidity ordering while the adversary panel's deviations stay loaded on the longitude and pressure axes](images/study-05-shear.gif)
 *The discriminant in motion: real Forbush decreases load on rigidity and stay flat in longitude; every adversary drifts with the ground frame — the verdict separates on shape, never on size.*
 
 ---
@@ -192,5 +192,9 @@ Both directions of the ledger matter.
 - **The event supply is not guaranteed.** Past 2026 the deep (≥10 %) events thin out; smaller events sit closer to the adversary's 7–20 % raw-excursion band and stress the zero-false-positive margin. If the margin does not hold on 3–6 % events, that result is published as the finding it is.
 
 ---
+
+## Data availability — measured 2026-08-27
+
+- **NMDB NEST: SERVED, anonymous.** The ASCII export lane (`nmdb.eu/nest/draw_graph.php` with `wget=1&output=ascii`) returned a complete 24/24-row hourly table for OULU, 2026-08-25, with no registration, key, or cookie — data two days fresh at fetch time, original resolution 1 minute available through the same door. The corpus ingest is unblocked; the acknowledgement banner (cite NMDB and the station PI) travels with any sealed corpus.
 
 **Status: OPEN — no NMDB corpus ingested; thresholds not frozen. We do not have the data.**

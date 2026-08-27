@@ -22,7 +22,7 @@ This is the ocean sibling of the method sealed on the sky in [Eclipse 2026 — M
 
 The three-dimensional picture: one point in space-time, one front expanding over the real seafloor, and a fence of gauges standing in its path. Every gauge holds a pre-computable appointment. The adversary keeps no appointments.
 
-![Diagram of an earthquake origin point, the expanding Huygens travel-time front over ocean bathymetry, and coastal gauges each holding a pre-computed arrival time](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-04-forcing.svg)
+![Diagram of an earthquake origin point, the expanding Huygens travel-time front over ocean bathymetry, and coastal gauges each holding a pre-computed arrival time](images/study-04-forcing.svg)
 *One origin second, one Huygens front over the real seafloor, and a fence of gauges — each with an appointment computable before the wave arrives.*
 
 Two live-verified appointments, as ground truth for the whole idea:
@@ -74,7 +74,7 @@ Six public archives carry the response side. Every one of them was live-verified
 
 The adversary is every large sea-level excursion in the very same raw gauge records that owns the magnitude but not the shape: storm surge, meteotsunamis driven by moving pressure jumps, resonating harbors — and one volcanic hybrid that is both a genuine tsunami and the sharpest shape-adversary in the corpus.
 
-![Side-by-side contrast of a tsunami's concentric chart-ordered arrivals against a storm's track-following, hours-long water rise](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-04-shear.svg)
+![Side-by-side contrast of a tsunami's concentric chart-ordered arrivals against a storm's track-following, hours-long water rise](images/study-04-shear.svg)
 *The true forcing keeps appointments drawn from one measured instant; the adversary's water follows the storm at storm speed and keeps none.*
 
 | Window (UTC) | Adversary | Why it mimics | Why shape defeats it | Sourcing |
@@ -166,7 +166,7 @@ All constants — including the pinned chart artifact (one named solver implemen
 
 The law resolves on the **next magnitude ≥ 7.5 subsea earthquake** in ComCat (depth < 100 km, epicenter oceanic or within 50 km of the coast, the offshore rule decided on the same frozen bathymetry grid). The 2011–2024 corpus produced qualifying events roughly yearly, so the trigger resolves on a roughly one-year horizon. On trigger: pull the pre-named CO-OPS + IOC gauge roster and the DART records, compute integer lags against the frozen chart, seal the verdict within 72 hours of origin — pass or fail, exactly as computed.
 
-![Animation of first-arrival onsets sweeping across a gauge network in chart order for a true tsunami, versus scattered, track-following onsets for surge and meteotsunami](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/study-04-shear.gif)
+![Animation of first-arrival onsets sweeping across a gauge network in chart order for a true tsunami, versus scattered, track-following onsets for surge and meteotsunami](images/study-04-shear.gif)
 *The discriminating shape in motion: a true tsunami's onsets sweep the gauge fence in chart order from one measured instant; every adversary's onsets scatter, follow a storm track, or ride the wrong chart.*
 
 ### Success criteria
@@ -207,5 +207,9 @@ An honest instrument protects people. A false alarm erodes the trust that protec
 - **Float-free proof, not float-free physics.** The travel-time solver computes in floating point; everything *sealed* — clocks, lags, thresholds, ranks — is quantized to exact integers first.
 - **Archive mechanics constrain the pipeline.** CO-OPS 1-minute pulls verified for single days; 6-minute windows cap near 31 days; datum availability is station- and era-specific (Hilo had no MSL for 2010). The IOC archive mostly begins ~2008 — 2004 is literature-only. DART's fine-grained event-mode records are confirmation, not the primary gate (event-mode cadence REPORTED). The hazel runups endpoint ignored an `?eventId=` filter silently — that parameter is not trusted until re-derived. `ncei.noaa.gov` fetches can fail transiently and succeed on retry.
 - **The chart has its own error bar.** Published travel-time accuracy is typically within an hour trans-ocean. The lag tolerance is derived from the corpus and distance-scaled — a naive tight gate would falsely reject genuine tsunamis, and a fixed loose gate would let adversaries coast. The tolerance freezes with everything else, and the chart itself is pinned as one artifact — a named solver implementation or published lookup table plus the exact NCEI grid version — so replay is byte-identical in integer minutes even though physical accuracy is hour-scale.
+
+## Data availability — measured 2026-08-27
+
+- **The pressure branch is no longer blocked.** DART bottom-pressure data is SERVED anonymously on both doors: NDBC realtime (`ndbc.noaa.gov/data/realtime2/21414.dart`, 15-minute water-column height current to fetch hour) and per-year historic gzips, plus the NCEI/NGDC deep archive over THREDDS (`ngdc.noaa.gov/thredds/catalog/dart_bpr/processed/catalog.xml` enumerates stations; a real QC'd file served 17,141,541 bytes of 15-second-cadence bottom pressure). One scripted-pull trap recorded: the top-level `dart_bpr` catalog URL 404s — enumerate through `processed/catalog.xml` and fetch via `/thredds/fileServer/`. The Tonga VOID_NEED_PRESSURE can be graded at the next corpus stage.
 
 **Status: PARTIAL_CORPUS_SEAL — 2/2 tsunami WIN · Sandy WIN · Tonga VOID. Data is sealed. Claim on apex is not served yet.**
