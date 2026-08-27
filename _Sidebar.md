@@ -12,6 +12,7 @@
 - [**Example app — entire court**](Math-Court-Example-App)
 - [**Math Court user guide**](Math-Court-User-Guide)
 - [**Math Court on Glama**](Affine-Math-Court-Glama)
+- [**Quantum algorithms inventory**](Quantum-Algorithms-Inventory)
 - [**Glama connector**](https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote)
 - [**Zero Float · Zero Shear**](Zero-Float-Zero-Shear-Paradigm)
 - [UUM-8D vs IUT — WIN](UUM8D-vs-IUT-Topological-Projection)
