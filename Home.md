@@ -1,28 +1,80 @@
+# ⚛️ Affine.Earth is quantum-alive
+
+**Twenty-four quantum courts are live on the public wire — right now, free, for anyone.** Not a simulator. Not a waitlist. A referee: you present a quantum computation's answer, and the court grades it in **exact whole-number arithmetic** — the same verdict, byte-identical, on every machine on Earth, forever. Floating-point numbers are refused at the door, because a verdict you cannot replay is not a verdict.
+
+**Proven, not promised** (all measured 2026-08-27, receipts in the open repository): the live catalog serves **43 tools** on all nine cells of the mesh; the public proof run returned **34 WIN · 0 MISS of 34** — every quantum court answered its fixture and sealed its PROVEN marker from `https://affine.earth/language-invariant/mcp`. Anyone with one JSON-RPC POST reproduces this today.
+
+## The quantum algorithm roster
+
+The textbook of quantum computing, re-cast as its verifier half — every court grades a **presented** answer exactly:
+
+| Court | What it grades, in plain words |
+|---|---|
+| **Shor witness** | The most famous quantum algorithm: a claimed splitting of a whole number, checked through its witness |
+| **Period finding** | The engine inside Shor: "this pattern repeats every N steps" — and N is the true repeat, not a multiple |
+| **Grover** | "The marked item is at position X" |
+| **QFT phases** | The frequency-analysis step most quantum algorithms are built on |
+| **Phase estimation** | "This operation rotates by exactly this angle" — the workhorse behind quantum-chemistry claims |
+| **HHL** | "This is the solution to this system of equations" — the algorithm behind quantum machine-learning headlines |
+| **Deutsch–Jozsa** | The first algorithm ever shown to beat classical computing |
+| **Bernstein–Vazirani** | "The hidden bit-string is this" |
+| **Simon** | The hidden-pattern problem that inspired Shor |
+| **Amplitude amplification** | Grover's generalization — the claimed boost arithmetic, checked |
+| **Amplitude estimation** | The probability-counting behind quantum-finance claims |
+| **Phase kickback** | The trick that writes information backwards through a controlled operation |
+| **Quantum walk** | The quantum version of a random walk on a graph |
+| **VQE energy** | "This molecule's ground-state energy is E" — the claim behind quantum-chemistry startups |
+| **QAOA energy** | Same, for the optimization algorithm every quantum cloud sells |
+| **Quantum counting** | "There are exactly K solutions" |
+| **Teleportation** | The correction table that makes the protocol work |
+| **Superdense coding** | Two classical bits through one qubit — the encoding, checked |
+| **Bell measurement** | The entanglement bookkeeping at the heart of quantum networking |
+| **Topological word** | Braiding operations reduce to identity, or they do not — exact |
+
+Plus the **four hard-problem courts** already standing: **ground-state energy** (the QMA-complete problem — quantum computing's own hardest class), **spin glass**, **molecule consistency** (N-representability), and the **exact permanent** — the number behind quantum-supremacy sampling claims, printed as an exact integer.
+
+## Why this matters
+
+Quantum hardware sells **statistical** answers from expensive machines: run it many times, average, hope. Affine.Earth is the free public referee that says whether any such answer is **exactly right** — and its verdict costs nothing, needs no account, and replays identically for a skeptic in ten years. Every classroom, every reviewer, every lab comparing quantum vendors now has a court that cannot take a side, because whole-integer arithmetic has no side to take.
+
+**The boundary is the doctrine, stated plainly:** these courts **verify**; they do not **search**. They will not hunt for the factors, the period, the marked item, or the best molecule — the court grades the answer you bring. That line is why every verdict is exact: verification of a presented answer is arithmetic, and arithmetic on the lattice is a fact.
+
+## Walk in now
+
+- **On Glama:** [the Affine Math Court connector](https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote) — any agent can call every court today
+- **Raw wire:** `POST https://affine.earth/language-invariant/mcp` — JSON-RPC `tools/list`, then call any court
+- **How-to:** [Math Court user guide](Math-Court-User-Guide) · [Example app — the entire court](Math-Court-Example-App) · [Live court page](Affine-Math-Court-Glama)
+- **Replay the proof yourself:** `clients/math-court-mcp/prove-live-court.sh` in the repository — it POSTs the live apex and prints WIN/MISS with receipts
+
+The same arithmetic referees the physical world below: an eclipse read as geometry, explosions told from earthquakes, a black hole's raw data, and a wet-bulb court that found seventeen hours where the deployed heat formula and exact arithmetic disagree at the survivability line. **One lattice, many skies.**
+
+---
+
 # ☀️🌑 Eclipse 2026 — the sky writes geometry, and geometry cannot lie
 
 On **August 12, 2026 at 17:45:54 UT**, the Moon's shadow — a cone almost 380,000 km long with a tip 294 km wide — drags across the Earth at supersonic speed, over western Iceland and northern Spain. **This repository is the complete, public, falsifiable record of an experiment that reads that moment as a three-dimensional shape, not a number** — its claims sealed 27 days in advance, its data drawn only from public archives, its verdicts computed in exact integers. No code lives here; this is the experiment's own surface, and its data tables are generated by the substrate from its own ledger.
 
 ## Pick your door
 
-The door is the chooser. Home → [`#chooser`](https://affine.earth/language-game/ide.html#chooser) → **Open this door** → filled sample POST or Look GET → WIN + hologram + receipt. [The walk](Low-Friction-User-Flows.md).
+The door is the chooser. Home → [`#chooser`](https://affine.earth/language-game/ide.html#chooser) → **Open this door** → filled sample POST or Look GET → WIN + hologram + receipt. [The walk](Low-Friction-User-Flows).
 
 FoT is the base. Public flourishing. **100k+ discoveries** means two measured catalogs, never one fake number: PDB holdings **258616** · protein/material aggregates **125302** (78680+46622).
 
 | You are | Act | Open |
 |---|---|---|
-| Agent / Glama | BIND + WALK | [Math Court user guide](Math-Court-User-Guide.md) · [Example app](Math-Court-Example-App.md) · [live on Glama](Affine-Math-Court-Glama.md) · QMA [22](Study-22-QMA-2-Local-Hamiltonian.md)–[25](Study-25-Exact-Permanent.md) |
+| Agent / Glama | BIND + WALK | [Math Court user guide](Math-Court-User-Guide) · [Example app](Math-Court-Example-App) · [live on Glama](Affine-Math-Court-Glama) · QMA [22](Study-22-QMA-2-Local-Hamiltonian)–[25](Study-25-Exact-Permanent) |
 | Researcher | LOOK | [affine #researcher](https://affine.earth/language-game/#researcher) · [IDE Look](https://affine.earth/language-game/ide.html#protein-material-look) |
-| Chemist | CLAIM InChIKey/CID | [Study 17](Study-17-Chemistry-InChIKey.md) · [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi) |
-| Materials | CLAIM COD/mp/sg | [Study 18](Study-18-Material-STD.md) · [`#material-std`](https://affine.earth/language-game/ide.html#material-std) · [desalination](Discoveries-By-User.md#water--desalination-materials) |
-| Disease / protein | CLAIM ICD + PDB | [Study 16](Study-16-Disease-Type.md) · [Study 14](Study-14-Protein-Lattice-Manifold.md) · [cancer-related](Discoveries-By-User.md#cancer-related-discoveries) · [combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · [`#disease-icd`](https://affine.earth/language-game/ide.html#disease-icd) · [`#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) · [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) |
-| Researcher hologram | LOOK existing frame | [How the IDE hologram works](How-the-IDE-Hologram-Works.md) · [Low-friction flows](Low-Friction-User-Flows.md) · [`#chooser`](https://affine.earth/language-game/ide.html#chooser) |
-| Rife test claim | CLAIM integer Hz/nm | [Study 20](Study-20-Rife-Frequency.md) · [`#rife-frequency`](https://affine.earth/language-game/ide.html#rife-frequency) |
-| Stellar dynamo | CLAIM integer (q,r)+n/d | [Study 21](Study-21-Stellar-Dynamo-Shear.md) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot.md) · [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) |
-| Manufacture contract | LOOK CLASS + sha256 | [Manufacture contracts](Manufacture-Contracts.md) · [`#manufacture-look`](https://affine.earth/language-game/ide.html#manufacture-look) |
+| Chemist | CLAIM InChIKey/CID | [Study 17](Study-17-Chemistry-InChIKey) · [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi) |
+| Materials | CLAIM COD/mp/sg | [Study 18](Study-18-Material-STD) · [`#material-std`](https://affine.earth/language-game/ide.html#material-std) · [desalination](Discoveries-By-User.md#water--desalination-materials) |
+| Disease / protein | CLAIM ICD + PDB | [Study 16](Study-16-Disease-Type) · [Study 14](Study-14-Protein-Lattice-Manifold) · [cancer-related](Discoveries-By-User.md#cancer-related-discoveries) · [combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · [`#disease-icd`](https://affine.earth/language-game/ide.html#disease-icd) · [`#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) · [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) |
+| Researcher hologram | LOOK existing frame | [How the IDE hologram works](How-the-IDE-Hologram-Works) · [Low-friction flows](Low-Friction-User-Flows) · [`#chooser`](https://affine.earth/language-game/ide.html#chooser) |
+| Rife test claim | CLAIM integer Hz/nm | [Study 20](Study-20-Rife-Frequency) · [`#rife-frequency`](https://affine.earth/language-game/ide.html#rife-frequency) |
+| Stellar dynamo | CLAIM integer (q,r)+n/d | [Study 21](Study-21-Stellar-Dynamo-Shear) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) |
+| Manufacture contract | LOOK CLASS + sha256 | [Manufacture contracts](Manufacture-Contracts) · [`#manufacture-look`](https://affine.earth/language-game/ide.html#manufacture-look) |
 | Builder | BUILD | [IDE chooser](https://affine.earth/language-game/ide.html#chooser) |
-| Public / press | SHARE | [Discoveries by user](Discoveries-By-User.md) · [family ledger](Known-Discoveries-Index.md) · [Fourier Phantom](Impact-Study-Fourier-Phantom) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) |
+| Public / press | SHARE | [Discoveries by user](Discoveries-By-User) · [family ledger](Known-Discoveries-Index) · [Fourier Phantom](Impact-Study-Fourier-Phantom) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) |
 
-Each type’s goal, catalog N, industry key, WIN, and refuse examples: [Discoveries by user](Discoveries-By-User.md). One story — Home → chooser → **Open this door** → filled sample POST → WIN + hologram + receipt: [Low-friction user flows](Low-Friction-User-Flows.md) · frame sha this hour [How the IDE hologram works](How-the-IDE-Hologram-Works.md).
+Each type’s goal, catalog N, industry key, WIN, and refuse examples: [Discoveries by user](Discoveries-By-User). One story — Home → chooser → **Open this door** → filled sample POST → WIN + hologram + receipt: [Low-friction user flows](Low-Friction-User-Flows) · frame sha this hour [How the IDE hologram works](How-the-IDE-Hologram-Works).
 
 ## The realization
 
