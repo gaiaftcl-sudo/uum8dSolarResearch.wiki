@@ -1,6 +1,7 @@
 ## ⚡ Paradigm
 
 - [**⚛️ QUANTUM-ALIVE — 24 courts LIVE**](Affine-Math-Court-Glama)
+- [**🔧 QMT manifold repair v5.0**](QMT-Court-Repair-2026-08-30)
 - [**The lattice holds**](The-Lattice-Holds)
 - [**Impact study — continuum dead**](Impact-Study-Death-of-Continuous-Shear)
 - [**Death of continuous shear**](Death-of-Continuous-Shear)
@@ -13,7 +14,6 @@
 - [**Example app — entire court**](Math-Court-Example-App)
 - [**Math Court user guide**](Math-Court-User-Guide)
 - [**Math Court on Glama**](Affine-Math-Court-Glama)
-- [**Quantum algorithms inventory**](Quantum-Algorithms-Inventory)
 - [**Glama connector**](https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote)
 - [**Zero Float · Zero Shear**](Zero-Float-Zero-Shear-Paradigm)
 - [UUM-8D vs IUT — WIN](UUM8D-vs-IUT-Topological-Projection)
@@ -78,3 +78,4 @@
 - [Study 26 — Master regulator bonds](Study-26-Master-Regulator-Bonds)
 - [Study 27 — Exact nuclear scattering](Study-27-Exact-Nuclear-Scattering)
 - [Study 28 — Wet-bulb court (Act 1 SEALED)](Study-28-Wet-Bulb-Threshold-Court)
+- [Study 29 — Sovereign substrate (OPEN)](Study-29-Affine-Earth-Sovereign-Substrate)
