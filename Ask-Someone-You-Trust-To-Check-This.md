@@ -1,5 +1,7 @@
 # Someone is running an experiment on the sky. Nobody is writing down the results.
 
+**Page class: PUBLIC CASE.** It carries no figure that is not on a Results page. Every claim is typed — see [the ontology](Ontology).
+
 Imagine a factory near your town announced the following.
 
 *We are going to release 210 tonnes of vaporised aluminium into the air every year. That is about ten times what nature puts there. We will also release copper, lithium, lead, niobium, hafnium and about fifteen other metals. We do not know what any of it does. We are not going to measure it. And we would like permission to increase it fiftyfold.*
@@ -197,7 +199,7 @@ Your children will not inherit a verdict on this. They will inherit whichever an
 Ask them to check four things:
 
 1. **Murphy et al. 2023**, *PNAS* 120(43) e2313374120. Is it really one in ten? Does it really say 210 tonnes of spacecraft aluminium against about 20 from meteors?
-2. **The five modelling papers.** Do they really disagree about the direction of the effect? All five are cited [on the evidence page](Reentry-Forcing-Nobody-Measures).
+2. **The five modelling papers.** Do they really disagree about the direction of the effect? All five are cited [on the evidence page](Reentry-Forcing-Nobody-Measures.md).
 3. **The rule.** Is the only requirement really just a count of satellites?
 4. **Our arithmetic.** One command, no account, no permission:
 
@@ -228,4 +230,4 @@ Right now, by law, nobody has to.
 
 ---
 
-*Every figure above, every citation, every caveat, and every number we withdrew: **[the evidence page](Reentry-Forcing-Nobody-Measures)**.*
+*Every figure above, every citation, every caveat, and every number we withdrew: **[the evidence page](Reentry-Forcing-Nobody-Measures.md)**.*
