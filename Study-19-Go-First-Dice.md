@@ -1,7 +1,7 @@
 # Study 19 — Combinatorial State Space: 5-Player Go First Dice
 
 **Status: LAW FROZEN + LIVE CLAIM — 2026-08-24 · Meyer 2023 5×d60 CALORIE**  
-**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 11 Ehrhart](Study-11-Ehrhart-Volume-Shear.md) · [Study 12 chance](Study-12-Quantum-Parallel-Repetition-Shear.md)
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Study 11 Ehrhart](Study-11-Ehrhart-Volume-Shear) · [Study 12 chance](Study-12-Quantum-Parallel-Repetition-Shear)
 
 | Surface | URL / key | Grade |
 |---|---|---|
@@ -106,4 +106,4 @@ File-only HTML is not the court. **LIVE CLAIM** only if apex POST HTTP 200 WIN. 
 - Does not treat health as a pocket
 - Does not undo Studies 16–18
 
-Swift: `cells/xcode/Sources/InvariantCompiler/GoFirstDiceCourt.swift` · domain `gofirst` in `LatticeDomainIntegration.swift`.
+Swift: the shipped substrate · domain `gofirst` in `LatticeDomainIntegration.swift`.

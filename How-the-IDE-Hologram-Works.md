@@ -1,7 +1,7 @@
 # How the IDE hologram works
 
 **Status: measured 2026-08-25T21:35:58Z — existing lattice frame. No protein-dock hologram.**  
-**Walks:** [Low-friction user flows](Low-Friction-User-Flows.md) · [Study 11 Ehrhart](Study-11-Ehrhart-Volume-Shear.md)
+**Walks:** [Low-friction user flows](Low-Friction-User-Flows) · [Study 11 Ehrhart](Study-11-Ehrhart-Volume-Shear)
 
 Researchers and claimants see a **receipt + the frame that already paints**. Affine does not invent a pdb occupancy hologram. `ProteinManifold.evaluateDocking` is not stubbed.
 

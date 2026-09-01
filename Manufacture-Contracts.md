@@ -1,7 +1,7 @@
 # Manufacture contracts — SOP-as-contract, not a cookbook
 
 **Status: LOOK LIVE — 2026-08-25 · CLASS + URL + sha256**  
-**Program:** [Discoveries by user](Discoveries-By-User.md) · [Known discoveries](Known-Discoveries-Index.md)
+**Program:** [Discoveries by user](Discoveries-By-User) · [Known discoveries](Known-Discoveries-Index)
 
 | Surface | URL | Grade |
 |---|---|---|

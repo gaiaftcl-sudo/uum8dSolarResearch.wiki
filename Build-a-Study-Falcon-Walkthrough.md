@@ -1,8 +1,8 @@
 # Build a study on Affine.Earth — Falcon walkthrough
 
-**Status: teaching surface — claim page and IDE template are live.** **DATA this morning:** Falcon 9 Starlink Group 10-49 lifted **2026-08-25T09:33:38Z** from SLC-40. One tap: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) · [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) · charter [Study 02](Study-02-Launch-Ionospheric-Holes.md) · [regulatory alarm](Study-02-Regulatory-Alarm.md) (package ready, no receipt id). Float heatmap is the old court. 900 km is **cited / not measured**. IGR waits **~2026-08-26T17:00Z**.
+**Status: teaching surface — claim page and IDE template are live.** **DATA this morning:** Falcon 9 Starlink Group 10-49 lifted **2026-08-25T09:33:38Z** from SLC-40. One tap: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) · [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) · charter [Study 02](Study-02-Launch-Ionospheric-Holes) · [regulatory alarm](Study-02-Regulatory-Alarm) (package ready, no receipt id). Float heatmap is the old court. 900 km is **cited / not measured**. IGR waits **~2026-08-26T17:00Z**.
 
-**This page teaches. The prove plan tests.** The test contract is [Researcher IDE + court loop — test plan](Researcher-IDE-Test-Plan.md). Claim UI: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html). IDE template: [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage). This page does not fork a second UI. Every other shear study is graded on the [language-games study board](Language-Games-Study-Board.md) — live vs DARK, measured receipt, developer value.
+**This page teaches. The prove plan tests.** The test contract is [Researcher IDE + court loop — test plan](Researcher-IDE-Test-Plan). Claim UI: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html). IDE template: [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage). This page does not fork a second UI. Every other shear study is graded on the [language-games study board](Language-Games-Study-Board) — live vs DARK, measured receipt, developer value.
 
 Registry: `earth.affine/math-court` `2026.8.24`. Public clients: [uum8dSolarResearch](https://github.com/gaiaftcl-sudo/uum8dSolarResearch).
 
@@ -15,7 +15,7 @@ Registry: `earth.affine/math-court` `2026.8.24`. Public clients: [uum8dSolarRese
 | **Study 02 charter** | The sealed shear: Falcon 9 F-region hole, Vandenberg 2023-07-19 founding event, corridor + clock + 1–3 h recovery. Adversaries: Gannon, Hunga Tonga, Falcon deorbit burns. | Not an ozone court. Not a crop court. Not a phytoplankton court. |
 | **Damage app (graphic example)** | Three panels that *read sealed integers* the live courts already accept — then *cite* ozone / UV-B, jet-stream / crops, and phytoplankton as literature the per-launch TEC ledger must inform. | Not a second law. Not a health-court ozone grade. Not invented floats. |
 
-The charter is [Study 02 — Launch ionospheric holes](Study-02-Launch-Ionospheric-Holes.md). Open it first. The graphic app is [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) — three cited panels that POST the integers below. Researchers generate the same files in the IDE template `falcon-damage`.
+The charter is [Study 02 — Launch ionospheric holes](Study-02-Launch-Ionospheric-Holes). Open it first. The graphic app is [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) — three cited panels that POST the integers below. Researchers generate the same files in the IDE template `falcon-damage`.
 
 The `health` court PK is `mass_milli` / `vol_milli`. That is dose concentration. It is not ozone DU, not UV-B, not crops, not phytoplankton. A panel that paints those words must say **cited** next to the integer it actually sealed.
 
@@ -78,7 +78,7 @@ POST https://affine.earth/language-invariant/game/{domain}/ingest
 
 `wallet_hash` is optional. Absence of `source` is not.
 
-Explorer (every role, measured refusals): [Affine-Earth Lattice Endpoints](Affine-Earth-Lattice-Endpoints.md) and the public [uum8dSolarResearch wiki](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/Affine-Earth-Lattice-Endpoints). Bind MCP at `https://affine.earth/language-invariant/mcp` — registry `earth.affine/math-court`.
+Explorer (every role, measured refusals): [Affine-Earth Lattice Endpoints](Affine-Earth-Lattice-Endpoints) and the public [uum8dSolarResearch wiki](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/Affine-Earth-Lattice-Endpoints). Bind MCP at `https://affine.earth/language-invariant/mcp` — registry `earth.affine/math-court`.
 
 ### Bind the courts that exist
 
@@ -177,7 +177,7 @@ One Swift law, compiled to the cell and to wasm32. One MCP catalog. Nine courts.
 
 You do **not** stand up a second court in Python or Node. You do **not** re-implement the shear. You look at the catalog, you post integers that already have names, you compile in the IDE the OS already serves, you grant a public GET.
 
-That is the example. Falcon is first. Study 09 convective, Study 03 flare SIDs, and the rest reuse this same four-act loop. No new login. Molecule studies ([14](Study-14-Protein-Lattice-Manifold.md) · [15](Study-15-Skala-DFT-Shear.md)) use those same four acts; the health court is PK dose (`mass_milli`/`vol_milli`), not a binding pocket.
+That is the example. Falcon is first. Study 09 convective, Study 03 flare SIDs, and the rest reuse this same four-act loop. No new login. Molecule studies ([14](Study-14-Protein-Lattice-Manifold) · [15](Study-15-Skala-DFT-Shear)) use those same four acts; the health court is PK dose (`mass_milli`/`vol_milli`), not a binding pocket.
 
 ---
 
@@ -216,10 +216,10 @@ Look never writes `localStorage`. Seal lives in `affine.identity.v1` as a hash, 
 
 | Page | Job | Inbound |
 |---|---|---|
-| [Study 02 — Launch ionospheric holes](Study-02-Launch-Ionospheric-Holes.md) | Sealed Falcon 9 F-region-hole charter. Science. | Index, this walkthrough, lattice, prove plan. |
-| [Researcher IDE + court loop — test plan](Researcher-IDE-Test-Plan.md) | How we prove look / claim / build / share. Test contract. | Study 02 (`ee75e210`), this walkthrough. |
-| [Affine-Earth Lattice Endpoints](Affine-Earth-Lattice-Endpoints.md) | Live court POST map, refusals, MCP bind. | Look tab overflow, this walkthrough, public clients wiki. |
-| [Shear Studies Index](Shear-Studies-Index.md) | Program board. Study 02 status: LIVE CLAIM. | Home, readers’ guide. |
+| [Study 02 — Launch ionospheric holes](Study-02-Launch-Ionospheric-Holes) | Sealed Falcon 9 F-region-hole charter. Science. | Index, this walkthrough, lattice, prove plan. |
+| [Researcher IDE + court loop — test plan](Researcher-IDE-Test-Plan) | How we prove look / claim / build / share. Test contract. | Study 02 (`ee75e210`), this walkthrough. |
+| [Affine-Earth Lattice Endpoints](Affine-Earth-Lattice-Endpoints) | Live court POST map, refusals, MCP bind. | Look tab overflow, this walkthrough, public clients wiki. |
+| [Shear Studies Index](Shear-Studies-Index) | Program board. Study 02 status: LIVE CLAIM. | Home, readers’ guide. |
 
 ### Pages this example needs
 

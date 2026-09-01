@@ -12,7 +12,7 @@
 
 Where the sky is about to break open, and how far ahead that is knowable. Study 09 binds three observing networks into a fourth globe layer on Affine.Earth OS: **aircraft traffic**, **atmosphere**, and **solar heating**. The shear is shape — cap break on a boundary — not raw CAPE magnitude.
 
-Program links: [Shear Studies Index](Shear-Studies-Index.md) · [Shear Studies White Paper](../../../wiki/Shear-Studies-White-Paper.md) · [Readers Guide](../../../wiki/Shear-Studies-Readers-Guide.md) · OpenUSD ATC live: `/language-game/openusd/`
+Program links: [Shear Studies Index](Shear-Studies-Index) · [Shear Studies White Paper](Shear-Studies-White-Paper) · [Readers Guide](Shear-Studies-Readers-Guide) · OpenUSD ATC live: `/language-game/openusd/`
 
 ---
 
@@ -41,7 +41,7 @@ Program links: [Shear Studies Index](Shear-Studies-Index.md) · [Shear Studies W
 
 Companion nulls seal separately. LAW 3: a miss is **CURE** — never renamed to CALORIE.
 
-Swift SoT: `Study09FrozenThresholds` in `cells/xcode/Sources/InvariantCompiler/Study09GlobalConvectiveBond.swift`.
+Swift SoT: `Study09FrozenThresholds` in the shipped substrate.
 
 ---
 

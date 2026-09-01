@@ -1,7 +1,7 @@
 # Study 17 — Chemistry (InChIKey / CID)
 
 **Status: LAW FROZEN + LIVE CLAIM — 2026-08-24 · CID 2244 CALORIE**  
-**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 16](Study-16-Disease-Type.md) · [Study 18](Study-18-Material-STD.md) · [Known molecular discoveries](Known-Molecular-Discoveries.md)
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Study 16](Study-16-Disease-Type) · [Study 18](Study-18-Material-STD) · [Known molecular discoveries](Known-Molecular-Discoveries)
 
 | Surface | URL / key | Grade |
 |---|---|---|
@@ -14,13 +14,13 @@
 
 The win is the **verified bond** to a public compound identity. SMILES is a cookbook, not this court. Float MW / logP are not a verdict.
 
-Chemist door: [Discoveries by user](Discoveries-By-User.md) · IDE [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi).
+Chemist door: [Discoveries by user](Discoveries-By-User) · IDE [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi).
 
 Fixture this hour (PubChem PUG): CID **2244** aspirin · **962** water · **702** ethanol · **5291** imatinib · **123631** gefitinib · **176870** erlotinib.
 
-**Combinations** with a PDB id: [Combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 14](Study-14-Protein-Lattice-Manifold.md). Two keys, not a dock.
+**Combinations** with a PDB id: [Combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 14](Study-14-Protein-Lattice-Manifold). Two keys, not a dock.
 
-**Manufacture contract:** CLASS `chemical` for CID 2244. [Manufacture contracts](Manufacture-Contracts.md).
+**Manufacture contract:** CLASS `chemical` for CID 2244. [Manufacture contracts](Manufacture-Contracts).
 
 **Using something that is not accurate (because it shears) may not be useless — it may be dangerous.**
 

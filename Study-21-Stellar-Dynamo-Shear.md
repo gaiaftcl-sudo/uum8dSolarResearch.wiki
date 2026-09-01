@@ -1,16 +1,16 @@
 # Study 21 — Stellar dynamo shear (integer step court)
 
 **Status: LAW FROZEN + LIVE CLAIM — 2026-08-25 · integer step court, not a Kepler/TESS observation**  
-**Lead corpus (read first):** [Impact study — the stellar dynamo kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot.md)  
-**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Death of continuous shear](Death-of-Continuous-Shear.md) · [Fourier Phantom](Impact-Study-Fourier-Phantom.md)
+**Lead corpus (read first):** [Impact study — the stellar dynamo kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot)  
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Death of continuous shear](Death-of-Continuous-Shear) · [Fourier Phantom](Impact-Study-Fourier-Phantom)
 
 This study is the kill shot against the continuum. Astrophysicists have been wrestling with this exact anomaly—which they term “weakened magnetic braking”—for years. They built gyrochronology on a continuous curve that assumes stellar rotation slows down indefinitely. When asteroseismology revealed that older stars rotate much faster than these continuous models predict, the community was forced to invent a “critical Rossby number” to explain a sudden collapse of the global dynamo. They are patching a broken continuous PDE with synthetic variables.
 
-The architecture proof is on the [kill-shot page](Impact-Study-Stellar-Dynamo-Kill-Shot.md). This charter names the old equations, the new law, the IDE hash, and the honest court grade.
+The architecture proof is on the [kill-shot page](Impact-Study-Stellar-Dynamo-Kill-Shot). This charter names the old equations, the new law, the IDE hash, and the honest court grade.
 
 | Surface | URL / key | Grade |
 |---|---|---|
-| Kill-shot narrative | [Impact-Study-Stellar-Dynamo-Kill-Shot](Impact-Study-Stellar-Dynamo-Kill-Shot.md) · [affine story](https://affine.earth/language-game/#story/Impact-Study-Stellar-Dynamo-Kill-Shot) | lead corpus |
+| Kill-shot narrative | [Impact-Study-Stellar-Dynamo-Kill-Shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · [affine story](https://affine.earth/language-game/#story/Impact-Study-Stellar-Dynamo-Kill-Shot) | lead corpus |
 | Claim UI | https://affine.earth/language-game/study-21-dynamo.html | POST `dynamo` ingest |
 | IDE | https://affine.earth/language-game/ide.html#stellar-dynamo | integer `q`,`r`,`n`,`d` |
 | Look | https://affine.earth/language-game/#researcher | GET only |
@@ -60,7 +60,7 @@ Gyrochronology and continuous MHD. Spin decay and dynamo braking as continuous D
 
 - **Topological invariant:** stellar magnetic topology is an exact integer linking class on the orientable 8D flat torus. Dipole→multipole is a discrete Jordan swap, not continuous field attenuation.
 - **Discrete braking:** angular momentum steps in exact rationals \(n/d\), unbounded string/limb so register-width does not shear.
-- **Polytope plasma volume:** convective zone mass and flux linkage as Ehrhart \(\Delta^{8}h(0)/8!\) — [Study 11](Study-11-Ehrhart-Volume-Shear.md). Cross-see [Study 12](Study-12-Quantum-Parallel-Repetition-Shear.md) for \(W_n\) and [Study 13](Study-13-Connes-Rigidity-Shear.md) for \(L(w)=(q,r)\).
+- **Polytope plasma volume:** convective zone mass and flux linkage as Ehrhart \(\Delta^{8}h(0)/8!\) — [Study 11](Study-11-Ehrhart-Volume-Shear). Cross-see [Study 12](Study-12-Quantum-Parallel-Repetition-Shear) for \(W_n\) and [Study 13](Study-13-Connes-Rigidity-Shear) for \(L(w)=(q,r)\).
 
 **Proves:** Middle-aged stellar magnetic transition is a deterministic integer step function.  
 **Solves:** The “solar midlife crisis” phantom and artificial dynamo breakdown terms — as a court.
@@ -87,9 +87,9 @@ Dead-equation keys `k` / `omega` / `eta` / `rossby` even as integers → `REFUSE
 
 | cited_id | Integers | Source |
 |---|---|---|
-| `z2-a2b-half-step` | \((q,r)=(0,1)\) · \(n/d=1/2\) | [Study 13](Study-13-Connes-Rigidity-Shear.md) word `Z2_a2b` linking `(0,1)` plus a well-formed rational half-step |
+| `z2-a2b-half-step` | \((q,r)=(0,1)\) · \(n/d=1/2\) | [Study 13](Study-13-Connes-Rigidity-Shear) word `Z2_a2b` linking `(0,1)` plus a well-formed rational half-step |
 
-No Kepler / TESS \(B\) is invented. Study 09 convective is LIVE and is a **different** court — [Study 09](Study-09-Global-Convective-Bond.md).
+No Kepler / TESS \(B\) is invented. Study 09 convective is LIVE and is a **different** court — [Study 09](Study-09-Global-Convective-Bond).
 
 ---
 
@@ -134,4 +134,4 @@ Landed also on [Impact-Study-Death-of-Continuous-Shear §6](Impact-Study-Death-o
 - Does not fill OPEN 03 / 05 / 08
 - Does not host occupancy / docking
 
-Swift: `cells/xcode/Sources/InvariantCompiler/StellarDynamoCourt.swift` · domain `dynamo` in `LatticeDomainIntegration.swift`.
+Swift: the shipped substrate · domain `dynamo` in `LatticeDomainIntegration.swift`.

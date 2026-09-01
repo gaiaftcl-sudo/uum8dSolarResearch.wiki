@@ -115,7 +115,7 @@ All three losses are graded as losses and published as losses. There is no outco
 
 ## Act 1 — the gate, run 2026-08-27
 
-The engine is one Swift source file, `courts/study-28-wetbulb/study28-court.swift` in the uum8dSolarResearch repository, compiled with `swiftc -O` and nothing else. The exact arm computes every verdict in big-integer rational arithmetic — addition, subtraction, multiplication, and cross-multiplied comparison only; no division, no GCD, no float anywhere in a verdict — with the sign-correct truncated-Taylor exp intervals of Crossing B. The float arms run in IEEE-754 binary64 with the platform libm exactly as frozen; libm identity recorded in every run: **Apple libSystem, macOS Version 27.0 (Build 26A5416b)**. The full run log is `courts/study-28-wetbulb/court-run-2.log`.
+The engine is one Swift source file, `courts/study-28-wetbulb/study28-court.swift` in this repository, compiled with `swiftc -O` and nothing else. The exact arm computes every verdict in big-integer rational arithmetic — addition, subtraction, multiplication, and cross-multiplied comparison only; no division, no GCD, no float anywhere in a verdict — with the sign-correct truncated-Taylor exp intervals of Crossing B. The float arms run in IEEE-754 binary64 with the platform libm exactly as frozen; libm identity recorded in every run: **Apple libSystem, macOS Version 27.0 (Build 26A5416b)**. The full run log is `courts/study-28-wetbulb/court-run-2.log`.
 
 **The corpus, pinned byte-exact** (S3 mirror `noaa-global-hourly-pds.s3.amazonaws.com/2025/<station>.csv`, all fetched and HEAD-receipted 2026-08-27):
 

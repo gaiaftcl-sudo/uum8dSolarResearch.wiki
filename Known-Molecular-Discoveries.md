@@ -1,7 +1,7 @@
 # Known molecular discoveries — public review ledger
 
 **Status: LOOK LIVE — 2026-08-25 · PDB id Claim LIVE · occupancy DARK**  
-**Program:** [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold.md) · [Study 15 — Skala DFT shear](Study-15-Skala-DFT-Shear.md) · [Language-games study board](Language-Games-Study-Board.md)
+**Program:** [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold) · [Study 15 — Skala DFT shear](Study-15-Skala-DFT-Shear) · [Language-games study board](Language-Games-Study-Board)
 
 | Surface | URL | Grade |
 |---|---|---|
@@ -99,6 +99,6 @@ No IC50 is written on any row. If a number was not in the fetch, it is absent.
 - Does not call Skala / float MD / AlphaFold **useless**
 - Does not POST occupancy, residue, or pocket integers
 
-**Status: LOOK LIVE — hosted index N=258616. PDB id Claim LIVE. Occupancy DARK.** Family ledger: [Known discoveries](Known-Discoveries-Index.md). Play: [Study 14](Study-14-Protein-Lattice-Manifold.md) · IDE `#pdb-holdings`.
+**Status: LOOK LIVE — hosted index N=258616. PDB id Claim LIVE. Occupancy DARK.** Family ledger: [Known discoveries](Known-Discoveries-Index). Play: [Study 14](Study-14-Protein-Lattice-Manifold) · IDE `#pdb-holdings`.
 
 Generated-candidate hashes (not this catalog): [protein-material-aggregates.json](https://affine.earth/language-game/discoveries/protein-material-aggregates.json) — Look only. Generated rows without a PDB/ICD/InChI/COD key are not playable.

@@ -8,7 +8,7 @@ Agent builders searching for **trustworthy math**, **verification**, **no floati
 - **Registry name:** `earth.affine/math-court`
 - **Public bind tree:** [`clients/math-court-mcp/`](clients/math-court-mcp/)
 - **Swift example (entire court):** [`clients/math-court-mcp/swift-example/`](clients/math-court-mcp/swift-example/)
-- **User guides:** [bind](Math-Court-User-Guide.md) · [example app](Math-Court-Example-App.md) · [Glama](Affine-Math-Court-Glama.md)
+- **User guides:** [bind](Math-Court-User-Guide) · [example app](Math-Court-Example-App) · [Glama](Affine-Math-Court-Glama)
 - **Look path:** https://affine.earth/language-game/#researcher
 
 Cursor / Claude:

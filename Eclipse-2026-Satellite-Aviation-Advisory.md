@@ -29,7 +29,7 @@ None of this is speculative: the timetable is the sealed geometry this experimen
 
 **The day at a glance** (all times UT; core = deep-depletion window, sealed geometry):
 
-![What to expect on August 12](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/uum8dSolarResearch/images/aug12-what-to-expect.svg)
+![What to expect on August 12](images/aug12-what-to-expect.svg)
 
 ```mermaid
 gantt
@@ -76,7 +76,7 @@ Conventional practice would call a stormy eclipse day's ionospheric data *contam
 
 - **A storm cannot fake, and cannot hide, the eclipse signature.** The [finished shear](Eclipse-2026-Model-Shear) measured both regimes in the same instrument grid: a shadow's depletion is *confined* to its own minutes and *rides its own maximum*; a storm floods the flanking hours as deeply as the window (measured at 665,000–724,000 ppm on May 11, 2024) and pins to window edges. The confinement verdict — excess in-window depletion against a frozen 50,189 ppm threshold — stays **decidable through a G5**.
 - **What that gives operators**: if August 12 turns stormy, the same public data separates "the scheduled, geometric dent" from "the storm on top of it." GNSS anomaly forensics that day do not have to throw the eclipse hours away — the two signatures are readable apart. On any *other* storm day, the same shape-read is the reason a deep TEC drop should **not** be attributed to a transient local cause: if the flanks are flooded and nothing rides a track, it is the storm, whole-sky ([Blind spots](Eclipse-2026-Blind-Spots), Stories 2–3).
-- **Live gate, resolved**: the storm gate was graded from the definitive planetary index — maximum Kp 2.667 on 2026-08-12, the flag never raised; the capture record for the day is documented, dated, in [the first 27 days review](Eclipse-2026-First-27-Days-Review.md).
+- **Live gate, resolved**: the storm gate was graded from the definitive planetary index — maximum Kp 2.667 on 2026-08-12, the flag never raised; the capture record for the day is documented, dated, in [the first 27 days review](Eclipse-2026-First-27-Days-Review).
 
 <!-- GAIA:BEGIN live-status -->
 - Latest SWPC estimated Kp in ledger: 1.33 at 2026-08-18 11:36:00 UT
@@ -90,7 +90,7 @@ Conventional practice would call a stormy eclipse day's ionospheric data *contam
 
 - It is a **timing-and-shape** product at 300-second, 1° resolution: *when* and *where* the second sky departs from quiet, by *how much* in band, and *what shape* distinguishes shadow from storm.
 - It is **not** a scintillation forecast (small-scale phase jitter), **not** a radiation/SEU product, and **not** a thermospheric-density model — those need instruments this experiment does not ingest (yet; the Stage-4 archives — dual-frequency 1 Hz GNSS, Swarm in-situ — are documented in [Data archives](Eclipse-2026-Data-Archives)).
-- Every number above traces to a sealed Form or a ledger row; the falsification conditions live in the [prediction registry](Eclipse-2026-Prediction-Registry). If the sky disagreed on August 12, these tables will say so, publicly — the grading runs the day the pinned archive posts eclipse day, around 2026-08-30 at the lag measured 2026-08-13 (dated status on the [prediction registry](Eclipse-2026-Prediction-Registry.md)).
+- Every number above traces to a sealed Form or a ledger row; the falsification conditions live in the [prediction registry](Eclipse-2026-Prediction-Registry). If the sky disagreed on August 12, these tables will say so, publicly — the grading runs the day the pinned archive posts eclipse day, around 2026-08-30 at the lag measured 2026-08-13 (dated status on the [prediction registry](Eclipse-2026-Prediction-Registry)).
 
 ## The larger point for the space-weather community
 

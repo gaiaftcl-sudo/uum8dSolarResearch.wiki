@@ -2,8 +2,8 @@
 
 **Status: measured 2026-08-25T21:35:58Z — one story, every step a curl or a live button.**  
 **Start:** https://affine.earth/language-game/ → https://affine.earth/language-game/ide.html#chooser  
-**Hologram:** [How the IDE hologram works](How-the-IDE-Hologram-Works.md)  
-**Doors:** [Discoveries by user](Discoveries-By-User.md)
+**Hologram:** [How the IDE hologram works](How-the-IDE-Hologram-Works)  
+**Doors:** [Discoveries by user](Discoveries-By-User)
 
 A stranger walks **one path**: Home → chooser (who I am) → **Open this door** → catalog or court with the sample already filled → that tap POSTs (or Look GETs) → **WIN + hologram + receipt on one screen** → this wiki, one paragraph, is what the seal meant.
 
@@ -89,7 +89,7 @@ Hologram on refuse: **not shown**.
 
 **Refuse example** `ZZZZ` → HTTP **400** `REFUSED_NO_STD`. Occupancy stays DARK. Health is PK dose.
 
-Charter: [Study 16](Study-16-Disease-Type.md) · [Study 14](Study-14-Protein-Lattice-Manifold.md)
+Charter: [Study 16](Study-16-Disease-Type) · [Study 14](Study-14-Protein-Lattice-Manifold)
 
 **What this meant:** the bond is holdings membership of a presented 4-char id. The hologram is the lattice raster, not 4HHB docked.
 
@@ -106,7 +106,7 @@ Charter: [Study 16](Study-16-Disease-Type.md) · [Study 14](Study-14-Protein-Lat
 | 3 | Receipt | HTTP **200** WIN `STUDY17_CHEMISTRY_INCHI_PROVEN` |
 | 4 | Hologram | **yes** — chemistry uses lattice frame proteins/frame (caption on the HUD). Not a molecule dock. sha256 `97f1bd07…0ec266` |
 
-Charter: [Study 17](Study-17-Chemistry-InChIKey.md)
+Charter: [Study 17](Study-17-Chemistry-InChIKey)
 
 **What this meant:** CID 2244 is a public compound identity. The win is the verified InChIKey/CID bond, not a pose.
 
@@ -124,7 +124,7 @@ Charter: [Study 17](Study-17-Chemistry-InChIKey.md)
 | 3b | 9008569 | HTTP **200** WIN `STUDY18_MATERIAL_STD_PROVEN` |
 | 4 | Hologram | **yes** — HUD loads proteins/frame (same URL as every WIN). Crystal raster `materials/frame` exists; HUD does not swap to it. |
 
-No synthesis steps. Charter: [Study 18](Study-18-Material-STD.md)
+No synthesis steps. Charter: [Study 18](Study-18-Material-STD)
 
 **What this meant:** diamond / graphite play as cited COD ids. Affine does not host a membrane recipe.
 
@@ -159,7 +159,7 @@ Two industry keys. Not a dock. 1N8Z has no invented ligand CID.
 | 4 | Hologram | proteins/frame · same sha |
 | 5 | **Refuse example** | POST `{hz:432.0}` → HTTP **400** `REFUSED_FLOAT` · hologram not shown |
 
-Test claim, not efficacy. Affine does not write that a frequency kills cancer. Charter: [Study 20](Study-20-Rife-Frequency.md)
+Test claim, not efficacy. Affine does not write that a frequency kills cancer. Charter: [Study 20](Study-20-Rife-Frequency)
 
 ---
 
@@ -176,7 +176,7 @@ Test claim, not efficacy. Affine does not write that a frequency kills cancer. C
 | 4 | Hologram | proteins/frame after WIN · sha256 `97f1bd07…0ec266` |
 | 5 | **Refuse example** | POST `{k:0.15}` → HTTP **400** `REFUSED_FLOAT` · hologram not shown |
 
-Court, not a Kepler/TESS B. Study 09 convective is a different court. Charter: [Study 21](Study-21-Stellar-Dynamo-Shear.md) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot.md)
+Court, not a Kepler/TESS B. Study 09 convective is a different court. Charter: [Study 21](Study-21-Stellar-Dynamo-Shear) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot)
 
 ---
 
@@ -193,7 +193,7 @@ Court, not a Kepler/TESS B. Study 09 convective is a different court. Charter: [
 
 Hologram: **yes** (Look, after contracts GET — not a WIN ingest).
 
-Charter: [Manufacture contracts](Manufacture-Contracts.md)
+Charter: [Manufacture contracts](Manufacture-Contracts)
 
 **What this meant:** CLASS + sha256 is the Look. Zero steps. The frame is the same lattice raster every other door uses.
 
@@ -204,9 +204,9 @@ Charter: [Manufacture contracts](Manufacture-Contracts.md)
 | Step | Action | Capture |
 |---|---|---|
 | 1 | GitHub wiki Home | GET https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki HTTP **200** |
-| 2 | [Discoveries by user](Discoveries-By-User.md) | GET `…/wiki/Discoveries-By-User` HTTP **200** |
+| 2 | [Discoveries by user](Discoveries-By-User) | GET `…/wiki/Discoveries-By-User` HTTP **200** |
 | 3 | One IDE hash from that table | e.g. `#stellar-dynamo` or Astrophysicist **Open this door** |
-| 4 | Kill shot SHARE | [Impact-Study-Stellar-Dynamo-Kill-Shot](Impact-Study-Stellar-Dynamo-Kill-Shot.md) · `#story/Impact-Study-Stellar-Dynamo-Kill-Shot` |
+| 4 | Kill shot SHARE | [Impact-Study-Stellar-Dynamo-Kill-Shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · `#story/Impact-Study-Stellar-Dynamo-Kill-Shot` |
 
 Affine story copies: https://affine.earth/language-game/#story/Low-Friction-User-Flows · `#story/How-the-IDE-Hologram-Works` · `#story/Home` · `#story/Discoveries-By-User` · `#story/Known-Molecular-Discoveries` · `#story/Study-14-Protein-Lattice-Manifold`
 

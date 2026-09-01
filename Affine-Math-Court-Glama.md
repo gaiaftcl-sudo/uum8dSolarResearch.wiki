@@ -32,19 +32,19 @@ These are **wired fixtures**. A presented configuration is verified. An unknown 
 
 | Study | Legacy pitch | Affine lock | Call this tool |
 |---|---|---|---|
-| [22 — 2-local Hamiltonian](Study-22-QMA-2-Local-Hamiltonian.md) | VQE / continuous \(e^{-iHt}\) | energy **−1/1** | `execute_2local_hamiltonian` |
-| [23 — Spin-glass / TIM](Study-23-QMA-Spin-Glass.md) | D-Wave analog / QMC sign problem | energy **−1** | `route_spin_glass_manifold` |
-| [24 — N-representability](Study-24-QMA-N-Representability.md) | Float SDP / wave amplitudes | **WIN** | `verify_n_representability` |
-| [25 — Matrix permanent](Study-25-Exact-Permanent.md) | Float boson-sampling “supremacy” | permanent **6** | `execute_exact_permanent` |
+| [22 — 2-local Hamiltonian](Study-22-QMA-2-Local-Hamiltonian) | VQE / continuous \(e^{-iHt}\) | energy **−1/1** | `execute_2local_hamiltonian` |
+| [23 — Spin-glass / TIM](Study-23-QMA-Spin-Glass) | D-Wave analog / QMC sign problem | energy **−1** | `route_spin_glass_manifold` |
+| [24 — N-representability](Study-24-QMA-N-Representability) | Float SDP / wave amplitudes | **WIN** | `verify_n_representability` |
+| [25 — Matrix permanent](Study-25-Exact-Permanent) | Float boson-sampling “supremacy” | permanent **6** | `execute_exact_permanent` |
 
 Same fixtures accept `math_court` with domains `qma_2local`, `qma_spinglass`, `qma_nrep`, `qma_permanent`.
 
-Full algorithm map: [Quantum algorithms inventory](Quantum-Algorithms-Inventory.md). vQbit law: [UUM-8D + vQbit](UUM-8D-vQbit-Integer-Relationships.md).
+Full algorithm map: [Quantum algorithms inventory](Quantum-Algorithms-Inventory). vQbit law: [UUM-8D + vQbit](UUM-8D-vQbit-Integer-Relationships).
 
 ## The 43 live tools (measured 2026-08-27, post-roll)
 
 Live HTTP: `POST https://affine.earth/language-invariant/mcp` `tools/list` → HTTP 200, **43 names** after the 2026-08-27 cell roll (the 23 below plus the 20 QC verifiers listed in the next section).  
-In-repo mirror: `cells/xcode/Resources/language-game/mcp-tools.json` · `CapabilityRegistry.servableEntries`.  
+In-repo mirror: the shipped resource tree · `CapabilityRegistry.servableEntries`.  
 If those two disagree, the live HTTP wins. Re-measure: `bash clients/math-court-mcp/prove-live-court.sh`.
 
 | # | Tool | Role |
@@ -79,19 +79,19 @@ Five catalogued **ABSENT** rows (`mcpTool: false`, empty primitive) are **not** 
 
 **ON GLAMA (live 43).** If a name is in the live `tools/list`, it is on affine.earth MCP and any Glama agent can call it. Studies **22–25** are on that court (`execute_2local_hamiltonian`, `route_spin_glass_manifold`, `verify_n_representability`, `execute_exact_permanent`, plus `math_court` domains `qma_*`). Studies **11–13** use `math_court` domains `geometry`, `chance`, `algebra`. Fixtures and the caller: `clients/math-court-mcp/fixtures/live-court-studies.json` · `bash clients/math-court-mcp/prove-live-court.sh`.
 
-**LIVE ON GLAMA — 20 QC verifiers, rolled 2026-08-27.** Law: `QCCourtLaw.swift` (9/9 law tests, floats refused at the wire). Membrane: `CapabilityRegistry` + `CertifiedUserMCPMembrane` + `AffineMathCourt.qc`. Live `tools/list` is **43**, and every one of the 20 answered its fixture WIN with its `AFFINE_QC_*` PROVEN marker on the public apex (receipt above). Names: `verify_shor_witness`, `verify_period`, `verify_grover`, `verify_qft_phases`, `verify_qpe_phase`, `verify_hhl`, `verify_deutsch_jozsa`, `verify_bernstein_vazirani`, `verify_simon`, `verify_amplitude_amplification`, `verify_amplitude_estimation`, `verify_phase_kickback`, `verify_quantum_walk`, `verify_vqe_energy`, `verify_qaoa_energy`, `verify_quantum_counting`, `verify_teleport`, `verify_superdense`, `verify_bell_measurement`, `verify_topological_word`. Call table: [Conjecture Alignment](Conjecture-Alignment-UUM8D.md). These grade a **presented** witness. They do not search an unknown period, marked item, or variational landscape. `vmNotConnected` catalog bodies are not this surface.
+**LIVE ON GLAMA — 20 QC verifiers, rolled 2026-08-27.** Law: `QCCourtLaw.swift` (9/9 law tests, floats refused at the wire). Membrane: `CapabilityRegistry` + `CertifiedUserMCPMembrane` + `AffineMathCourt.qc`. Live `tools/list` is **43**, and every one of the 20 answered its fixture WIN with its `AFFINE_QC_*` PROVEN marker on the public apex (receipt above). Names: `verify_shor_witness`, `verify_period`, `verify_grover`, `verify_qft_phases`, `verify_qpe_phase`, `verify_hhl`, `verify_deutsch_jozsa`, `verify_bernstein_vazirani`, `verify_simon`, `verify_amplitude_amplification`, `verify_amplitude_estimation`, `verify_phase_kickback`, `verify_quantum_walk`, `verify_vqe_energy`, `verify_qaoa_energy`, `verify_quantum_counting`, `verify_teleport`, `verify_superdense`, `verify_bell_measurement`, `verify_topological_word`. Call table: [Conjecture Alignment](Conjecture-Alignment-UUM8D). These grade a **presented** witness. They do not search an unknown period, marked item, or variational landscape. `vmNotConnected` catalog bodies are not this surface.
 
 **STILL NOT TOOLS.** `run_quantum_algorithm`, miner verbs, ECDLP-from-Q, VQE optimizer, QAOA pulses. Lean / substrate stay the research engines. Typed `AlgorithmCatalog` shells still throw `vmNotConnected` — do not expose those.
 
 | Research object | Where it actually runs |
 |---|---|
 | Shor / period / Grover / QFT / QPE court | Named MCP tools above (after deploy) · local `swift test --package-path LatticeRender --filter QCCourtLaw` |
-| Shor witness Lean | `cd proof/lean && lake build FirstRoars.ShorWitnessCertifier` · [Lion-Shor-Witness-Certifier](Lion-Shor-Witness-Certifier.md) |
-| Shor ECDLP substrate | `cells/xcode/Sources/ShorECDLPSubstrate/` · Lean `ShorECDLP.lean` |
+| Shor witness Lean | `cd proof/lean && lake build FirstRoars.ShorWitnessCertifier` · [Lion-Shor-Witness-Certifier](Lion-Shor-Witness-Certifier) |
+| Shor ECDLP substrate | the shipped substrate · Lean `ShorECDLP.lean` |
 | Studies 12–13 local prover | `gaiaftcl prove conjecture-workload` |
 | Miner verbs | `mine`, `isolate`, `sha256d`, `submitblock`, `nphard` — unproven, off `tools/list` |
 
-Full map: [Quantum algorithms inventory](Quantum-Algorithms-Inventory.md).
+Full map: [Quantum algorithms inventory](Quantum-Algorithms-Inventory).
 
 ## Run it yourself
 

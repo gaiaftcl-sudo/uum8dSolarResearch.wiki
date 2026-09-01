@@ -4,7 +4,7 @@ A rocket's second stage burns through the one layer of the sky that carries long
 
 That is the shape this study grades. A hole ~900 km across, punched along a published track, opening 5–15 minutes after a liftoff second the operator announces in advance, and healing by plasma diffusion in 1–3 hours (Falcon-9-class F-region holes; the Saturn-V-class founding event ran ~4 h). Around it, on the biggest events, a ring: circular shock-acoustic waves expanding at 629–726 m/s (FORMOSAT-5, 2017 — the largest on record).
 
-The sky writes geometry, and geometry cannot lie. The eclipse study (Study 1 — see [Eclipse 2026 — Overview](Eclipse-2026-Overview.md)) proved the method on a Moon-driven clock: a frozen exact-integer law, an adversary that mimics magnitude but not shape, predictions sealed 27 days ahead. This study runs the same shear recipe on a forcing with a *weekly* clock instead of a yearly one — the fastest forcing cadence in the program.
+The sky writes geometry, and geometry cannot lie. The eclipse study (Study 1 — see [Eclipse 2026 — Overview](Eclipse-2026-Overview)) proved the method on a Moon-driven clock: a frozen exact-integer law, an adversary that mimics magnitude but not shape, predictions sealed 27 days ahead. This study runs the same shear recipe on a forcing with a *weekly* clock instead of a yearly one — the fastest forcing cadence in the program.
 
 ## This morning — Starlink Group 10-49 (DATA)
 
@@ -204,7 +204,7 @@ Kindat 3500 is the primary grading surface. Kindat 3505 is used only for high-re
 
 ## The adversary
 
-The adversary mimics magnitude. It cannot mimic shape. That gap is the shear — the same cut the eclipse study made against the Gannon superstorm ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear.md)).
+The adversary mimics magnitude. It cannot mimic shape. That gap is the shear — the same cut the eclipse study made against the Gannon superstorm ([Eclipse 2026 — Model shear](Eclipse-2026-Model-Shear)).
 
 **Why it mimics.** Geomagnetic-storm negative phases deplete midlatitude total electron content (TEC — the column count of free electrons a radio signal must cross, measured in TEC units, TECu) by tens of TECu for hours — the Gannon G5 superstorm (2024-05-10, SSC 17:05 UT, Dst −412 nT, Kp 9) drove −20 to −25 TECu over Europe and daytime depletions exceeding −35 TECu persisting 18 h at 30–50°N. That is deeper and 6–10× longer-lived than any launch hole. Storm LSTIDs — large-scale traveling ionospheric disturbances (TIDs) — and impulsive-event TIDs travel at 300–1000 m/s (REPORTED via search) — the same band as launch shock-acoustic waves (FORMOSAT-5: 629–726 m/s). A TEC dip of 2–70% with wave activity is, pointwise, indistinguishable from a launch signature. Magnitude alone decides nothing here.
 

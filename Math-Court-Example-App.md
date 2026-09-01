@@ -5,8 +5,8 @@ Source: [`clients/math-court-mcp/swift-example/`](https://github.com/gaiaftcl-su
 
 This is the public example of how to use Glama / affine.earth and the **entire** Math Court. The process computes **no verdict**. It posts decimal strings to the nine cells and prints LIVE or LEARN.
 
-Bind-only guide (Cursor / curl): [Math Court user guide](Math-Court-User-Guide.md)  
-Why it matters: [Math Court on Glama](Affine-Math-Court-Glama.md)
+Bind-only guide (Cursor / curl): [Math Court user guide](Math-Court-User-Guide)  
+Why it matters: [Math Court on Glama](Affine-Math-Court-Glama)
 
 ---
 

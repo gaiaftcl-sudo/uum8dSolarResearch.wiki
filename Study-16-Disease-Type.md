@@ -1,7 +1,7 @@
 # Study 16 — Disease type (ICD / DOID)
 
 **Status: LAW FROZEN + LIVE CLAIM — 2026-08-24 · E11 / DOID:9352 CALORIE · generated nicknames REFUSED_NO_STD**  
-**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold.md) · [Study 17](Study-17-Chemistry-InChIKey.md) · [Study 18](Study-18-Material-STD.md)
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold) · [Study 17](Study-17-Chemistry-InChIKey) · [Study 18](Study-18-Material-STD)
 
 | Surface | URL / key | Grade |
 |---|---|---|
@@ -97,4 +97,4 @@ Fetched OLS4 HTTP 200 **2026-08-25T11:19:20Z**. ICD-11 WHO `id.who.int` HTTP **4
 - Does not fill OPEN 03 / 05 / 08
 - Does not host SOP step bodies
 
-Swift: `cells/xcode/Sources/InvariantCompiler/IndustryStandardCourts.swift` · domain `disease` in `LatticeDomainIntegration.swift`.
+Swift: the shipped substrate · domain `disease` in `LatticeDomainIntegration.swift`.

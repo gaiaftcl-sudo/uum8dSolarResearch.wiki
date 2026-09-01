@@ -1,17 +1,17 @@
 # Study 14 — Protein lattice manifold
 
 **Status: LAW FROZEN + LIVE CLAIM — 2026-08-24 · PDB id court · occupancy DARK**  
-**Program:** [Language-games study board](Language-Games-Study-Board.md) · [Study 15 — Skala DFT shear](Study-15-Skala-DFT-Shear.md) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm.md)
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Study 15 — Skala DFT shear](Study-15-Skala-DFT-Shear) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm)
 
 | Surface | URL / key | Cited vs sealed |
 |---|---|---|
 | Claim UI | https://affine.earth/language-game/study-14-pdb.html | POST `pdb` ingest · `pdb_id` |
 | IDE | https://affine.earth/language-game/ide.html#pdb-holdings | GET catalog · POST a presented 4-char id |
 | Look | https://affine.earth/language-game/#researcher · [catalog GET](https://affine.earth/language-game/discoveries/catalog.json) | GET only. credentials omit. Holdings **N=258616**. |
-| Review ledger | [Known molecular discoveries](Known-Molecular-Discoveries.md) · IDE `#discovery-review` | **LOOK LIVE** — play the id on `#pdb-holdings`. |
+| Review ledger | [Known molecular discoveries](Known-Molecular-Discoveries) · IDE `#discovery-review` | **LOOK LIVE** — play the id on `#pdb-holdings`. |
 | Court | `POST /language-invariant/game/pdb/ingest` | format + holdings membership of a **presented** id. Unknown id → `REFUSED_NO_STD`. |
 | Occupancy / pocket | complementary occupancy is the grammar, not a dock | **DARK** |
-| Industry siblings | [Study 16 ICD](Study-16-Disease-Type.md) · [Study 17 InChIKey](Study-17-Chemistry-InChIKey.md) · [Study 18 material STD](Study-18-Material-STD.md) · [user doors](Discoveries-By-User.md) | **LAW FROZEN** — generated nicknames are not these keys |
+| Industry siblings | [Study 16 ICD](Study-16-Disease-Type) · [Study 17 InChIKey](Study-17-Chemistry-InChIKey) · [Study 18 material STD](Study-18-Material-STD) · [user doors](Discoveries-By-User) | **LAW FROZEN** — generated nicknames are not these keys |
 | `health` court | `mass_milli` / `vol_milli` | PK **dose**. Not a binding pocket. Not ozone. |
 | Study 11 `geometry` | `polytope_id` + `dilation` | Ehrhart volume. **Not** a protein fold. |
 | Humanity | Small- and large-molecule discovery without a moving DFT baseline | **Using something that is not accurate (because it shears) may not be useless — it may be dangerous.** |
@@ -114,15 +114,15 @@ This is Look → Claim → Build → Share applied to a **public discovery ledge
 
 **Instructions** means public, labeled, cited: INN, indication (on the source document), PDB / PubChem / ChEMBL / DailyMed id, manufacture *class* (recombinant / chemical / extracted) from FDA / EMA / label / PDB, and links to that document. It does **not** mean a step-by-step synthesis. C-007: no pathogen enhancement, no military, no unpublished manufacture.
 
-Low-friction walk (chooser → **4HHB** / **2HYY** → WIN + hologram): [Low-friction user flows](Low-Friction-User-Flows.md#protein). Hologram is the existing proteins/frame, not a dock: [How the IDE hologram works](How-the-IDE-Hologram-Works.md).
+Low-friction walk (chooser → **4HHB** / **2HYY** → WIN + hologram): [Low-friction user flows](Low-Friction-User-Flows.md#protein). Hologram is the existing proteins/frame, not a dock: [How the IDE hologram works](How-the-IDE-Hologram-Works).
 
-Walk: [Known molecular discoveries](Known-Molecular-Discoveries.md) · [catalog JSON](https://affine.earth/language-game/discoveries/catalog.json) · [IDE `#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) · claim [study-14-pdb.html](https://affine.earth/language-game/study-14-pdb.html) · Look panel [\#researcher](https://affine.earth/language-game/#researcher). Generated-candidate hashes (not playable without an industry key): [protein-material-aggregates.json](https://affine.earth/language-game/discoveries/protein-material-aggregates.json) · IDE [`#protein-material-look`](https://affine.earth/language-game/ide.html#protein-material-look).
+Walk: [Known molecular discoveries](Known-Molecular-Discoveries) · [catalog JSON](https://affine.earth/language-game/discoveries/catalog.json) · [IDE `#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) · claim [study-14-pdb.html](https://affine.earth/language-game/study-14-pdb.html) · Look panel [\#researcher](https://affine.earth/language-game/#researcher). Generated-candidate hashes (not playable without an industry key): [protein-material-aggregates.json](https://affine.earth/language-game/discoveries/protein-material-aggregates.json) · IDE [`#protein-material-look`](https://affine.earth/language-game/ide.html#protein-material-look).
 
-**Combinations (pdb + CID):** appoint two keys that already pass their own courts. [Combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · IDE [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 17](Study-17-Chemistry-InChIKey.md). 1N8Z has no small-molecule CID. Occupancy stays DARK.
+**Combinations (pdb + CID):** appoint two keys that already pass their own courts. [Combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · IDE [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 17](Study-17-Chemistry-InChIKey). 1N8Z has no small-molecule CID. Occupancy stays DARK.
 
-**Hologram after WIN:** existing lattice frame GET `/language-invariant/game/proteins/frame?w=512&h=512&t=800`, not a dock. This hour sha256 `97f1bd07ae7d77e867c9708d601ff92edefab20a4aba628084ca37ddb20ec266`. [How the IDE hologram works](How-the-IDE-Hologram-Works.md).
+**Hologram after WIN:** existing lattice frame GET `/language-invariant/game/proteins/frame?w=512&h=512&t=800`, not a dock. This hour sha256 `97f1bd07ae7d77e867c9708d601ff92edefab20a4aba628084ca37ddb20ec266`. [How the IDE hologram works](How-the-IDE-Hologram-Works).
 
-**Manufacture contract:** [Manufacture contracts](Manufacture-Contracts.md) · `#manufacture-look`. CLASS_ABSENT for the PDB archive row.
+**Manufacture contract:** [Manufacture contracts](Manufacture-Contracts) · `#manufacture-look`. CLASS_ABSENT for the PDB archive row.
 
 ### Skala contrast (one paragraph)
 
@@ -141,7 +141,7 @@ Sheared tools — Skala, float MD, AlphaFold — are **not accurate due to shear
 - Does not invent discovery rows or IC50
 - Does not write a synthesis cookbook — instructions are source links + cited manufacture class
 
-Cross-link: [Study 15](Study-15-Skala-DFT-Shear.md) · [Known molecular discoveries](Known-Molecular-Discoveries.md) measures Skala 1.1 from their pages and contrasts methods. Edge word on unbound mass / fold remains ***not known***.
+Cross-link: [Study 15](Study-15-Skala-DFT-Shear) · [Known molecular discoveries](Known-Molecular-Discoveries) measures Skala 1.1 from their pages and contrasts methods. Edge word on unbound mass / fold remains ***not known***.
 
 ---
 
