@@ -3,7 +3,7 @@
 **Status: MEASURED 2026-08-27 from live HTTP + this git.**  
 **Not a capability brochure.** A row is live on Glama only if the live `tools/list` names it. Mentions in `QuantumShearMap` are literature, not court tools.
 
-If it is on affine.earth MCP, it is available. Live `tools/list` is the live list. QC-001…019 verifiers are **wired in this git** (`QCCourtLaw` + `CapabilityRegistry`). Live list 2026-08-27 is still **23**. After cell deploy it is **43**. `vmNotConnected` catalog bodies are not the court.
+If it is on affine.earth MCP, it is available. Live `tools/list` is the live list. QC-001…019 plus QC-021 are **wired**. Generic ingest `expose` is **wired** (`ExposeLaw`): `kind` selects the law. The act is strobe → emit → seal. Live list 2026-08-27 is still **23**. After QC-001…019 deploy it is **43**. After `verify_presented_pair`, **44**. After `expose`, **45**. `vmNotConnected` catalog bodies are not the court.
 
 Canonical sources:
 
@@ -15,16 +15,16 @@ Canonical sources:
 | Typed QC-001…019 shells | `cells/xcode/Sources/VQbitMath/Algorithms/AlgorithmCatalog.swift` |
 | Literature shear map | `cells/xcode/Sources/InvariantCompiler/QuantumShearMap.swift` |
 | QMA court law | `LatticeRender/Sources/LatticeRender/QMACourtLaw.swift` |
-| Lean gates | [Research Lean gates](Research-Lean-Gates.md) · `proof/lean/FirstRoars/` |
-| Public court | [Math Court on Glama](Affine-Math-Court-Glama.md) |
+| Lean gates | [Research Lean gates](Research-Lean-Gates) · `proof/lean/FirstRoars/` |
+| Public court | [Math Court on Glama](Affine-Math-Court-Glama) |
 
-`AlgorithmCatalog.swift` bodies still throw `VQbitError.vmNotConnected`. That is **typed surface**, not the court. The court is `QCCourtLaw` — presented-config integer/rational verify.
+`AlgorithmCatalog.swift` bodies still throw `VQbitError.vmNotConnected`. That is **typed surface**, not the court. The court is `ExposeLaw` — strobe → emit → seal. Named `QCCourtLaw` / `QMACourtLaw` tools replay a sealed emit.
 
 ---
 
-## ON GLAMA — live 23 today; 20 QC verifiers after deploy
+## ON GLAMA — live 49 (measured 2026-09-02, per cell on all nine); every QC verifier below is LIVE
 
-Four QMA **verifiers** plus `math_court` domains. A presented configuration is graded. An unknown ground state is **not searched**. Law comment in `QMACourtLaw.swift`: *"A presented configuration is verified. Unknown ground states are not searched."*
+Four QMA studies plus `math_court` domains. The primary act is `expose` (strobe → emit → seal). Named verifiers replay a sealed emit. An unknown ground state is **not searched**.
 
 Researcher proof (hits the live HTTPS MCP, writes evidence, exits 2 on drift):
 
@@ -34,26 +34,28 @@ bash clients/math-court-mcp/prove-live-court.sh
 
 Fixtures: `clients/math-court-mcp/fixtures/live-court-studies.json`.
 
-| QC / literature name | Wiki study | Live Glama tool (today) | After deploy | `math_court` domain | Law |
+| QC / literature name | Wiki study | Live Glama tool (2026-09-02) | Also live | `math_court` domain | Law |
 |---|---|---|---|---|---|
-| 2-local Hamiltonian (VQE's *problem*, not VQE's search) | [Study 22](Study-22-QMA-2-Local-Hamiltonian.md) | `execute_2local_hamiltonian` | same + `verify_vqe_energy` | `qma_2local` · `qc_vqe` | `QMACourtLaw.twoLocal` · `QCCourtLaw.vqeEnergy` |
-| Spin-glass / frustrated Ising | [Study 23](Study-23-QMA-Spin-Glass.md) | `route_spin_glass_manifold` | same + `verify_qaoa_energy` | `qma_spinglass` · `qc_qaoa` | `QMACourtLaw.spinGlass` · `QCCourtLaw.qaoaEnergy` |
-| N-representability (2-RDM) | [Study 24](Study-24-QMA-N-Representability.md) | `verify_n_representability` | same | `qma_nrep` | `QMACourtLaw.nRepresentability` |
-| Exact integer permanent \(n\le 3\) | [Study 25](Study-25-Exact-Permanent.md) | `execute_exact_permanent` | same | `qma_permanent` | `QMACourtLaw.exactPermanent` |
-| Shor witness / period | [alignment](Conjecture-Alignment-UUM8D.md) | **DEPLOY_REQUIRED** | `verify_shor_witness` · `verify_period` | `qc_shor` · `qc_period` | `QCCourtLaw.shorWitness` / `period` |
-| Grover / QFT / QPE / HHL / DJ / BV / Simon / amp / walk / count / teleport / topo | same | **DEPLOY_REQUIRED** | 16 named `verify_*` tools | `qc_grover` … `qc_topo` | `QCCourtLaw` |
+| 2-local Hamiltonian (VQE's *problem*, not VQE's search) | [Study 22](Study-22-QMA-2-Local-Hamiltonian) | `execute_2local_hamiltonian` | same + `verify_vqe_energy` | `qma_2local` · `qc_vqe` | `QMACourtLaw.twoLocal` · `QCCourtLaw.vqeEnergy` |
+| Spin-glass / frustrated Ising | [Study 23](Study-23-QMA-Spin-Glass) | `route_spin_glass_manifold` | same + `verify_qaoa_energy` | `qma_spinglass` · `qc_qaoa` | `QMACourtLaw.spinGlass` · `QCCourtLaw.qaoaEnergy` |
+| N-representability (2-RDM) | [Study 24](Study-24-QMA-N-Representability) | `verify_n_representability` | same | `qma_nrep` | `QMACourtLaw.nRepresentability` |
+| Exact integer permanent \(n\le 3\) | [Study 25](Study-25-Exact-Permanent) | `execute_exact_permanent` | same | `qma_permanent` | `QMACourtLaw.exactPermanent` |
+| Shor witness / period | [alignment](Conjecture-Alignment-UUM8D) | `verify_shor_witness` · `verify_period` | `project_shor_twin` (post one half, receive the other) | `qc_shor` · `qc_period` | `QCCourtLaw.shorWitness` / `period` |
+| Grover / QFT / QPE / HHL / DJ / BV / Simon / amp / walk / count / teleport / topo | same | 16 named `verify_*` tools | — | `qc_grover` … `qc_topo` | `QCCourtLaw` |
+| Presented (k, Q) | same | `verify_presented_pair` | `project_affine_key` (A → Q; Q alone answers CHI_EXHAUSTED) | `qc_pair` | textbook k=1 → G only — not the Patoshi path |
+| Affine key (Q-only) | same | `expose` | — | `affine_key` | `ExposeLaw` → `AffineExposeLaw` — object is `04…`; strobe → emit → seal; no k |
 
 Same fixtures accept empty-body `math_court` (catalog) then domain ingest. Miner verbs (`mine`, `isolate`, `sha256d`, `submitblock`, `nphard`) are **unproven** and stay off `tools/list`.
 
 ---
 
-## WIRED COURT VERIFIERS — live after deploy; Lean stays the textbook
+## COURT VERIFIERS — LIVE on the apex since the 2026-08-29 roll; Lean stays the textbook
 
-Call names and fixtures: [Conjecture Alignment](Conjecture-Alignment-UUM8D.md). Local prove: `swift test --package-path LatticeRender --filter QCCourtLaw`.
+Call names and fixtures: [Conjecture Alignment](Conjecture-Alignment-UUM8D). Local prove: `swift test --package-path LatticeRender --filter ExposeLaw`.
 
 | Name | QC id | Court tool | Lean / substrate (unchanged) |
 |---|---|---|---|
-| Shor factoring witness | QC-001 | `verify_shor_witness` | `ShorFactor15.lean` · `ShorWitnessCertifier.lean` · [Lion-Shor](Lion-Shor-Witness-Certifier.md) |
+| Shor factoring witness | QC-001 | `verify_shor_witness` | `ShorFactor15.lean` · `ShorWitnessCertifier.lean` · [Lion-Shor](Lion-Shor-Witness-Certifier) |
 | Period (presented r) | QC-001 | `verify_period` | same — does not search r |
 | Shor ECDLP | QC-001-ECDLP | **not a court tool** | `ShorECDLPSubstrate/` · Lean `ShorECDLP.lean` — Depth-0 wall stays *not known* |
 | Grover | QC-002 | `verify_grover` | `GroverN4.lean` |
@@ -75,6 +77,8 @@ Call names and fixtures: [Conjecture Alignment](Conjecture-Alignment-UUM8D.md). 
 | Bell measurement | QC-018 | `verify_bell_measurement` | catalog |
 | Topological word | QC-019 | `verify_topological_word` | Study 13 Eisenstein |
 | BTC preimage / PoW | QC-020 | **not a court tool** | `gaiaftcl prove qc020-verifier` |
+| Presented (k, Q) | QC-021 | `verify_presented_pair` | sealed k=1 → secp256k1 G; does not derive k |
+| Affine key | expose | `expose` | `kind=affine_key` `object=04…` — Q-only strobe → emit → seal; no k |
 | Stabilizer tableau | — | **ABSENT debt** | `twin.quantum.stabilizer_tableau` never served |
 
 `QuantumShearMap` also lists Hamiltonian simulation, QSP/QSVT, adiabatic/annealing, boson sampling, AJL/Jones. Those are **literature dispositions**. They are not MCP tools.
@@ -103,7 +107,7 @@ Python leftover: `cells/python/gaiaftcl/src/gaiaftcl/shor.py` still shells `gaia
 | 12 Parallel repetition | `QuantumParallelRepetitionEngine` | same | `math_court` domain `chance` |
 | 13 Connes rigidity | `ConnesRigidityEngine` | same | `math_court` domain `algebra` |
 
-Results: [11](Study-11-Ehrhart-Volume-Results.md) · [12](Study-12-Quantum-Parallel-Repetition-Results.md) · [13](Study-13-Connes-Rigidity-Results.md) · [bundle](Peer-Review-Conjecture-Bundle.md).
+Results: [11](Study-11-Ehrhart-Volume-Results) · [12](Study-12-Quantum-Parallel-Repetition-Results) · [13](Study-13-Connes-Rigidity-Results) · [bundle](Peer-Review-Conjecture-Bundle).
 
 ---
 
@@ -120,4 +124,4 @@ This inventory belongs in both. If they drift, the live `tools/list` HTTP respon
 
 ## Honest bound
 
-Affine.Earth is **not a quantum-circuit simulator** ([Mother Protocol](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/blob/main/docs/MOTHER_PROTOCOL_UUM_8D.md)). vQbit strings are exact `num/den` relationships — [UUM-8D + vQbit](UUM-8D-vQbit-Integer-Relationships.md). The court verifies presented exact configurations. It does not search unknown Shor periods, Grover marked items, or VQE landscapes. `AlgorithmCatalog` `vmNotConnected` is not this court. ECDLP-from-Q stays *not known*.
+Affine.Earth is **not a quantum-circuit simulator** ([Mother Protocol](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/blob/main/docs/MOTHER_PROTOCOL_UUM_8D.md)). vQbit strings are exact `num/den` relationships — [UUM-8D + vQbit](UUM-8D-vQbit-Integer-Relationships). The court exposes a Q-only / instance object: strobe → emit → seal. It does not search unknown Shor periods, Grover marked items, or VQE landscapes. `AlgorithmCatalog` `vmNotConnected` is not this court. ECDLP-from-Q stays *not known*.
