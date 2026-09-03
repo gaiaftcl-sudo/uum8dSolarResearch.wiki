@@ -9,14 +9,14 @@ Canonical sources:
 
 | Surface | Path |
 |---|---|
-| Public MCP (`tools/list`) | Live: `POST https://affine.earth/language-invariant/mcp` · evidence `clients/math-court-mcp/evidence/tools-list-20260827T194820Z.raw` · **count 23** (pre-roll) · HTTP 200 edge `nbg-01` · in-repo live mirror `cells/xcode/Resources/language-game/mcp-tools.json` · wired QC law `LatticeRender/Sources/LatticeRender/QCCourtLaw.swift` |
+| Public MCP (`tools/list`) | Live: `POST https://affine.earth/language-invariant/mcp` · evidence `clients/math-court-mcp/evidence/tools-list-20260827T194820Z.raw` · **count 23** (pre-roll) · HTTP 200 edge `nbg-01` · in-repo live mirror an in-repo tool manifest (private repo) · wired QC law the QC court law module (private repo) |
 | Registry | `docs/mcp/server.json` · `earth.affine/math-court` |
-| Served names | `CapabilityRegistry.servableEntries` in `cells/xcode/Sources/InvariantCompiler/CapabilityRegistry.swift` |
-| Typed QC-001…019 shells | `cells/xcode/Sources/VQbitMath/Algorithms/AlgorithmCatalog.swift` |
-| Literature shear map | `cells/xcode/Sources/InvariantCompiler/QuantumShearMap.swift` |
-| QMA court law | `LatticeRender/Sources/LatticeRender/QMACourtLaw.swift` |
-| Lean gates | [Research Lean gates](Research-Lean-Gates) · `proof/lean/FirstRoars/` |
-| Public court | [Math Court on Glama](Affine-Math-Court-Glama) |
+| Served names | the registry's served-entry table (private repo) in the capability registry (private repo) |
+| Typed QC-001…019 shells | the algorithm catalogue (private repo) |
+| Literature shear map | the literature shear map (private repo) |
+| QMA court law | the QMA court law module (private repo) |
+| Lean gates | [Research Lean gates](Research-Lean-Gates.md) · `proof/lean/FirstRoars/` |
+| Public court | [Math Court on Glama](Affine-Math-Court-Glama.md) |
 
 `AlgorithmCatalog.swift` bodies still throw `VQbitError.vmNotConnected`. That is **typed surface**, not the court. The court is `ExposeLaw` — strobe → emit → seal. Named `QCCourtLaw` / `QMACourtLaw` tools replay a sealed emit.
 
@@ -36,11 +36,11 @@ Fixtures: `clients/math-court-mcp/fixtures/live-court-studies.json`.
 
 | QC / literature name | Wiki study | Live Glama tool (2026-09-02) | Also live | `math_court` domain | Law |
 |---|---|---|---|---|---|
-| 2-local Hamiltonian (VQE's *problem*, not VQE's search) | [Study 22](Study-22-QMA-2-Local-Hamiltonian) | `execute_2local_hamiltonian` | same + `verify_vqe_energy` | `qma_2local` · `qc_vqe` | `QMACourtLaw.twoLocal` · `QCCourtLaw.vqeEnergy` |
-| Spin-glass / frustrated Ising | [Study 23](Study-23-QMA-Spin-Glass) | `route_spin_glass_manifold` | same + `verify_qaoa_energy` | `qma_spinglass` · `qc_qaoa` | `QMACourtLaw.spinGlass` · `QCCourtLaw.qaoaEnergy` |
-| N-representability (2-RDM) | [Study 24](Study-24-QMA-N-Representability) | `verify_n_representability` | same | `qma_nrep` | `QMACourtLaw.nRepresentability` |
-| Exact integer permanent \(n\le 3\) | [Study 25](Study-25-Exact-Permanent) | `execute_exact_permanent` | same | `qma_permanent` | `QMACourtLaw.exactPermanent` |
-| Shor witness / period | [alignment](Conjecture-Alignment-UUM8D) | `verify_shor_witness` · `verify_period` | `project_shor_twin` (post one half, receive the other) | `qc_shor` · `qc_period` | `QCCourtLaw.shorWitness` / `period` |
+| 2-local Hamiltonian (VQE's *problem*, not VQE's search) | [Study 22](Study-22-QMA-2-Local-Hamiltonian.md) | `execute_2local_hamiltonian` | same + `verify_vqe_energy` | `qma_2local` · `qc_vqe` | `QMACourtLaw.twoLocal` · `QCCourtLaw.vqeEnergy` |
+| Spin-glass / frustrated Ising | [Study 23](Study-23-QMA-Spin-Glass.md) | `route_spin_glass_manifold` | same + `verify_qaoa_energy` | `qma_spinglass` · `qc_qaoa` | `QMACourtLaw.spinGlass` · `QCCourtLaw.qaoaEnergy` |
+| N-representability (2-RDM) | [Study 24](Study-24-QMA-N-Representability.md) | `verify_n_representability` | same | `qma_nrep` | `QMACourtLaw.nRepresentability` |
+| Exact integer permanent \(n\le 3\) | [Study 25](Study-25-Exact-Permanent.md) | `execute_exact_permanent` | same | `qma_permanent` | `QMACourtLaw.exactPermanent` |
+| Shor witness / period | [alignment](Conjecture-Alignment-UUM8D.md) | `verify_shor_witness` · `verify_period` | `project_shor_twin` (post one half, receive the other) | `qc_shor` · `qc_period` | `QCCourtLaw.shorWitness` / `period` |
 | Grover / QFT / QPE / HHL / DJ / BV / Simon / amp / walk / count / teleport / topo | same | 16 named `verify_*` tools | — | `qc_grover` … `qc_topo` | `QCCourtLaw` |
 | Presented (k, Q) | same | `verify_presented_pair` | `project_affine_key` (A → Q; Q alone answers CHI_EXHAUSTED) | `qc_pair` | textbook k=1 → G only — not the Patoshi path |
 | Affine key (Q-only) | same | `expose` | — | `affine_key` | `ExposeLaw` → `AffineExposeLaw` — object is `04…`; strobe → emit → seal; no k |
@@ -51,11 +51,11 @@ Same fixtures accept empty-body `math_court` (catalog) then domain ingest. Miner
 
 ## COURT VERIFIERS — LIVE on the apex since the 2026-08-29 roll; Lean stays the textbook
 
-Call names and fixtures: [Conjecture Alignment](Conjecture-Alignment-UUM8D). Local prove: `swift test --package-path LatticeRender --filter ExposeLaw`.
+Call names and fixtures: [Conjecture Alignment](Conjecture-Alignment-UUM8D.md). Local prove: `swift test --package-path LatticeRender --filter ExposeLaw`.
 
 | Name | QC id | Court tool | Lean / substrate (unchanged) |
 |---|---|---|---|
-| Shor factoring witness | QC-001 | `verify_shor_witness` | `ShorFactor15.lean` · `ShorWitnessCertifier.lean` · [Lion-Shor](Lion-Shor-Witness-Certifier) |
+| Shor factoring witness | QC-001 | `verify_shor_witness` | `ShorFactor15.lean` · `ShorWitnessCertifier.lean` · [Lion-Shor](Lion-Shor-Witness-Certifier.md) |
 | Period (presented r) | QC-001 | `verify_period` | same — does not search r |
 | Shor ECDLP | QC-001-ECDLP | **not a court tool** | `ShorECDLPSubstrate/` · Lean `ShorECDLP.lean` — Depth-0 wall stays *not known* |
 | Grover | QC-002 | `verify_grover` | `GroverN4.lean` |
@@ -95,7 +95,7 @@ Call names and fixtures: [Conjecture Alignment](Conjecture-Alignment-UUM8D). Loc
 | `GaiaCellMCPServer` (`run_quantum_algorithm`, `distribute-shor`) | `d1a00b7b` / `068a548a` | Scripts still *mention* those names (`install-mcp-server.sh`, `franklin-mesh-orchestrator-loop.sh`). They are **not** on `https://affine.earth/language-invariant/mcp`. |
 | Old Franklin teaching catalog | `wiki/Quantum-Algorithm-Catalog.md` deleted `ff85c3b0` (2026-07-15) | Archive copy: `evidence/wiki-archive-20260612T140113Z/wiki/Quantum-Algorithm-Catalog.md` — operator narration, not a live tool list. This page replaces it. |
 
-Python leftover: `cells/python/gaiaftcl/src/gaiaftcl/shor.py` still shells `gaiaftcl prove shor`. The Swift `prove` dispatcher no longer registers that subcommand.
+Python leftover: a legacy Python shim (private repo) still shells `gaiaftcl prove shor`. The Swift `prove` dispatcher no longer registers that subcommand.
 
 ---
 
@@ -107,7 +107,7 @@ Python leftover: `cells/python/gaiaftcl/src/gaiaftcl/shor.py` still shells `gaia
 | 12 Parallel repetition | `QuantumParallelRepetitionEngine` | same | `math_court` domain `chance` |
 | 13 Connes rigidity | `ConnesRigidityEngine` | same | `math_court` domain `algebra` |
 
-Results: [11](Study-11-Ehrhart-Volume-Results) · [12](Study-12-Quantum-Parallel-Repetition-Results) · [13](Study-13-Connes-Rigidity-Results) · [bundle](Peer-Review-Conjecture-Bundle).
+Results: [11](Study-11-Ehrhart-Volume-Results.md) · [12](Study-12-Quantum-Parallel-Repetition-Results.md) · [13](Study-13-Connes-Rigidity-Results.md) · [bundle](Peer-Review-Conjecture-Bundle.md).
 
 ---
 
@@ -116,7 +116,7 @@ Results: [11](Study-11-Ehrhart-Volume-Results) · [12](Study-12-Quantum-Parallel
 | Tree | Role |
 |---|---|
 | `wiki/` | Steward / git wiki |
-| `cells/xcode/Resources/language-game/press/wiki/` | Copy served with the language-game press surface |
+| the press-surface copy directory (private repo) | Copy served with the language-game press surface |
 
 This inventory belongs in both. If they drift, the live `tools/list` HTTP response wins. `prove-live-court.sh` fails loud when the count or names move.
 
@@ -124,4 +124,4 @@ This inventory belongs in both. If they drift, the live `tools/list` HTTP respon
 
 ## Honest bound
 
-Affine.Earth is **not a quantum-circuit simulator** ([Mother Protocol](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/blob/main/docs/MOTHER_PROTOCOL_UUM_8D.md)). vQbit strings are exact `num/den` relationships — [UUM-8D + vQbit](UUM-8D-vQbit-Integer-Relationships). The court exposes a Q-only / instance object: strobe → emit → seal. It does not search unknown Shor periods, Grover marked items, or VQE landscapes. `AlgorithmCatalog` `vmNotConnected` is not this court. ECDLP-from-Q stays *not known*.
+Affine.Earth is **not a quantum-circuit simulator** ([Mother Protocol](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/blob/main/docs/MOTHER_PROTOCOL_UUM_8D.md)). vQbit strings are exact `num/den` relationships — [UUM-8D + vQbit](UUM-8D-vQbit-Integer-Relationships.md). The court exposes a Q-only / instance object: strobe → emit → seal. It does not search unknown Shor periods, Grover marked items, or VQE landscapes. `AlgorithmCatalog` `vmNotConnected` is not this court. ECDLP-from-Q stays *not known*.

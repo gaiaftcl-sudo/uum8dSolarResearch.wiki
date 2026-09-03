@@ -89,7 +89,7 @@ cd proof/lean && lake build FirstRoars.ShorWitnessCertifier
 # → ✔ Built FirstRoars.ShorWitnessCertifier (native_decide closes the seal)
 
 # 2. Swift S4 recompute matches bit-for-bit
-cd ../../cells/xcode
+cd <substrate checkout>
 swift run M8ShorCertifierSmokeTest
 # → Tier 1 PASS: 35 / 35  Wall: ~0.6 ms
 # → Tier 2/3 PASS: 13 / 13  Wall: ~0.2 ms
@@ -124,9 +124,9 @@ This page exists so the seal's meaning equals what the kernel proved — no more
 | Lean witness certifier | `proof/lean/FirstRoars/ShorWitnessCertifier.lean` | In tree |
 | Lean textbook / large factor | `ShorFactor15.lean`, `ShorFactorLarge.lean` | In tree |
 | Lean ECDLP | `ShorECDLP.lean` · couplings `QFTToShorCoupling.lean`, `QPEToShorCoupling.lean` | In tree |
-| ECDLP substrate | `cells/xcode/Sources/ShorECDLPSubstrate/` (`ShorECDLPSubstrate.swift`, curve, group-law MPO probe, target descriptor) | Live 3D path: `Secp256k1ECDLPVerificationDispatcher` |
+| ECDLP substrate | the ECDLP substrate module (private repo)| Live 3D path: `Secp256k1ECDLPVerificationDispatcher` |
 | Typed QC-001 shell | `AlgorithmCatalog.swift` `QC001Shor` / `QC001ECDLPShor` | Throws `vmNotConnected` until a VM is moored |
-| Inventory | [Quantum algorithms inventory](Quantum-Algorithms-Inventory) | Maps Glama vs Lean vs stripped |
+| Inventory | [Quantum algorithms inventory](Quantum-Algorithms-Inventory.md) | Maps Glama vs Lean vs stripped |
 
 ## What was stripped (cite the commits)
 
@@ -141,11 +141,11 @@ This page exists so the seal's meaning equals what the kernel proved — no more
 
 ## Glama / public MCP
 
-**Shor IS a public court tool — as a presented-witness verifier, never a period search.** This paragraph read "Shor is not a public court tool; `tools/list` has 23 names" until 2026-09-02, which was true on 2026-08-27 and is stale: live `tools/list` is **49**, measured per cell on all nine A records, and it carries `verify_shor_witness` (QC-001: N, halfPow, factor, cofactor — 15 = 3×5 answers WIN/CALORIE), `verify_period` (a^r ≡ 1 mod N), `project_shor_twin` (post halfPow, receive the factors by gcd; post the factors, receive a by CRT — a bijection, not a search), plus `verify_grover`, `verify_qft_phases`, `verify_vqe_energy` and `verify_qaoa_energy`. None of them finds a period, a marked item or a variational minimum; each certifies what the caller presents. There is still no `shor`, `prove_shor` or `period_find` tool, and the Lean certifier below remains the textbook. See [Math Court on Glama](Affine-Math-Court-Glama) and the [MCP user guide](Affine-Earth-MCP-User-Guide).
+**Shor IS a public court tool — as a presented-witness verifier, never a period search.** This paragraph read "Shor is not a public court tool; `tools/list` has 23 names" until 2026-09-02, which was true on 2026-08-27 and is stale: live `tools/list` is **49**, measured per cell on all nine A records, and it carries `verify_shor_witness` (QC-001: N, halfPow, factor, cofactor — 15 = 3×5 answers WIN/CALORIE), `verify_period` (a^r ≡ 1 mod N), `project_shor_twin` (post halfPow, receive the factors by gcd; post the factors, receive a by CRT — a bijection, not a search), plus `verify_grover`, `verify_qft_phases`, `verify_vqe_energy` and `verify_qaoa_energy`. None of them finds a period, a marked item or a variational minimum; each certifies what the caller presents. There is still no `shor`, `prove_shor` or `period_find` tool, and the Lean certifier below remains the textbook. See [Math Court on Glama](Affine-Math-Court-Glama.md) and the [MCP user guide](Affine-Earth-MCP-User-Guide.md).
 
 ## Leftover Python wrapper
 
-`cells/python/gaiaftcl/src/gaiaftcl/shor.py` and `cells/python/gaiaftcl/src/gaiaftcl/cli.py` still invoke `gaiaftcl prove shor`. The Swift `prove` dispatcher (`GaiaFTCLCLIEntry.swift` case `"prove"`) lists `language-games`, `poly-n`, `substrate-oo`, `conjecture-workload`, `qc020-verifier` — **not `shor`**. Treat the Python verb as leftover, not a live compute path.
+a legacy Python shim (private repo) and the legacy CLI shim (private repo) still invoke `gaiaftcl prove shor`. The Swift `prove` dispatcher (`GaiaFTCLCLIEntry.swift` case `"prove"`) lists `language-games`, `poly-n`, `substrate-oo`, `conjecture-workload`, `qc020-verifier` — **not `shor`**. Treat the Python verb as leftover, not a live compute path.
 
 ## Honest bound
 
