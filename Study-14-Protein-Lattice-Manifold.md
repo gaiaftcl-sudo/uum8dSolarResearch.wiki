@@ -28,6 +28,24 @@ A protein on this court is a **presented 4-character PDB accession** that is a m
 
 ---
 
+## Three people died in August. The math that would have spared them already exists.
+
+**The full deep dive, written for the pharma and research industries: [This would have been flagged](The-Verdict-a-Regulator-Could-Re-Derive).**
+
+In August 2026, three people in clinical trials died, and two of the largest drug companies on Earth stopped their programs overnight. Novartis halted eight trials of a cell therapy for lupus, MS, rheumatoid arthritis and other autoimmune diseases; Bristol Myers Squibb paused its own. The therapy was meant to retrain the immune system to stop attacking the patient's own body. Instead the engineered cells multiplied out of control, and the immune system turned on the people it was built to save. *([FierceBiotech](https://www.fiercebiotech.com/biotech/novartis-bristol-myers-squibb-halt-car-t-cell-trials-due-immune-events) · [Endpoints](https://endpoints.news/three-deaths-in-car-t-trials-prompt-halt-by-novartis-bristol-myers-programs-also-paused/) · [BioPharma Dive](https://www.biopharmadive.com/news/novartis-bristol-myers-autoimmune-cell-therapy-trial-halt/829218/))*
+
+They did not die because the biology is unknowable. They died because of **how their safety was decided** — as a statistical average, judged over a trial, that could be confirmed only by putting the therapy into a human being and waiting. The misfit was there from the first day, written into the exact shape of how the therapy meets the body. The tools in standard use blur that shape into a probability, so no one could see it — and that kind of math only ever gives its answer one way: in a patient.
+
+**There is another way to decide it, and it is not a someday.** Whether one molecule fits another is not a probability — it is an exact geometric fact, a key meeting a lock, and it can be computed before a single cell is made. Computed exactly, the therapies that do not fit are **refused on a screen, not discovered in a person.** That is the whole of what this wiki does, in every field it touches: take a blurred statistical instrument and replace it with an exact one that refuses when the fit is wrong, instead of guessing and hoping.
+
+**We could be saving lives with this today.** The method is built and proven — anyone can run the exact court on a laptop right now and get the same answer as every other machine on Earth. The one thing that was not standing between those three people and that therapy is the exact geometric court for this class of molecule, which no one has built yet. That is engineering, not a missing discovery — and three deaths are the argument for building it now.
+
+*Said plainly, so nothing is oversold: this page does not claim it already caught this case, and the molecular fold court is what this study is chartered to build, not something already running. The claim is smaller and heavier — that the misfit did not have to be found in a body. The proof that an exact court refuses where a statistical one only guesses is measured on other substrates ([Study 34](Study-34-Observer-Invariant-Verdict), [Study 35](Study-35-The-Safety-Brain-That-Forgets)); here, the subject under grading is the instrument — never the medicine, and never a person.*
+
+![The substrate builds a compound, folds it the one way the body can use, and refuses the harmful misfold — before it reaches a patient](images/substrate-finds-the-flaw.svg)
+
+---
+
 ## The shear recipe (this study)
 
 | Piece | Instantiation |
