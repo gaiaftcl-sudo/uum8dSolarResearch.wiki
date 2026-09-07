@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+ <defs>
+  <style>
+   .bg{fill:#0a0e14}
+   .kick{font-size:12px;letter-spacing:2.5px;fill:#5f7285}
+   .h{font-size:23px;fill:#e8eef6}.serif{font-family:Georgia,'Times New Roman',serif}
+   .sub{font-size:13px;fill:#8195aa}.tiny{font-size:11px;fill:#5f7285}.lbl{font-size:10.5px;fill:#8aa0b6;letter-spacing:.3px}
+   .mono{font-size:12px;fill:#8195aa}
+   .flipA{animation:flipA 4s steps(1) infinite}@keyframes flipA{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+   .flipB{animation:flipB 4s steps(1) infinite}@keyframes flipB{0%,50%{opacity:0}50.01%,100%{opacity:1}}
+   .held{animation:held 2.6s ease-in-out infinite}@keyframes held{0%,100%{opacity:1}50%{opacity:.7}}
+   @media (prefers-reduced-motion:reduce){.flipA,.flipB,.held{animation:none}.flipB{opacity:1}}
+  </style>
+ </defs>
+ <rect class="bg" width="900" height="600"/>
+
+ <text x="42" y="38" class="kick">AFFINE.EARTH · GENOME EDITING · HOW THE EXACT COURT HELPS CRISPR</text>
+ <text x="40" y="74" class="h serif">A genome editor's danger is: where else does its guide match?</text>
+ <text x="40" y="101" class="h serif">A discrete search — exact, one answer; in floating point, it misses and shears.</text>
+ <text x="42" y="126" class="sub">A base or prime editor cuts where its 20-letter guide + PAM matches the genome. "Where else does it match?" is counting</text>
+ <text x="42" y="143" class="sub">mismatches. The field ranks candidates with a floating-point CFD/MIT score. We ran the same loci both ways.</text>
+
+ <!-- FINDING table -->
+ <g>
+  <text x="42" y="176" class="lbl">candidate locus</text>
+  <text x="322" y="176" class="lbl" text-anchor="middle">mismatch · PAM</text>
+  <text x="500" y="176" class="lbl" text-anchor="middle">EXACT</text>
+  <text x="680" y="176" class="lbl" text-anchor="middle">FLOAT score · <tspan fill="#d0a54f">table A &#8646; B</tspan></text>
+  <line x1="42" y1="186" x2="858" y2="186" stroke="#1e2936"/>
+
+  <g class="mono">
+   <text x="42" y="210">on-target</text><text x="322" y="210" text-anchor="middle">0 · yes</text>
+   <text x="500" y="210" text-anchor="middle" fill="#3fb950">EDIT SITE</text><text x="680" y="210" text-anchor="middle" fill="#3fb950">EDIT SITE</text>
+
+   <text x="42" y="238">off-target · 2 mm</text><text x="322" y="238" text-anchor="middle">2 · yes</text>
+   <text x="500" y="238" text-anchor="middle" fill="#f85149">FLAGGED</text><text x="680" y="238" text-anchor="middle" fill="#f85149">FLAGGED</text>
+
+   <!-- the dangerous one: exact flags it, the float score MISSES it -->
+   <rect x="42" y="250" width="816" height="26" fill="#2a1414" opacity=".55"/>
+   <text x="42" y="268" fill="#f8b0ac">off-target · 3 mm, next to PAM</text><text x="322" y="268" text-anchor="middle" fill="#f8b0ac">3 · yes</text>
+   <text x="500" y="268" text-anchor="middle" fill="#f85149">FLAGGED</text>
+   <text x="680" y="268" text-anchor="middle" fill="#7a8896">MISSED</text>
+
+   <!-- the borderline one: float shears A vs B -->
+   <text x="42" y="296">off-target · 3 mm, middle</text><text x="322" y="296" text-anchor="middle">3 · yes</text>
+   <text x="500" y="296" text-anchor="middle" fill="#f85149">FLAGGED</text>
+   <text class="flipA" x="680" y="296" text-anchor="middle" fill="#f85149">FLAGGED</text>
+   <text class="flipB" x="680" y="296" text-anchor="middle" fill="#7bcf8a">CLEAR</text>
+
+   <text x="42" y="324">decoy · 7 mm</text><text x="322" y="324" text-anchor="middle">7 · yes</text>
+   <text x="500" y="324" text-anchor="middle" fill="#5f7285">CLEAR</text><text x="680" y="324" text-anchor="middle" fill="#5f7285">CLEAR</text>
+  </g>
+  <line x1="42" y1="338" x2="858" y2="338" stroke="#1e2936"/>
+  <text x="42" y="360" class="sub" fill="#7bcf8a">EXACT — mismatch count + PAM: one off-target set, re-derivable byte-for-byte, no weights to choose.</text>
+  <text x="42" y="378" class="sub" fill="#f0a6a2">FLOAT — the weighted score MISSES a real 3-mismatch off-target by the PAM, and reclassifies another on the table it rounds to.</text>
+ </g>
+
+ <line x1="42" y1="404" x2="858" y2="404" stroke="#1e2936"/>
+
+ <!-- VALUE band -->
+ <g>
+  <text x="42" y="428" class="lbl" fill="#8aa0b6">WHAT IT MEANS FOR AN EDITOR</text>
+  <text x="42" y="448" class="tiny" fill="#8195aa">For a base or prime editor, the off-target</text>
+  <text x="42" y="463" class="tiny" fill="#8195aa">set IS the safety question. Exact makes it a</text>
+  <text x="42" y="478" class="tiny" fill="#8195aa">complete, re-derivable certificate — and a</text>
+  <text x="42" y="493" class="tiny" fill="#8195aa">prime editor's three required matches make</text>
+  <text x="42" y="508" class="tiny" fill="#8195aa">that set sparser still.</text>
+
+  <line x1="600" y1="422" x2="600" y2="510" stroke="#1e2936"/>
+  <text x="618" y="428" class="lbl" fill="#58a6ff">WHO IT UNLOCKS</text>
+  <text x="618" y="448" class="tiny" fill="#8aa0b6">The certificate travels with the guide.</text>
+  <text x="618" y="463" class="tiny" fill="#8aa0b6">A regulator re-derives it; a small lab runs</text>
+  <text x="618" y="478" class="tiny" fill="#8aa0b6">it on a laptop. The safety gate stops being</text>
+  <text x="618" y="493" class="tiny" fill="#8aa0b6">something you buy with scale and becomes</text>
+  <text x="618" y="508" class="tiny" fill="#8aa0b6">something you compute and hand over.</text>
+ </g>
+
+ <text x="42" y="534" class="serif" font-size="16" fill="#e8eef6">A guessed off-target can be missed in a genome. <tspan class="held" fill="#58a6ff">An exact one is caught on the grid, and checked by anyone.</tspan></text>
+ <line x1="42" y1="552" x2="858" y2="552" stroke="#1e2936"/>
+ <text x="42" y="573" class="tiny" fill="#8195aa">A synthetic, representative screen — the KIND of divergence, not a run on any real guide.</text>
+ <text x="42" y="590" class="tiny" fill="#47576a">Measured: reproduce/crispr-guide-offtarget-exact-vs-float.swift · and the fusion court (Study 34/35). The real-guide court is a charter to build.</text>
+</svg>

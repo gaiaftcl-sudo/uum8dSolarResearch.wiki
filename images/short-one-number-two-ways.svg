@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="ui-monospace,'SF Mono',Menlo,monospace">
+ <defs>
+  <style>
+   .serif{font-family:Georgia,'Times New Roman',serif}
+   .k{font-size:13px;letter-spacing:3px;fill:#5f7285}
+   .cap{font-size:12px;fill:#5f7285}
+   .knob{animation:slide 6s ease-in-out infinite}
+   @keyframes slide{0%{transform:translateX(0)}50%{transform:translateX(420px)}100%{transform:translateX(0)}}
+   .safe{animation:safe 6s ease-in-out infinite}
+   @keyframes safe{0%,42%{opacity:1}52%,92%{opacity:0}100%{opacity:1}}
+   .over{animation:over 6s ease-in-out infinite}
+   @keyframes over{0%,42%{opacity:0}52%,92%{opacity:1}100%{opacity:0}}
+   .steady{animation:steady 3s ease-in-out infinite}@keyframes steady{0%,100%{opacity:1}50%{opacity:.78}}
+   @media(prefers-reduced-motion:reduce){.knob,.safe,.over,.steady{animation:none}.over{opacity:0}}
+  </style>
+ </defs>
+ <rect width="800" height="700" fill="#0a0e14"/>
+ <text x="60" y="70" class="k">ONE MEASUREMENT · TWO KINDS OF ARITHMETIC</text>
+ <text x="58" y="128" class="serif" font-size="34" fill="#e8eef6">The plasma never changed.</text>
+ <text x="58" y="170" class="serif" font-size="34" fill="#e8eef6">Only the number you rounded to.</text>
+
+ <!-- the dial: a constant you must choose -->
+ <text x="60" y="250" class="k" fill="#8195aa">THE CONSTANT YOU CHOOSE  (π · a parameter · a weight table)</text>
+ <rect x="120" y="278" width="560" height="8" rx="4" fill="#161d27"/>
+ <line x1="400" y1="268" x2="400" y2="296" stroke="#3a4653" stroke-dasharray="3 4"/>
+ <g class="knob"><circle cx="140" cy="282" r="16" fill="#d0a54f"/><circle cx="140" cy="282" r="26" fill="none" stroke="#d0a54f" stroke-opacity=".3"/></g>
+
+ <!-- EXACT: rock still -->
+ <text x="60" y="400" class="k" fill="#7bcf8a">EXACT · integers</text>
+ <rect class="steady" x="60" y="418" width="300" height="72" rx="10" fill="#0d1f16" stroke="#3fb950" stroke-width="2"/>
+ <text class="steady serif" x="210" y="464" font-size="30" fill="#3fb950" text-anchor="middle">ONE ANSWER</text>
+ <text x="60" y="516" class="cap">one answer — every machine, no dial to set</text>
+
+ <!-- FLOAT: flips with the dial -->
+ <text x="440" y="400" class="k" fill="#f0a6a2">FLOAT · a rounded number</text>
+ <g>
+  <rect class="safe" x="440" y="418" width="300" height="72" rx="10" fill="#0d1f16" stroke="#3fb950" stroke-width="2"/>
+  <text class="safe serif" x="590" y="464" font-size="30" fill="#3fb950" text-anchor="middle">SAFE</text>
+  <rect class="over" x="440" y="418" width="300" height="72" rx="10" fill="#1c1113" stroke="#f85149" stroke-width="2"/>
+  <text class="over serif" x="590" y="464" font-size="28" fill="#f85149" text-anchor="middle">OVER THE LINE</text>
+ </g>
+ <text x="440" y="516" class="cap">same data — the verdict flips with the dial</text>
+
+ <line x1="60" y1="580" x2="740" y2="580" stroke="#1e2936"/>
+ <text x="60" y="620" class="serif" font-size="22" fill="#e8eef6">Two honest people, two defensible constants,</text>
+ <text x="60" y="652" class="serif" font-size="22" fill="#e8eef6">opposite verdicts — and no way to say who is right.</text>
+ <text x="60" y="684" class="cap" fill="#47576a">MEASURED — 142 fusion operating points flip on the value of π; the exact court refuses all 142.</text>
+</svg>

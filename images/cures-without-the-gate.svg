@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+ <defs>
+  <style>
+   .bg{fill:#0a0e14}
+   .kick{font-size:12px;letter-spacing:2.5px;fill:#5f7285}
+   .h{font-size:24px;fill:#e8eef6}.serif{font-family:Georgia,'Times New Roman',serif}
+   .sub{font-size:13px;fill:#8195aa}.tiny{font-size:11px;fill:#5f7285}.lbl{font-size:11px;fill:#8aa0b6;letter-spacing:1px}
+   .step{font-size:12.5px;fill:#9fb0c0}
+   .travel{animation:travel 4.5s ease-in-out infinite}
+   @keyframes travel{0%{opacity:0;transform:translateY(0)}12%{opacity:1}88%{opacity:1;transform:translateY(196px)}100%{opacity:0;transform:translateY(196px)}}
+   .open{animation:open 3s ease-in-out infinite}@keyframes open{0%,100%{opacity:.6}50%{opacity:1}}
+   @media (prefers-reduced-motion:reduce){.travel,.open{animation:none;opacity:1}}
+  </style>
+ </defs>
+ <rect class="bg" width="900" height="600"/>
+
+ <text x="42" y="40" class="kick">AFFINE.EARTH · WHY THIS MATTERS · CURES WITHOUT THE GATEKEEPER</text>
+ <text x="40" y="78" class="h serif">The gate that keeps cures inside big labs —</text>
+ <text x="40" y="106" class="h serif">and the math that opens it.</text>
+ <text x="42" y="132" class="sub">A cure written to one gene lives or dies on one safety question: where else in the body does it strike? Today that</text>
+ <text x="42" y="149" class="sub">question is a gate only a large, funded lab can pass. We showed it is a computation anyone can run and re-derive.</text>
+
+ <!-- two columns -->
+ <line x1="450" y1="182" x2="450" y2="486" stroke="#1e2936"/>
+
+ <!-- LEFT: the old gate -->
+ <text x="60" y="200" class="lbl" fill="#a76b6b">THE OLD WAY — A GATE</text>
+ <g class="step">
+  <text x="60" y="238">Heuristic tools that disagree with each other</text>
+  <text x="60" y="272">A validation pipeline</text>
+  <text x="60" y="306">Eventually, a trial</text>
+ </g>
+ <rect x="60" y="328" width="360" height="40" rx="6" fill="#1c1113" stroke="#5a2b2b"/>
+ <text x="72" y="353" class="step" fill="#f0a6a2">▸ passes only for a large, funded lab</text>
+ <text x="60" y="404" class="tiny" fill="#7a8896">so cures stay locked inside big institutions —</text>
+ <text x="60" y="420" class="tiny" fill="#7a8896">the friction is the wall.</text>
+
+ <!-- RIGHT: the exact certificate -->
+ <text x="470" y="200" class="lbl" fill="#6ea8e6">THE EXACT WAY — A CERTIFICATE</text>
+ <g class="step" fill="#9cc7f5">
+  <text x="470" y="238">One exact computation, on a laptop</text>
+  <text x="470" y="272">A re-derivable safety certificate</text>
+  <text x="470" y="306">It travels with the sequence</text>
+ </g>
+ <!-- a token travelling down the exact path -->
+ <g class="travel"><circle cx="456" cy="228" r="4" fill="#58a6ff"/></g>
+ <rect class="open" x="470" y="328" width="368" height="40" rx="6" fill="#0d1f16" stroke="#2f6f3f"/>
+ <text x="482" y="353" class="step" fill="#7bcf8a">▸ anyone can verify it — no scale required</text>
+ <text x="470" y="404" class="serif" font-size="15" fill="#e8eef6">so a small lab, a foundation, or one</text>
+ <text x="470" y="424" class="serif" font-size="15" fill="#e8eef6">determined scientist can carry the cure.</text>
+
+ <line x1="42" y1="486" x2="858" y2="486" stroke="#1e2936"/>
+ <text x="42" y="512" class="sub" fill="#8195aa"><tspan fill="#7bcf8a">Safer</tspan> — exact catches the off-target a guess misses.   <tspan fill="#7bcf8a">Cheaper</tspan> — the certificate is computed, not bought.   <tspan fill="#7bcf8a">Sooner</tspan> — it lands at the design stage.</text>
+ <text x="42" y="540" class="serif" font-size="17" fill="#e8eef6">The gate becomes a math problem. <tspan class="open" fill="#58a6ff">And a math problem is something anyone can pass.</tspan></text>
+ <text x="42" y="572" class="tiny" fill="#47576a">The claim is scoped to the sequence-safety question (measured: aso- and crispr-guide-offtarget demos); chemistry, immune and dosing risks still need the lab and the clinic. At a population of one, the exact map is the only safety instrument that can exist.</text>
+</svg>
