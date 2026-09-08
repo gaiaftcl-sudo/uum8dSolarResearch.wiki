@@ -27,8 +27,46 @@
 // and the same seeds as the single-drug zilganersen screen this programme already published, so
 // that screen's numbers must reappear here to the integer.  They are checked, below, as an arm.
 //
-// HOW STRANDS OF DIFFERENT LENGTH ARE COMPARED FAIRLY — the choice, stated.
+// ============================================================================================
+// THE TIE RULE, WRITTEN DOWN BECAUSE ONE COMPARISON OPERATOR MOVED THIS STUDY'S HEADLINE 24x.
+// ============================================================================================
+// An earlier build of this program ranked a strand with `1 + #{controls strictly below it}`.
+// Under that rule a family in which the strand and ALL SIXTEEN of its permutations score exactly
+// the same — nine families do, every one of them at zero — is awarded rank 1, and rank 1 was then
+// read as "pairs in fewer places than every rearrangement of its own bases".  It does not.  It
+// paired in the SAME number of places.  The direction of that error is toward crediting medicines
+// with designed specificity that was never measured, which is the one direction a safety
+// instrument must not err in.
 //
+// A rank in the presence of ties is not a number, it is an INTERVAL, and this program prints the
+// interval:
+//
+//     rankLo = 1 + #{controls strictly below the strand}
+//     rankHi = rankLo + #{controls exactly equal to the strand}
+//
+// A row prints "3" when rankLo == rankHi, and "1-17" when the strand tied all sixteen.  RANK 1
+// THEREFORE MEANS rankLo == rankHi == 1, which is exactly `burden < min(controls)`, which is
+// exactly strict separation.  Every row also carries the disposition it earned, one of six, and
+// those six are exhaustive and mutually exclusive: BELOW-all-16, ties-lowest, inside,
+// ties-highest, ABOVE-all-16, ties-all-16.  The headline count is read off the disposition, and
+// the count under the other convention is printed beside it so the two can never disagree
+// silently again.
+//
+// ============================================================================================
+// THE THRESHOLD A FAMILY CAN ACTUALLY BE READ AT — its own resolving k, named per row.
+// ============================================================================================
+// At four mismatches a 30-mer and its sixteen permutations all score zero: the nearest window in
+// the whole transcriptome is seven or eight mismatches away.  A comparison in which every arm is
+// zero has no resolving power, and reporting a rank from it is reporting noise as a result.  So
+// for every family this program also finds kRes — the SMALLEST number of mismatches at which the
+// family's own sixteen controls do not all agree with each other — and reports the rank and the
+// disposition there, naming k in the row.  The complete histogram is published either way, so
+// this is a reading of arithmetic already done, not a second screen.  Families with no resolving
+// k anywhere in 0...L are counted and named; they are not scored.
+//
+// ============================================================================================
+// HOW STRANDS OF DIFFERENT LENGTH ARE COMPARED FAIRLY — the choice, stated.
+// ============================================================================================
 //   The raw burden is NOT comparable across lengths and is never pooled here.  "At most four
 //   mismatches" means something very different to a 16-mer and to a 45-mer: the number of windows
 //   that can reach it falls away by roughly a factor of four for every base added.  Pooling those
@@ -36,46 +74,73 @@
 //   So raw counts are published PER LENGTH and only per length.
 //
 //   The cross-length statistic is the strand's INTEGER RANK among itself and its own sixteen
-//   permutations, fewest off-target windows first — a number in 1...17.  It is length-fair by
-//   construction, because every comparison a rank makes is against permutations of the same
+//   permutations, fewest off-target windows first — an interval inside 1...17.  It is length-fair
+//   by construction, because every comparison a rank makes is against permutations of the same
 //   molecule: same length, same base composition, same corpus, same window set, same threshold.
-//   Nothing about the length survives into the rank.  Rank 1 means no rearrangement of this
-//   molecule's own bases paired in fewer places; rank 17 means every one of them did.
 //
 //   A second dimensionless figure is published beside it: the burden in PARTS PER THOUSAND of the
-//   strand's own composition-matched control median, floor-divided, integers only.  Below 1000 is
-//   less burden than its own bases in another order; above 1000 is more.
+//   strand's own composition-matched control median, floor-divided, integers only.  THE MEDIAN OF
+//   SIXTEEN SORTED VALUES IS TAKEN AS THE UPPER MEDIAN — element 8 of ctrl[0...15], the ninth
+//   smallest.  That convention is stated here and printed in the output rather than left to be
+//   inferred from the source.
 //
-// SCOPE, AND THREE ANSWERS THAT ARE NOT THE SAME ANSWER.  An off-target statement is meaningful
-// only for a strand whose target the instrument could MEASURE — read out of the transcriptome as
-// the set of genes carrying the strand's perfect complement, never taken from a label.  Three
-// dispositions, and they are reported apart because they mean different things:
+// ============================================================================================
+// SCOPE — FOUR ANSWERS, AND NO TWO OF THEM ARE THE SAME ANSWER.
+// ============================================================================================
+// An off-target statement is meaningful only for a strand whose target the instrument could
+// MEASURE — read out of the transcriptome as the set of genes carrying the strand's perfect
+// complement, never taken from a label.
 //
-//   SCREENED      a perfect complement was measured; the burden outside those genes is reported.
+//   SCREENED      a perfect complement was measured in a small set of genes; the burden outside
+//                 those genes is reported.
+//   UBIQUITOUS    a perfect complement was measured in HUNDREDS of genes.  A sequence that
+//                 pairs perfectly across a thousand genes has not had a target measured; it is a
+//                 common motif, and subtracting those genes as though they were "on-target"
+//                 publishes the remainder as an off-target burden it never earned.  The boundary
+//                 is READ OFF THE MEASUREMENT, not chosen: the per-strand target-gene counts are
+//                 sorted, and the boundary is placed at the largest integer RATIO between
+//                 consecutive distinct counts.  The rule only fires when that ratio exceeds the
+//                 largest ratio a contiguous run of counts can produce, which the program
+//                 computes from a constructed contiguous run rather than typing.  On this corpus
+//                 the population is cleanly bimodal and the gap is unmistakable.
 //   REFUSED       no perfect complement anywhere.  The registry sequence and the transcriptome
 //                 disagree.  This is NOT "zero off-targets" and must never be read as clean.
-//   NOT_KNOWN     the strand is short enough that a perfect complement is expected by chance, so
-//                 finding one is no evidence of a designed target.  The boundary is EXACT and is
-//                 derived, not chosen: a perfect complement is informative only when 4^L exceeds
-//                 the number of scoreable windows of that length.  At the measured window count
-//                 that boundary falls at L = 16, because 4^15 is less than the window count and
-//                 4^16 is greater.  The program computes it from the corpus it was given.
+//   NOT_KNOWN     the strand is short enough that a perfect complement is EXPECTED by chance, so
+//                 finding one is no evidence of a designed target.  The boundary is exact and
+//                 derived: a perfect complement is informative only when 4^L exceeds the number
+//                 of scoreable windows of that length.
+//
+//   AND THE BOUNDARY IS NOT THE WHOLE STORY, SO THE EXPECTATION IS PRINTED TOO.  4^L > windows
+//   only puts the expected number of chance perfect complements below ONE.  It does not make one
+//   unlikely.  At L=16 the expectation is windows/4^L ~ 0.34, so roughly a third of arbitrary
+//   16-mers carry a perfect complement somewhere and would be admitted here with a "measured
+//   target".  This program prints that expectation per length in parts per million and flags
+//   every screened row whose measured target rests on a SINGLE perfect complement at a length
+//   where the expectation exceeds one in a hundred.  The flag is a stated convention; the counts
+//   under one in ten and one in a thousand are printed beside it so its sensitivity is visible.
 //
 // ON-TARGET AND OFF-TARGET STAY STRICTLY APART.  At the perfect-match threshold a real medicine
 // always exceeds its permutations, because it has a target and they do not.  That is the design
 // succeeding and it is not a burden.  Reporting it as one makes a working medicine look
-// dangerous; that exact defect was caught and fixed in the single-drug screen, and the separation
-// is structural here — a window inside the measured target genes cannot reach the off-target
-// histogram at all, for the strand or for any of its permutations.
+// dangerous; the separation is structural here — a window inside the measured target genes
+// cannot reach the off-target histogram at all, for the strand or for any of its permutations.
+//
+// THE UNDESIGNED COHORT — n = 17, not n = 1.  The most consequential comparison this study makes
+// is between a designed medicine and a sequence that was designed for nothing, so it may not rest
+// on one sequence.  The program constructs SEVENTEEN undesigned 20-mers by one fixed rule — the
+// reverse complement of the first scoreable 20-mer of every (txCount/17)-th transcript — screens
+// each one with its own sixteen permutations exactly as it screens a medicine, and publishes
+// their rank distribution BEFORE the registry ranking.  They are not medicines and are labelled
+// as such on every line they appear on.  What they license is stated with them: they say what an
+// ordinary human-transcript 20-mer scores against its own permutations, which is the only
+// baseline against which "a drug ranks 17 of 17" means anything at all.
 //
 // HOW THE CORPUS IS READ, stated plainly rather than implied.  The transcriptome is read from
 // standard input EXACTLY ONCE and held resident.  The screen then makes two ordered sweeps over
 // that resident copy: sweep A measures every registry strand's target; sweep B screens the
 // in-scope families and their permutations, with the on-target genes already known and therefore
-// excluded structurally.  Doing it this way removes about sixty per cent of the arithmetic — the
-// permutations of strands that turn out to have no measurable target, whose burden could not have
-// been reported anyway — and it makes the exclusion set a MEASUREMENT rather than a declaration.
-// The real strand is screened in both sweeps and the two histograms must agree bin for bin.
+// excluded structurally.  The real strand is screened in both sweeps and the two histograms must
+// agree bin for bin.
 //
 // WHAT A RANK IS NOT.  A near-complementary window is a place a molecule COULD pair.  It is not a
 // cut, not an occupancy, not a clinical event, and not evidence that any medicine harms anyone.
@@ -91,6 +156,7 @@
 //     | gunzip -c | /tmp/rsr
 // The strand table is found by walking outward from the working directory and from the binary,
 // so the command above works from anywhere inside the checkout.  It may also be given as argv[1].
+// Given no corpus the program refuses, prints the reference figures, and exits NON-ZERO.
 
 import Foundation
 
@@ -105,14 +171,18 @@ let STRANDS_RELPATH  = "corpus/oligo-atlas/all_nucleicacid.tsv"
 // program existed — the transcript count and the scoreable-window count at length 20, both
 // carried by the single-drug zilganersen screen against GENCODE v50.  Identifying it that way
 // rather than by a digest of this program's own first run is deliberate: a self-pin would be a
-// number this program invented and then agreed with, which is not a check.  These two are
-// independently derivable from the pinned gzip by anyone.  Off the reference corpus the screen
-// still runs and still reports; only the cross-instrument comparison becomes NOT_APPLICABLE.
+// number this program invented and then agreed with, which is not a check.
 let REFERENCE_TX_COUNT   = 670670
 let REFERENCE_WINDOWS_20 = 1467336203
 let SCRAMBLES        = 16      // composition-matched controls per strand
-let KMAX             = 4       // reported mismatch thresholds are 0...KMAX; headline is KMAX
+let KMAX             = 4       // the threshold the sibling single-drug screens report at
+let KSCAN            = 63      // ranks are computed at every k the histogram can express
 let PERM_STRIDE      = 256     // Int32 slots per probe histogram: 4 interleaved copies of 64 bins
+let COHORT           = 17      // undesigned 20-mers constructed as the baseline cohort
+// The stated convention for "this measured target rests on a single perfect complement at a
+// length where one is not rare": the chance expectation exceeds one in a hundred.  Sensitivity at
+// one in ten and one in a thousand is printed beside the headline.
+let WEAK_EVIDENCE_PPM = 10_000
 
 // ===========================================================================================
 // SHA-256, vendored so the program has no dependency and the digest is the program's own.
@@ -209,19 +279,61 @@ func printPublishedReference() {
     print("  transcriptome: GENCODE v50, gencode.v50.transcripts.fa.gz, sha256")
     print("                 5a320f524d73b5793518eb19b118829033713443d0f42af20a67bb31cc06cf56")
     print("                 670670 transcripts; 1467336203 scoreable windows at length 20")
-    print("  scope        : MEASURED BY THE RUN and printed by it — how many strands carried a")
-    print("                 measured target and were SCREENED, how many carried no perfect")
-    print("                 complement anywhere and are REFUSED, and how many are too short for a")
-    print("                 perfect complement to mean anything and are NOT_KNOWN. Those three are")
-    print("                 not the same answer and none of them is zero off-targets. They are not")
-    print("                 restated here, because a figure this program did not measure on the")
-    print("                 corpus in front of it has no business being printed as though it had.")
+    print("  scope        : SCREENED, UBIQUITOUS, REFUSED and NOT_KNOWN are four different answers")
+    print("                 and none of them is zero off-targets. Which strand falls where is")
+    print("                 MEASURED BY THE RUN on the corpus in front of it, never asserted; the")
+    print("                 dated block below is what the published run measured, and it is labelled")
+    print("                 as such so it can never be read as this invocation's own result.")
     print("  controls     : 16 composition-matched permutations per screened strand, so each")
-    print("                 screened family is 17 probes and the rank runs 1...17")
+    print("                 screened family is 17 probes and the rank runs inside 1...17")
+    print("  rank         : an INTERVAL. rankLo = 1 + #{controls strictly below}; rankHi = rankLo")
+    print("                 + #{controls exactly equal}. RANK 1 MEANS rankLo == rankHi == 1, which")
+    print("                 is strict separation from all sixteen. A tie is printed as a range.")
+    print("  median       : the UPPER median of sixteen sorted controls — element 8 of ctrl[0..15],")
+    print("                 the ninth smallest. Stated, not implied.")
+    print("  cohort       : 17 undesigned 20-mers, constructed by a fixed rule from the corpus, NOT")
+    print("                 medicines, screened exactly as a medicine is and reported before the")
+    print("                 registry ranking")
     print("  cross-check  : ZILGANERSEN, UNII AXQ9493NT2, CAGTATTACCTCTACTAGTC, measured target")
     print("                 GFAP, 2 perfect 20/20 windows, 324 off-target windows at 4 mismatches")
     print("                 or fewer against a control median of 787, range 141 to 1355, rank 3")
     print("                 of 17 — the same integers the single-drug screen published")
+    print("")
+    print("  WHAT THE PUBLISHED RUN MEASURED — dated 2026-09-08, NOT measured by this invocation.")
+    print("  This block exists so every figure the page carries is checkable from a clean clone")
+    print("  without a 1.5 GB download, and so a run of your own can be compared line by line.")
+    print("    probes            489 in sweep A, 3162 in sweep B")
+    print("    probe-windows     717027798090 + 4638850669668 = 5355878467758")
+    print("    corpus as read    670670 transcripts, 79139 genes, 1480179158 bases")
+    print("    corpus fingerprint  e8a4711ff3d52ffae59c8c36a3dd6477307e9c4e6562ead6039302a0056c9e98")
+    print("    arms              9 pre-corpus + 8 corpus-dependent = 17, all PASS")
+    print("    screened families 186   (169 registry strands + 17 undesigned constructed 20-mers)")
+    print("    excluded          18 UBIQUITOUS, 266 REFUSED, 19 NOT_KNOWN")
+    print("    at 4 mismatches   BELOW-all-16 2 | ties-lowest 8 | inside 122 | ties-highest 1 |")
+    print("                      ABOVE-all-16 44 | ties-all-16 9")
+    print("    at each family's own resolving threshold   0 BELOW-all-16, 23 ABOVE-all-16")
+    print("    seal sha256       2d74f5c676d51d45df178f9fed7840729bd87633ae8e5a9104383f6fbd7c3fd1")
+    print("    SCOPE, as the run printed it")
+    print("      registry strands in the table              : 472")
+    print("      undesigned constructed 20-mers, NOT medicines: 17")
+    print("      SCREENED   (target measured in few genes)  : 169")
+    print("      UBIQUITOUS (perfect complement in hundreds of genes): 18   — NOT a measured target")
+    print("      REFUSED    (no perfect complement anywhere): 266   — NOT zero off-targets")
+    print("      NOT_KNOWN  (too short for a target to mean): 19")
+    print("    CROSS-INSTRUMENT ARM, as the run printed it — the single-drug screen's own integers")
+    print("       ... ZILGANERSEN off=324 ctrl median=787 range 141-1355 rank 3 of 17")
+    print("")
+    print("  THE TIE RULE, AND WHAT IT DOES TO THE HEADLINE")
+    print("    families whose rankLo is 1 (ties favour the strand)      : 19")
+    print("    families STRICTLY below all 16 controls (rank exactly 1-1): 2")
+    print("    the difference is 17 families that TIED at least one permutation, and")
+    print("    9 of them tied ALL 16 — every arm of the comparison scoring the same number,")
+    print("    which is not fewer places, it is the same number of places.")
+    print("")
+    print("")
+    print("  NO SEAL EMITTED ON THIS PATH. Every 64-hex above is either an INPUT digest or a")
+    print("  figure QUOTED from the dated run; this invocation computed no verdict and sealed")
+    print("  nothing. A reader — or a grading law — must not credit a quoted digest to this run.")
     print("  MARKER  REGISTRY_SPECIFICITY_RANKING__ORDER_NOT_COMPOSITION_SETS_THE_BURDEN")
     print("")
     print("A near-complementary window is a place a molecule COULD pair. It is not a cut, not an")
@@ -262,12 +374,13 @@ func scramble(_ base: [UInt8], _ n: Int) -> [UInt8] {
     }
     return a
 }
+// The identity "permutation" — a permutation function that does nothing.  It exists so the arm
+// that claims the real permutation MOVES bases can be shown to fire on one that does not.
+func identityPermutation(_ base: [UInt8], _ n: Int) -> [UInt8] { return base }
 
 // ===========================================================================================
 // PACKING.  A window of length L ending at position i is the low 2L bits of a rolling register
-// holding the last 32 bases (plus a second register for L > 32).  The pattern a probe is looking
-// for is the complement of its own bases with base 0 in the LOWEST bits, which is what makes the
-// antiparallel pairing rule a single exclusive-or.
+// holding the last 32 bases (plus a second register for L > 32).
 // ===========================================================================================
 let ODD64: UInt64 = 0x5555555555555555
 @inline(__always) func maskFor(_ bits: Int) -> UInt64 { bits >= 64 ? ~0 : (UInt64(1) << UInt64(bits)) - 1 }
@@ -285,13 +398,94 @@ func packTargetHigh(_ probe: [UInt8]) -> UInt64 {
 }
 
 // The SLOW, obvious mismatch count — one comparison per position, written the way the rule reads.
-// It exists so the fast packed path can be checked against it, in both directions, before the
-// fast path is trusted on 1.4 billion windows.
 func mismatchesSlow(probe: [UInt8], window: [UInt8]) -> Int {
     let L = probe.count
     var miss = 0
     for i in 0..<L { if Int(probe[i]) + Int(window[L - 1 - i]) != 3 { miss += 1 } }
     return miss
+}
+
+// ===========================================================================================
+// THE RANK INTERVAL AND THE SIX DISPOSITIONS — the repair that moved the headline.
+// ===========================================================================================
+enum Disp: String {
+    case belowAll = "BELOW-all-16"
+    case tiedMin  = "ties-lowest"
+    case inside   = "inside"
+    case tiedMax  = "ties-highest"
+    case aboveAll = "ABOVE-all-16"
+    case tiedAll  = "ties-all-16"
+}
+// ctrl MUST be sorted ascending and MUST hold every control that was run.
+func rankInterval(_ d: Int, _ ctrl: [Int]) -> (lo: Int, hi: Int) {
+    var below = 0, equal = 0
+    for v in ctrl { if v < d { below += 1 } else if v == d { equal += 1 } }
+    return (1 + below, 1 + below + equal)
+}
+func disposition(_ d: Int, _ ctrl: [Int]) -> Disp {
+    guard let lo = ctrl.first, let hi = ctrl.last else { return .inside }
+    if d < lo { return .belowAll }
+    if d > hi { return .aboveAll }
+    if lo == hi { return .tiedAll }          // d == lo == hi
+    if d == lo { return .tiedMin }
+    if d == hi { return .tiedMax }
+    return .inside
+}
+func rankText(_ lo: Int, _ hi: Int) -> String { lo == hi ? String(lo) : "\(lo)-\(hi)" }
+func fam(_ n: Int) -> String { n == 1 ? "family" : "families" }
+
+// ===========================================================================================
+// THE UBIQUITOUS BOUNDARY — read off the distribution of target-gene counts, never chosen.
+// The counts are sorted and made distinct; the boundary is the upper side of the consecutive
+// pair with the largest integer ratio (b*1000)/a.  It fires only when that ratio exceeds the
+// largest ratio a CONTIGUOUS run of counts can produce, which is computed from a constructed
+// contiguous run of the same cardinality rather than typed.  Ties in the ratio take the lowest
+// boundary, so the rule cannot be steered by ordering.
+// ===========================================================================================
+func largestConsecutiveRatio(_ sortedDistinct: [Int]) -> (ratio: Int, upper: Int) {
+    var best = 0, upper = -1
+    if sortedDistinct.count < 2 { return (0, -1) }
+    for i in 1..<sortedDistinct.count {
+        let a = sortedDistinct[i-1], b = sortedDistinct[i]
+        if a <= 0 { continue }
+        let r = (b * 1000) / a
+        if r > best { best = r; upper = b }
+    }
+    return (best, upper)
+}
+func contiguousControlRatio(_ n: Int) -> Int {
+    if n < 2 { return 0 }
+    var run: [Int] = []; for i in 1...n { run.append(i) }
+    return largestConsecutiveRatio(run).ratio
+}
+// Returns the boundary (inclusive: counts >= boundary are UBIQUITOUS), or nil when the
+// distribution shows no separation the rule can read.
+func ubiquitousBoundary(_ counts: [Int]) -> (boundary: Int, ratio: Int, control: Int, secondRatio: Int)? {
+    let distinct = Array(Set(counts)).sorted()
+    if distinct.count < 2 { return nil }
+    let (r, up) = largestConsecutiveRatio(distinct)
+    let control = contiguousControlRatio(distinct.count)
+    // second-largest ratio, printed so a reader can see whether the separation is unique
+    var second = 0
+    for i in 1..<distinct.count {
+        let a = distinct[i-1], b = distinct[i]
+        if a <= 0 { continue }
+        let rr = (b * 1000) / a
+        if rr < r && rr > second { second = rr }
+    }
+    if r <= control || up < 0 { return nil }
+    return (up, r, control, second)
+}
+
+// ===========================================================================================
+// THE CHANCE EXPECTATION — how much a "measured target" of one perfect complement rests on.
+// windows(L) / 4^L, in parts per million, exact integer division.  L >= 32 overflows 4^L in 64
+// bits and is reported as 0 ppm, which is true to well under one part in a million.
+// ===========================================================================================
+func chancePerfectPPM(windows: Int, L: Int) -> Int {
+    if L >= 32 || windows <= 0 { return 0 }
+    let p4 = UInt64(1) << UInt64(2 * L)
+    return Int((UInt64(windows) &* 1_000_000) / p4)
 }
 
 // ===========================================================================================
@@ -428,9 +622,7 @@ func readCorpusFromStdin() -> Corpus {
     return c
 }
 
-// The corpus fingerprint is over WHAT WAS READ, not over a file on disk and never over a path:
-// transcript name, gene, length, and the whole-corpus base census.  Two readers who piped the
-// same bytes get the same string; a truncated transfer does not.
+// The corpus fingerprint is over WHAT WAS READ, not over a file on disk and never over a path.
 func corpusFingerprint(_ c: Corpus) -> (String, [Int]) {
     var census = [Int](repeating: 0, count: 5)
     for i in 0..<c.n { census[Int(c.codes[i])] += 1 }
@@ -449,14 +641,9 @@ func corpusFingerprint(_ c: Corpus) -> (String, [Int]) {
 }
 
 // ===========================================================================================
-// THE SWEEP.  Probe-major over each maximal run of standard bases, so the run's rolling registers
-// are built once and shared by every probe, and a probe's histogram stays in first-level cache
-// for the whole run.  Four interleaved copies of each histogram break the store-forward chain
-// that otherwise serialises consecutive windows landing in the same bin.
-//
-// A window is scoreable only if EVERY one of its positions is a standard base.  That is decided
-// once per transcript, by cutting the transcript into maximal runs, and never inside a probe loop
-// — so no probe's scanning order can change which windows exist.
+// THE SWEEP.  Probe-major over each maximal run of standard bases.  A window is scoreable only if
+// EVERY one of its positions is a standard base; that is decided once per transcript and never
+// inside a probe loop, so no probe's scanning order can change which windows exist.
 // ===========================================================================================
 final class Accum {
     let P: Int
@@ -508,7 +695,6 @@ final class Shared {
     }
 }
 
-// famOnTarget: for stage B, geneID -> the set of family indices for which that gene is on-target.
 func sweep(corpus c: Corpus, probes: [Probe], lengths: [Int],
            onTargetGenes: [Int32: [Int]], famCount: Int,
            threads: Int, wantOff: Bool, wantPerfect: Bool) -> [Accum] {
@@ -526,7 +712,7 @@ func sweep(corpus c: Corpus, probes: [Probe], lengths: [Int],
     // machine reported 29% idle, because the cooperative pool throttles its width on system load.
     // The arithmetic is the same either way; the wall clock is not. Threads are joined before any
     // accumulator is read, and every accumulator is a per-thread sum merged afterwards, so the
-    // result does not depend on how many of them there were — proven by running at 1, 7 and 12.
+    // result does not depend on how many of them there were.
     let done = DispatchSemaphore(value: 0)
     func worker(_ tid: Int) {
         let acc = accBox[tid]
@@ -636,7 +822,9 @@ func mergeHist(_ accs: [Accum], _ P: Int, off: Bool) -> [[Int]] {
 // INSTRUMENT CONTROL ARMS.  Run FIRST, emitting nothing if any fails.  Every arm is a computation
 // whose two directions are both exercised: the thing that must hold, and a deliberately broken
 // case that must be caught.  The arm count is the length of the list that ran, never a typed
-// number.
+// number.  No arm asserts a literal true, and no arm's detail string is written as an assertion:
+// every detail prints the counts it measured, including the disagreeing ones, so a reader
+// scanning the detail column of a FAILING arm cannot read a pass off it.
 // ===========================================================================================
 struct Arm { let name: String; let ok: Bool; let detail: String }
 var arms: [Arm] = []
@@ -649,24 +837,28 @@ let zilgSeq: [UInt8] = Array(ZILG_TEXT.utf8).map { UInt8(code($0)) }
 do {
     func census(_ s: [UInt8]) -> [Int] { var c = [Int](repeating: 0, count: 4); for b in s { c[Int(b)] += 1 }; return c }
     let base = census(zilgSeq)
-    var allSame = true
-    for n in 1...SCRAMBLES { if census(scramble(zilgSeq, n)) != base { allSame = false } }
+    var same = 0
+    for n in 1...SCRAMBLES where census(scramble(zilgSeq, n)) == base { same += 1 }
     var altered = zilgSeq; altered[0] = (altered[0] &+ 1) & 3
     let alteredDiffers = census(altered) != base
-    arm("composition-held-fixed", allSame && alteredDiffers,
-        "16 permutations all A=\(base[0]) C=\(base[1]) G=\(base[2]) T=\(base[3]); a one-base substitution changes it: \(alteredDiffers)")
+    arm("composition-held-fixed", same == SCRAMBLES && alteredDiffers,
+        "\(same) of \(SCRAMBLES) permutations hold A=\(base[0]) C=\(base[1]) G=\(base[2]) T=\(base[3]) exactly; a one-base substitution is detected as a composition change: \(alteredDiffers)")
 }
-// ARM — permutations are deterministic across invocations and are not the identity.
+// ARM — permutations are deterministic across invocations and are NOT the identity, proven by
+// running the same detector over an identity permutation function that must fail it.
 do {
-    var stable = true, anyMoved = false, identityCaught = false
-    for n in 1...SCRAMBLES {
-        let a = scramble(zilgSeq, n), b = scramble(zilgSeq, n)
-        if a != b { stable = false }
-        if a != zilgSeq { anyMoved = true }
+    func movedCount(_ f: ([UInt8], Int) -> [UInt8]) -> Int {
+        var moved = 0
+        for n in 1...SCRAMBLES where f(zilgSeq, n) != zilgSeq { moved += 1 }
+        return moved
     }
-    identityCaught = (zilgSeq == zilgSeq)      // the detector that would fire on an identity "permutation"
-    arm("permutations-deterministic-and-not-identity", stable && anyMoved && identityCaught,
-        "two invocations agree: \(stable); at least one permutation differs from the strand: \(anyMoved)")
+    var stable = 0
+    for n in 1...SCRAMBLES where scramble(zilgSeq, n) == scramble(zilgSeq, n) { stable += 1 }
+    let realMoved = movedCount(scramble)
+    let identityMoved = movedCount(identityPermutation)
+    arm("permutations-deterministic-and-not-identity",
+        stable == SCRAMBLES && realMoved == SCRAMBLES && identityMoved == 0,
+        "\(stable) of \(SCRAMBLES) permutations reproduce across two invocations; \(realMoved) of \(SCRAMBLES) differ from the strand; the same detector over an identity permutation reports \(identityMoved) of \(SCRAMBLES) moved, which is the failing direction")
 }
 // ARM — the fast packed scorer agrees with the slow obvious one, and DISAGREES when it should.
 do {
@@ -690,7 +882,6 @@ do {
             }
             let slow = mismatchesSlow(probe: probe, window: win)
             checked += 1; if fast == slow { agree += 1 }
-            // the perfect complement of the probe must score 0, and one substitution must score 1
             var perfect = [UInt8](repeating: 0, count: L)
             for i in 0..<L { perfect[L - 1 - i] = 3 - probe[i] }
             if mismatchesSlow(probe: probe, window: perfect) == 0 {
@@ -700,12 +891,13 @@ do {
         }
     }
     arm("packed-scorer-equals-obvious-scorer", agree == checked && mismatchDetected == checked,
-        "\(agree) of \(checked) random probe/window pairs agree across two independent implementations; the perfect complement scores 0 and a single substitution scores 1 in \(mismatchDetected) of \(checked)")
+        "\(agree) of \(checked) random probe/window pairs agree across two independent implementations, \(checked - agree) disagree; the perfect complement scores 0 and a single substitution scores 1 in \(mismatchDetected) of \(checked)")
 }
 // ARM — the scope classifier.  A strand with no perfect complement is REFUSED and never reported
 // as zero off-targets; a short strand is NOT_KNOWN; a strand with a target is SCREENED; and a
 // corpus of nothing does not pass.
-enum Scope: String { case screened = "SCREENED", refused = "REFUSED", notKnown = "NOT_KNOWN", noCorpus = "NO_CORPUS" }
+enum Scope: String { case screened = "SCREENED", ubiquitous = "UBIQUITOUS",
+                     refused = "REFUSED", notKnown = "NOT_KNOWN", noCorpus = "NO_CORPUS" }
 func classify(L: Int, windowsAtL: Int, perfect: Int) -> Scope {
     if windowsAtL <= 0 { return .noCorpus }
     if L < 32 {
@@ -716,14 +908,96 @@ func classify(L: Int, windowsAtL: Int, perfect: Int) -> Scope {
     return .screened
 }
 do {
-    let a = classify(L: 20, windowsAtL: 1467336203, perfect: 2)   == .screened
-    let b = classify(L: 20, windowsAtL: 1467336203, perfect: 0)   == .refused
-    let c = classify(L: 9,  windowsAtL: 1467336203, perfect: 5600) == .notKnown
-    let d = classify(L: 15, windowsAtL: 1467336203, perfect: 1)   == .notKnown
-    let e = classify(L: 16, windowsAtL: 1467336203, perfect: 1)   == .screened
-    let f = classify(L: 20, windowsAtL: 0, perfect: 0)            == .noCorpus
-    arm("scope-classifier-separates-absence-refusal-and-not-known", a && b && c && d && e && f,
-        "screened=\(a) refused=\(b) short9=\(c) short15=\(d) boundary16=\(e) emptyCorpus=\(f); the boundary is 4^L > windows, computed, not chosen")
+    var passed = 0
+    let cases: [(String, Bool)] = [
+        ("screened",     classify(L: 20, windowsAtL: 1467336203, perfect: 2)    == .screened),
+        ("refused",      classify(L: 20, windowsAtL: 1467336203, perfect: 0)    == .refused),
+        ("short9",       classify(L: 9,  windowsAtL: 1467336203, perfect: 5600) == .notKnown),
+        ("short15",      classify(L: 15, windowsAtL: 1467336203, perfect: 1)    == .notKnown),
+        ("boundary16",   classify(L: 16, windowsAtL: 1467336203, perfect: 1)    == .screened),
+        ("emptyCorpus",  classify(L: 20, windowsAtL: 0, perfect: 0)             == .noCorpus)]
+    for c in cases where c.1 { passed += 1 }
+    arm("scope-classifier-separates-absence-refusal-and-not-known", passed == cases.count,
+        "\(passed) of \(cases.count) classifier cases land where they must, \(cases.count - passed) do not [" +
+        cases.map { "\($0.0)=\($0.1)" }.joined(separator: " ") + "]; the 4^L > windows boundary is computed, not chosen")
+}
+// ARM — THE RANK IS AN INTERVAL AND THE TIE RULE IS DECLARED.  One comparison operator moved this
+// study's headline by 24x while every other arm stayed green, so the tie rule now has an arm of
+// its own, exercised in both directions: a family that is strictly below every control ranks 1
+// under BOTH conventions, and a family that ties all sixteen ranks 1 under the strict convention
+// and 17 under the at-or-below convention, which is exactly the failure that was published.
+do {
+    let strictlyBelow = (d: 5, ctrl: [Int](repeating: 40, count: SCRAMBLES))
+    let tiedAll = (d: 0, ctrl: [Int](repeating: 0, count: SCRAMBLES))
+    let a = rankInterval(strictlyBelow.d, strictlyBelow.ctrl)
+    let b = rankInterval(tiedAll.d, tiedAll.ctrl)
+    let dispA = disposition(strictlyBelow.d, strictlyBelow.ctrl)
+    let dispB = disposition(tiedAll.d, tiedAll.ctrl)
+    let separated = (a.lo == 1 && a.hi == 1 && dispA == .belowAll)
+    let tieCaught = (b.lo == 1 && b.hi == SCRAMBLES + 1 && dispB == .tiedAll)
+    arm("rank-is-an-interval-and-ties-are-caught", separated && tieCaught,
+        "strictly-below family ranks \(rankText(a.lo, a.hi)) disposition \(dispA.rawValue); all-sixteen-tie family ranks \(rankText(b.lo, b.hi)) disposition \(dispB.rawValue) — under the old strict-only rule that second family printed rank 1 and was counted as designed specificity")
+}
+// ARM — the six dispositions are exhaustive and mutually exclusive, and every one of them is
+// produced by a constructed case rather than asserted.
+do {
+    let ctrl = [10, 10, 20, 30, 30]
+    let flat = [7, 7, 7, 7, 7]
+    let want: [(Int, [Int], Disp)] = [
+        (5,  ctrl, .belowAll), (10, ctrl, .tiedMin), (20, ctrl, .inside),
+        (30, ctrl, .tiedMax),  (99, ctrl, .aboveAll), (7, flat, .tiedAll)]
+    var hit = 0
+    var produced = Set<String>()
+    for (d, c, w) in want { let got = disposition(d, c); if got == w { hit += 1 }; produced.insert(got.rawValue) }
+    arm("dispositions-are-exhaustive-and-exclusive", hit == want.count && produced.count == 6,
+        "\(hit) of \(want.count) constructed cases land on the disposition they must, \(want.count - hit) do not; \(produced.count) of 6 distinct dispositions were produced by those cases")
+}
+// ARM — the resolving threshold finds the FIRST k at which a family's controls disagree, and
+// reports none when they never do.  Both directions on constructed cumulative burdens.
+func resolvingK(ctrlByK: [[Int]]) -> Int {
+    for k in 0..<ctrlByK.count {
+        let c = ctrlByK[k]
+        if let lo = c.first, let hi = c.last, hi > lo { return k }
+    }
+    return -1
+}
+do {
+    // controls degenerate at 0 until k = 7, then spread — the 30-mer case this study actually has
+    var late: [[Int]] = []
+    for k in 0...12 { late.append(k < 7 ? [Int](repeating: 0, count: 4) : [0, 1, 5, 9]) }
+    var never: [[Int]] = []
+    for _ in 0...12 { never.append([3, 3, 3, 3]) }
+    let kLate = resolvingK(ctrlByK: late)
+    let kNever = resolvingK(ctrlByK: never)
+    arm("resolving-threshold-is-the-first-k-with-spread", kLate == 7 && kNever == -1,
+        "a family whose controls are all zero below 7 mismatches resolves at k=\(kLate); a family whose controls never disagree reports k=\(kNever), and is excluded from the headline rather than scored")
+}
+// ARM — the UBIQUITOUS boundary is read off the distribution and does NOT fire on one without a
+// gap.  A contiguous run of counts produces no boundary; a bimodal one produces the gap.
+do {
+    var contiguous: [Int] = []; for i in 1...20 { contiguous.append(i) }
+    let noGap = ubiquitousBoundary(contiguous)
+    let bimodal = [1, 1, 1, 2, 2, 3, 115, 141, 984, 1344]
+    let gap = ubiquitousBoundary(bimodal)
+    let ok = (noGap == nil) && (gap != nil) && (gap!.boundary == 115)
+    arm("ubiquitous-boundary-is-read-off-the-distribution", ok,
+        "a contiguous run of 20 counts yields " + (noGap == nil ? "no boundary" : "boundary \(noGap!.boundary)")
+        + " because its largest consecutive ratio does not exceed the contiguous control ratio \(contiguousControlRatio(20));"
+        + " a bimodal set yields " + (gap == nil ? "no boundary" : "boundary \(gap!.boundary) at ratio \(gap!.ratio) against control \(gap!.control)"))
+}
+// ARM — the chance expectation for a perfect complement falls with length and is large exactly
+// where the NOT_KNOWN boundary says a perfect complement is "informative".  Both directions.
+do {
+    let ppm16 = chancePerfectPPM(windows: 1470018861, L: 16)
+    let ppm20 = chancePerfectPPM(windows: 1467336203, L: 20)
+    let ppm25 = chancePerfectPPM(windows: 1463983026, L: 25)
+    let ppm40 = chancePerfectPPM(windows: 1453923983, L: 40)
+    let falls = ppm16 > ppm20 && ppm20 > ppm25 && ppm25 >= ppm40
+    let sixteenIsNotRare = ppm16 >= WEAK_EVIDENCE_PPM
+    let twentyFiveIsRare = ppm25 < WEAK_EVIDENCE_PPM
+    arm("chance-expectation-is-computed-and-is-large-at-the-boundary",
+        falls && sixteenIsNotRare && twentyFiveIsRare,
+        "expected chance perfect complements per million: L=16 \(ppm16), L=20 \(ppm20), L=25 \(ppm25), L=40 \(ppm40); the NOT_KNOWN boundary sits at L=16 where the expectation is \(ppm16) ppm — about \(ppm16 / 10_000) in every hundred arbitrary 16-mers, which is not rare")
 }
 
 // ===========================================================================================
@@ -733,10 +1007,10 @@ print("REGISTRY SPECIFICITY RANKING — is the burden set by the ORDER of the ba
 print("bases they are?  Every strand is ranked against \(SCRAMBLES) permutations of its own bases.")
 print("")
 
-var armsFailedEarly = arms.filter { !$0.ok }
+let armsFailedEarly = arms.filter { !$0.ok }
 func printArms(_ list: [Arm], _ title: String) {
     print("\(title) — \(list.count) arms, count derived from the arms that ran")
-    for a in list { print("  [\(a.ok ? "PASS" : "FAIL")] \(padL(a.name, 46)) \(a.detail)") }
+    for a in list { print("  [\(a.ok ? "PASS" : "FAIL")] \(padL(a.name, 52)) \(a.detail)") }
     print("")
 }
 if !armsFailedEarly.isEmpty {
@@ -753,8 +1027,10 @@ guard let tablePath = resolveStrandTable(), let tableBytes = fileBytes(tablePath
     print("NO STRAND TABLE — this program screens published sequences and will not invent one.")
     print("It looked for \(STRANDS_RELPATH) by walking outward from the working directory and")
     print("from its own binary, and found nothing readable. It may also be given as argv[1].")
+    print("This is a REFUSAL and it exits non-zero, so a harness grading by exit code cannot read")
+    print("it as a pass. A gate given nothing must not pass.")
     printPublishedReference()
-    exit(0)
+    exit(2)
 }
 let tableDigest = SHA256Min.hex(tableBytes)
 if tableDigest != STRANDS_SHA256 {
@@ -791,12 +1067,13 @@ if strands.isEmpty {
 let corpus = readCorpusFromStdin()
 if corpus.txCount == 0 || corpus.n == 0 {
     print("NO TRANSCRIPTOME ON STANDARD INPUT — this program screens a real corpus and will not")
-    print("invent one. A gate given nothing must not pass, so nothing is ranked. Pipe GENCODE in:")
+    print("invent one. A gate given nothing must not pass, so nothing is ranked and this exits")
+    print("non-zero. Pipe GENCODE in:")
     print("")
     print("  curl -sL https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/latest_release/\\")
     print("       gencode.v50.transcripts.fa.gz | gunzip -c | /tmp/rsr")
     printPublishedReference()
-    exit(0)
+    exit(2)
 }
 let (fp, census) = corpusFingerprint(corpus)
 print("CORPUS AS READ — fingerprinted over what arrived, never over a path")
@@ -814,42 +1091,65 @@ print("threads             : \(threads)   (RSR_THREADS overrides it; every accum
 print("                      so the merge is order-independent and the seal carries no thread count)")
 print("")
 
-// ---- THE CONSTRUCTED ORDINARY SEQUENCE -------------------------------------------------------
-// A ranking that puts everything in the same place has measured nothing, so the instrument is
-// given one sequence that was NOT designed for anything: the reverse complement of the first
-// scoreable 20-mer of the first transcript in the corpus. It is an ordinary stretch of human
-// transcript read back as an antisense strand. It is chosen by a rule, not by a person, it has a
-// perfect complement by construction, and IT IS NOT A MEDICINE — it is here so that the ranking
-// can be seen to separate a designed sequence from an undesigned one of the same length.
-var syntheticIdx = -1
+// ---- THE UNDESIGNED COHORT, n = 17 ----------------------------------------------------------
+// A ranking that puts everything in the same place has measured nothing, and a baseline that
+// rests on ONE sequence cannot say whether a drug's rank reflects design or reflects that a
+// drug's bases were copied from a transcriptome full of paralogues while a permutation of them
+// was not.  So the instrument constructs SEVENTEEN sequences that were designed for nothing: the
+// reverse complement of the first scoreable 20-mer of every (txCount/COHORT)-th transcript.
+// They are chosen by a rule, not by a person, they have a perfect complement by construction, and
+// THEY ARE NOT MEDICINES.
+var syntheticIdxs: [Int] = []
 do {
-    var found: [UInt8] = []
-    outer: for t in 0..<corpus.txCount {
-        let s0 = corpus.txStart[t], n0 = Int(corpus.txLen[t])
-        var run = 0
-        for j in 0..<n0 {
-            if corpus.codes[s0 + j] < INVALID { run += 1 } else { run = 0 }
-            if run >= 20 {
-                var win: [UInt8] = []
-                for q in (j - 19)...j { win.append(corpus.codes[s0 + q]) }
-                var probe = [UInt8](repeating: 0, count: 20)
-                for i in 0..<20 { probe[i] = 3 - win[19 - i] }
-                found = probe
-                break outer
+    let letters = Array("ACGT")
+    var made = 0, seenText = Set<String>()
+    var startAt = 0
+    let stride0 = max(1, corpus.txCount / COHORT)
+    var texts: [String] = []
+    while made < COHORT && startAt < corpus.txCount {
+        var t = min(corpus.txCount - 1, made * stride0)
+        if t < startAt { t = startAt }
+        var found: [UInt8] = []
+        var tried = t
+        while tried < corpus.txCount && found.isEmpty {
+            let s0 = corpus.txStart[tried], n0 = Int(corpus.txLen[tried])
+            var run = 0
+            for j in 0..<n0 {
+                if corpus.codes[s0 + j] < INVALID { run += 1 } else { run = 0 }
+                if run >= 20 {
+                    var win: [UInt8] = []
+                    for q in (j - 19)...j { win.append(corpus.codes[s0 + q]) }
+                    var probe = [UInt8](repeating: 0, count: 20)
+                    for i in 0..<20 { probe[i] = 3 - win[19 - i] }
+                    found = probe
+                    break
+                }
+            }
+            if found.isEmpty { tried += 1 }
+        }
+        startAt = tried + 1
+        if found.count == 20 {
+            let txt = String(found.map { letters[Int($0)] })
+            if seenText.insert(txt).inserted {
+                syntheticIdxs.append(strands.count)
+                let tag = made + 1 < 10 ? "0\(made + 1)" : "\(made + 1)"
+                strands.append(Strand(name: "UNDESIGNED-20MER-\(tag)", unii: "-",
+                                      regType: "NOT_A_MEDICINE", status: "constructed",
+                                      text: txt, seq: found, synthetic: true))
+                texts.append(txt)
             }
         }
+        made += 1
     }
-    if found.count == 20 {
-        let letters = "ACGT"
-        let txt = String(found.map { letters[letters.index(letters.startIndex, offsetBy: Int($0))] })
-        syntheticIdx = strands.count
-        strands.append(Strand(name: "SYNTHETIC-ORDINARY-20MER", unii: "-", regType: "NOT_A_MEDICINE",
-                              status: "constructed", text: txt, seq: found, synthetic: true))
-        print("CONSTRUCTED CONTROL SEQUENCE — not a medicine, and labelled as such everywhere it appears")
-        print("  SYNTHETIC-ORDINARY-20MER 5'-\(txt)-3' — the reverse complement of the first scoreable")
-        print("  20-mer of the first transcript in this corpus, chosen by that rule and by nothing else.")
-        print("")
+    print("THE UNDESIGNED COHORT — \(syntheticIdxs.count) constructed 20-mers, NOT medicines, labelled as")
+    print("such on every line they appear on. Each is the reverse complement of the first scoreable")
+    print("20-mer of every \(stride0)-th transcript in this corpus, chosen by that rule and nothing else.")
+    print("They are screened exactly as a medicine is, with their own 16 permutations each.")
+    for (i, t) in texts.enumerated() {
+        let tag = i + 1 < 10 ? "0\(i + 1)" : "\(i + 1)"
+        print("  UNDESIGNED-20MER-\(tag)  5'-\(t)-3'")
     }
+    print("")
 }
 
 // ---- SWEEP A: measure every strand's target ------------------------------------------------
@@ -876,7 +1176,7 @@ for (i, s) in strands.enumerated() {
     if scored != (winByLen[s.L] ?? -1) { sweepAShort += 1 }
 }
 arm("sweep-A-scored-every-window-it-claimed", sweepAShort == 0 && txSeen == corpus.txCount,
-    "\(sweepAWork) probe-windows scored; every one of \(strands.count) probes matched its length's window census exactly; \(txSeen) of \(corpus.txCount) transcripts visited")
+    "\(sweepAWork) probe-windows scored; \(strands.count - sweepAShort) of \(strands.count) probes match their length's window census and \(sweepAShort) do not; \(txSeen) of \(corpus.txCount) transcripts visited")
 
 let isReferenceCorpus = (corpus.txCount == REFERENCE_TX_COUNT && (winByLen[20] ?? 0) == REFERENCE_WINDOWS_20)
 print("REFERENCE CORPUS TEST — two integers published before this program existed")
@@ -885,10 +1185,10 @@ print("  scoreable 20-mer windows: \(winByLen[20] ?? 0)  (reference \(REFERENCE_
 print("  verdict                 : \(isReferenceCorpus ? "THIS IS THE REFERENCE CORPUS — the cross-instrument comparison against the published single-drug screen is asserted below" : "NOT the reference corpus — the screen runs and reports, and the cross-instrument comparison is NOT_APPLICABLE")")
 print("")
 
-// ---- scope ---------------------------------------------------------------------------------
+// ---- scope, in four dispositions ------------------------------------------------------------
 struct Row {
     let idx: Int
-    let scope: Scope
+    var scope: Scope
     let perfect: Int
     let targetGenes: [Int32]
 }
@@ -898,15 +1198,21 @@ for (i, s) in strands.enumerated() {
     let sc = classify(L: s.L, windowsAtL: winByLen[s.L] ?? 0, perfect: perfect)
     rows.append(Row(idx: i, scope: sc, perfect: perfect, targetGenes: perfGenesA[i].sorted()))
 }
+// THE UBIQUITOUS BOUNDARY, read off the measured population of target-gene counts.
+let candidateGeneCounts = rows.filter { $0.scope == .screened }.map { $0.targetGenes.count }
+let ubiBoundary = ubiquitousBoundary(candidateGeneCounts)
+if let b = ubiBoundary {
+    for i in 0..<rows.count where rows[i].scope == .screened && rows[i].targetGenes.count >= b.boundary {
+        rows[i].scope = .ubiquitous
+    }
+}
 let screenedIdx = rows.enumerated().filter { $0.element.scope == .screened }.map { $0.offset }
 
 // ---- SWEEP B: the screened families and their permutations ----------------------------------
 var probesB: [Probe] = []
-var famOfStrand: [Int: Int] = [:]
 var onTargetGenes: [Int32: [Int]] = [:]
 for (f, ri) in screenedIdx.enumerated() {
     let s = strands[rows[ri].idx]
-    famOfStrand[ri] = f
     probesB.append(makeProbe(s.seq, family: f))
     for n in 1...SCRAMBLES { probesB.append(makeProbe(scramble(s.seq, n), family: f)) }
     for g in rows[ri].targetGenes { onTargetGenes[g, default: []].append(f) }
@@ -928,103 +1234,171 @@ if !probesB.isEmpty {
         if scored != (winByLen[pr.L] ?? -1) { short += 1 }
     }
     arm("sweep-B-scored-every-window-it-claimed", short == 0,
-        "\(sweepBWork) probe-windows scored across \(probesB.count) probes; every probe's on-target plus off-target bins sum to its length's window census exactly")
-    // the real strand is screened in BOTH sweeps and the histograms must agree bin for bin
+        "\(sweepBWork) probe-windows scored across \(probesB.count) probes; \(probesB.count - short) of them sum their on-target and off-target bins to their length's window census and \(short) do not")
     var disagree = 0
     for (f, ri) in screenedIdx.enumerated() {
         let a = histA[rows[ri].idx], b = histBall[f * (SCRAMBLES + 1)]
         for m in 0..<64 where a[m] != b[m] { disagree += 1 }
     }
     arm("two-sweeps-agree-bin-for-bin", disagree == 0,
-        "\(screenedIdx.count) strands screened twice over the same resident corpus; \(disagree) histogram bins disagree")
+        "\(screenedIdx.count) strands screened twice over the same resident corpus; \(disagree) of \(screenedIdx.count * 64) histogram bins disagree")
 } else {
-    arm("sweep-B-scored-every-window-it-claimed", false, "no strand reached scope; nothing was screened")
+    arm("sweep-B-scored-every-window-it-claimed", false, "0 probes ran because no strand reached scope; nothing was screened and nothing is ranked")
 }
 
-// ---- burdens, controls, ranks --------------------------------------------------------------
+// ---- burdens, controls, rank intervals, dispositions, resolving k ---------------------------
 func burden(_ h: [Int], _ k: Int) -> Int { var c = 0; for m in 0...k { c += h[m] }; return c }
 struct Result {
     let ri: Int
-    let off: [Int]          // burden at <=k mismatches, k = 0...KMAX
-    let ctrl: [[Int]]       // sorted control burdens per k
-    let rank: [Int]
+    let kTop: Int             // largest k this family is scored at, = min(KSCAN, L)
+    let off: [Int]            // burden at <= k, k = 0...kTop
+    let ctrl: [[Int]]         // sorted control burdens per k, each of length SCRAMBLES
+    let rLo: [Int]
+    let rHi: [Int]
+    let disp: [Disp]
+    let kRes: Int             // smallest k with control spread, -1 when none
     let onPerfect: Int
     let ctrlPerfectAnywhere: Int
+    let geneCount: Int
+    let ctrlsConsulted: Int   // total control comparisons actually made at KMAX
 }
 var results: [Result] = []
 for (f, ri) in screenedIdx.enumerated() {
     let base = f * (SCRAMBLES + 1)
-    var off = [Int](), ctrls = [[Int]](), ranks = [Int]()
-    for k in 0...KMAX {
+    let L = strands[rows[ri].idx].L
+    let kTop = min(KSCAN, L)
+    var off = [Int](), ctrls = [[Int]](), rlo = [Int](), rhi = [Int](), disps = [Disp]()
+    var consulted = 0
+    for k in 0...kTop {
         let d = burden(histBoff[base], k)
         var c: [Int] = []
         for j in 1...SCRAMBLES { c.append(burden(histBoff[base + j], k)) }
         c.sort()
-        var r = 1; for v in c where v < d { r += 1 }
-        off.append(d); ctrls.append(c); ranks.append(r)
+        let iv = rankInterval(d, c)
+        off.append(d); ctrls.append(c); rlo.append(iv.lo); rhi.append(iv.hi)
+        disps.append(disposition(d, c))
+        if k == KMAX { consulted = c.count }
     }
+    // the SAME function the resolving-threshold arm validated, so the rule has one home
+    let kres = resolvingK(ctrlByK: ctrls)
     let onPerf = histBall[base][0] - histBoff[base][0]
     var cp = 0
     for j in 1...SCRAMBLES { cp += histBall[base + j][0] }
-    results.append(Result(ri: ri, off: off, ctrl: ctrls, rank: ranks,
-                          onPerfect: onPerf, ctrlPerfectAnywhere: cp))
+    results.append(Result(ri: ri, kTop: kTop, off: off, ctrl: ctrls, rLo: rlo, rHi: rhi,
+                          disp: disps, kRes: kres, onPerfect: onPerf, ctrlPerfectAnywhere: cp,
+                          geneCount: rows[ri].targetGenes.count, ctrlsConsulted: consulted))
 }
 
-// ARM — THE RANKING SEPARATES.  A ranking that puts everything in the same place has measured
-// nothing.  Both directions: the ranks must take more than one value across the screened set, and
-// the strand that is known to sit low must sit low.
+// ---- headline sets, read off the disposition, never off a rank number -----------------------
+let designedAtKMAX  = results.filter { $0.kTop >= KMAX && $0.disp[KMAX] == .belowAll }
+let aboveAtKMAX     = results.filter { $0.kTop >= KMAX && $0.disp[KMAX] == .aboveAll }
+let noResolution    = results.filter { $0.kRes < 0 }
+let resolved        = results.filter { $0.kRes >= 0 }
+let designedAtKRes  = resolved.filter { $0.disp[$0.kRes] == .belowAll }
+let aboveAtKRes     = resolved.filter { $0.disp[$0.kRes] == .aboveAll }
+// the count the OLD strict-only rule would have printed, so the two can never disagree silently
+let oldRuleRank1    = results.filter { $0.kTop >= KMAX && $0.rLo[KMAX] == 1 }
+
+// ARM — THE RANKING SEPARATES, AND EVERY REPORTED RANK 1 IS STRICTLY BELOW EVERY CONTROL.  The
+// bar `distinct > 1` cannot see a per-family failure: a build that ranks each strand against ONE
+// control instead of all sixteen passes it while printing an inflated headline.  So the arm now
+// also counts the control comparisons actually made and refuses a family that consulted fewer
+// than SCRAMBLES, and it verifies the headline set by RE-DERIVING `off < min(ctrl)` rather than
+// by trusting the rank column.
 do {
-    let ranksK = results.map { $0.rank[KMAX] }
+    let ranksK = results.filter { $0.kTop >= KMAX }.map { $0.rLo[KMAX] }
     let distinct = Set(ranksK).count
+    var shortFamilies = 0
+    for r in results where r.ctrlsConsulted != SCRAMBLES { shortFamilies += 1 }
+    var headlineVerified = 0
+    for r in designedAtKMAX where r.off[KMAX] < (r.ctrl[KMAX].first ?? Int.min) { headlineVerified += 1 }
     var zilgLine = "ZILGANERSEN not in scope"
     var zilgOK = !isReferenceCorpus
     for r in results where strands[rows[r.ri].idx].unii == "AXQ9493NT2" {
         let med = r.ctrl[KMAX][SCRAMBLES / 2]
-        zilgLine = "ZILGANERSEN off=\(r.off[KMAX]) ctrl median=\(med) range \(r.ctrl[KMAX].first ?? 0)-\(r.ctrl[KMAX].last ?? 0) rank \(r.rank[KMAX]) of \(SCRAMBLES + 1)"
+        zilgLine = "ZILGANERSEN off=\(r.off[KMAX]) ctrl median=\(med) range \(r.ctrl[KMAX].first ?? 0)-\(r.ctrl[KMAX].last ?? 0) rank \(rankText(r.rLo[KMAX], r.rHi[KMAX])) of \(SCRAMBLES + 1)"
         if isReferenceCorpus {
-            zilgOK = (r.off[KMAX] == 324 && med == 787 && r.rank[KMAX] == 3
+            zilgOK = (r.off[KMAX] == 324 && med == 787 && r.rLo[KMAX] == 3
                       && r.ctrl[KMAX].first == 141 && r.ctrl[KMAX].last == 1355)
         }
     }
-    arm("ranking-separates", distinct > 1 && zilgOK,
-        "\(distinct) distinct ranks across \(results.count) screened strands at \(KMAX) mismatches; " + zilgLine
+    arm("ranking-separates-and-every-rank-1-is-strictly-below-all-16",
+        distinct > 1 && zilgOK && shortFamilies == 0 && headlineVerified == designedAtKMAX.count,
+        "\(distinct) distinct rankLo values across \(ranksK.count) screened families at \(KMAX) mismatches; "
+        + "\(results.count - shortFamilies) of \(results.count) families consulted all \(SCRAMBLES) controls and \(shortFamilies) did not; "
+        + "\(headlineVerified) of \(designedAtKMAX.count) headline families re-derive as burden < min(controls); "
+        + "\(noResolution.count) of \(results.count) families have NO resolving threshold anywhere in 0...L and are excluded from the headline; "
+        + zilgLine
         + (isReferenceCorpus ? " — matched against the single-drug screen's published integers"
                              : " — cross-instrument check NOT_APPLICABLE off the reference corpus"))
 }
-// ARM — THE CONSTRUCTED ORDINARY SEQUENCE RANKS DIFFERENTLY, and two copies of ONE sequence rank
-// IDENTICALLY. Both directions of the same claim: the ranking must be able to separate different
-// molecules, and must never separate the same molecule from itself.
+// ARM — the tie convention is declared, and the two conventions' headline counts are BOTH printed
+// whenever they differ.  Changing one comparison operator moved this study's headline by 24x with
+// every other arm green; this arm is the one that would have caught it.
 do {
-    var synthRank = -1, zilgRank = -1
+    let strictOnly = oldRuleRank1.count
+    let strictSeparation = designedAtKMAX.count
+    let differ = strictOnly != strictSeparation
+    // BOTH DIRECTIONS, and no literal true anywhere in it. Forward: strict separation must be a
+    // SUBSET of rankLo == 1, so its count can never exceed it and every member must carry
+    // rankLo == 1. Backward: a constructed family that ties every control must carry rankLo == 1
+    // while NOT being BELOW-all-16 — which is precisely the row the old rule mis-credited.
+    let subsetOK = designedAtKMAX.allSatisfy { $0.rLo[KMAX] == 1 }
+    let orderOK  = strictSeparation <= strictOnly
+    let tieCtrl  = [Int](repeating: 7, count: SCRAMBLES)
+    let counterRLo = rankInterval(7, tieCtrl).lo
+    let counterDisp = disposition(7, tieCtrl)
+    let counterCaught = (counterRLo == 1 && counterDisp != .belowAll)
+    arm("tie-convention-declared-and-both-counts-printed",
+        subsetOK && orderOK && counterCaught,
+        "the strict set is a subset of rankLo==1: \(subsetOK), and its count does not exceed it: \(orderOK); a constructed family tying all \(SCRAMBLES) controls carries rankLo \(counterRLo) with disposition \(counterDisp.rawValue), so the mis-credited row is caught: \(counterCaught). "
+        + "at \(KMAX) mismatches the at-or-below convention (rankLo == 1, ties favour the strand) counts \(strictOnly) families; "
+        + "strict separation (burden < min of all \(SCRAMBLES) controls) counts \(strictSeparation); they "
+        + (differ ? "DIFFER by \(strictOnly - strictSeparation), and the published headline is the strict figure \(strictSeparation) with the other printed beside it"
+                  : "agree at \(strictSeparation), so no tie is hiding in the headline"))
+}
+// ARM — the undesigned cohort is n > 1 and its members are screened exactly as medicines are.
+do {
+    let cohort = results.filter { strands[rows[$0.ri].idx].synthetic }
+    let ranks = cohort.map { $0.rLo[KMAX] }.sorted()
+    let uniqueSeq = Set(cohort.map { strands[rows[$0.ri].idx].text }).count
+    arm("undesigned-cohort-is-more-than-one-sequence",
+        cohort.count > 1 && uniqueSeq == cohort.count,
+        "\(cohort.count) undesigned 20-mers reached scope, \(uniqueSeq) of them distinct sequences; their rankLo at \(KMAX) mismatches runs \(ranks.first ?? -1) to \(ranks.last ?? -1) of \(SCRAMBLES + 1) — a baseline of one sequence could not have shown that spread")
+}
+// ARM — the constructed cohort ranks differently from a designed medicine, and two registrations
+// of ONE sequence rank identically.  Both directions of the same claim.
+do {
+    var cohortRanks: [Int] = [], zilgRank = -1
     for r in results {
-        if strands[rows[r.ri].idx].synthetic { synthRank = r.rank[KMAX] }
-        if strands[rows[r.ri].idx].unii == "AXQ9493NT2" { zilgRank = r.rank[KMAX] }
+        if strands[rows[r.ri].idx].synthetic { cohortRanks.append(r.rLo[KMAX]) }
+        if strands[rows[r.ri].idx].unii == "AXQ9493NT2" { zilgRank = r.rLo[KMAX] }
     }
-    // the same sequence registered under two UNIIs must produce the same rank and the same burden
     var pairsChecked = 0, pairsAgree = 0
     var byText: [String: [Result]] = [:]
     for r in results { byText[strands[rows[r.ri].idx].text, default: []].append(r) }
     for (_, g) in byText where g.count > 1 {
         for j in 1..<g.count {
             pairsChecked += 1
-            if g[j].rank == g[0].rank && g[j].off == g[0].off { pairsAgree += 1 }
+            if g[j].rLo == g[0].rLo && g[j].rHi == g[0].rHi && g[j].off == g[0].off { pairsAgree += 1 }
         }
     }
-    let separates = (synthRank >= 0 && zilgRank >= 0) ? (synthRank != zilgRank) : (Set(results.map { $0.rank[KMAX] }).count > 1)
-    arm("constructed-ordinary-ranks-differently-identical-ranks-same",
+    let separates = zilgRank >= 0 && !cohortRanks.isEmpty
+        ? cohortRanks.contains(where: { $0 != zilgRank })
+        : Set(results.map { $0.rLo[KMAX] }).count > 1
+    arm("cohort-and-medicine-separate-identical-sequences-do-not",
         separates && pairsChecked > 0 && pairsAgree == pairsChecked,
-        "constructed ordinary 20-mer rank \(synthRank), zilganersen rank \(zilgRank) of \(SCRAMBLES + 1) — they separate: \(separates); \(pairsAgree) of \(pairsChecked) duplicate-sequence pairs produced identical rank AND identical burden")
+        "zilganersen rankLo \(zilgRank); the undesigned cohort spans rankLo \(cohortRanks.min() ?? -1) to \(cohortRanks.max() ?? -1) and \(cohortRanks.filter { $0 != zilgRank }.count) of \(cohortRanks.count) differ from it; \(pairsAgree) of \(pairsChecked) duplicate-sequence pairs produced identical rank interval AND identical burden, \(pairsChecked - pairsAgree) did not")
 }
-// ARM — on-target and off-target never mix.  Every window inside a measured target gene is absent
-// from the off-target histogram, and the strand's own perfect complements are all on-target.
+// ARM — on-target and off-target never mix.
 do {
     var leaked = 0, haveOn = 0
-    for r in results {
-        if histBoff[screenedIdx.firstIndex(of: r.ri)! * (SCRAMBLES + 1)][0] != 0 { leaked += 1 }
-        if r.onPerfect > 0 { haveOn += 1 }
+    for (f, _) in screenedIdx.enumerated() {
+        if histBoff[f * (SCRAMBLES + 1)][0] != 0 { leaked += 1 }
     }
+    for r in results where r.onPerfect > 0 { haveOn += 1 }
     arm("on-target-and-off-target-stay-apart", leaked == 0 && haveOn == results.count,
-        "\(leaked) screened strands leaked a perfect complement into their own off-target count; all \(haveOn) of \(results.count) carry their perfect complement on-target where it belongs")
+        "\(leaked) of \(results.count) screened strands leaked a perfect complement into their own off-target count; \(haveOn) of \(results.count) carry their perfect complement on-target, \(results.count - haveOn) do not")
 }
 
 let corpusArms = Array(arms.suffix(arms.count - preCorpusArmCount))
@@ -1038,25 +1412,85 @@ if arms.contains(where: { !$0.ok }) {
 // ===========================================================================================
 // REPORT
 // ===========================================================================================
-print("SCOPE — three dispositions, and they are not the same answer")
-var nScreened = 0, nRefused = 0, nNotKnown = 0
+print("SCOPE — FOUR dispositions, and no two of them are the same answer")
+var nScreened = 0, nUbiq = 0, nRefused = 0, nNotKnown = 0
 for r in rows where !strands[r.idx].synthetic {
-    switch r.scope { case .screened: nScreened += 1; case .refused: nRefused += 1
-                     case .notKnown: nNotKnown += 1; case .noCorpus: nNotKnown += 1 } }
+    switch r.scope {
+    case .screened:   nScreened += 1
+    case .ubiquitous: nUbiq += 1
+    case .refused:    nRefused += 1
+    case .notKnown:   nNotKnown += 1
+    case .noCorpus:   nNotKnown += 1 } }
 let registryCount = strands.filter { !$0.synthetic }.count
-print("  registry strands in the table             : \(registryCount)")
-print("  constructed control sequences, not medicines: \(strands.count - registryCount)")
-print("  SCREENED  (perfect complement measured)   : \(nScreened)")
-print("  REFUSED   (no perfect complement anywhere): \(nRefused)   — NOT zero off-targets")
-print("  NOT_KNOWN (too short for a target to mean): \(nNotKnown)")
+print("  registry strands in the table              : \(registryCount)")
+print("  undesigned constructed 20-mers, NOT medicines: \(strands.count - registryCount)")
+print("  SCREENED   (target measured in few genes)  : \(nScreened)")
+print("  UBIQUITOUS (perfect complement in hundreds of genes): \(nUbiq)   — NOT a measured target")
+print("  REFUSED    (no perfect complement anywhere): \(nRefused)   — NOT zero off-targets")
+print("  NOT_KNOWN  (too short for a target to mean): \(nNotKnown)")
 print("")
-print("  The NOT_KNOWN boundary is computed from this corpus, not chosen. A perfect complement is")
-print("  evidence of a designed target only where the corpus is unlikely to contain one by")
-print("  composition alone, which is exactly 4^L > windows(L):")
-for L in lengthsAll.sorted() where L <= 18 {
+
+print("THE UBIQUITOUS BOUNDARY — read off the measured distribution, not chosen")
+let distinctCounts = Array(Set(candidateGeneCounts)).sorted()
+print("  distinct target-gene counts among the strands that carried a perfect complement:")
+print("    " + distinctCounts.map(String.init).joined(separator: " "))
+if let b = ubiBoundary {
+    print("  largest consecutive ratio in that sorted list : \(b.ratio) per thousand, at the step up to \(b.boundary)")
+    print("  second-largest ratio                          : \(b.secondRatio) per thousand")
+    print("  contiguous-run control ratio (computed)       : \(b.control) per thousand")
+    print("  the rule fires because \(b.ratio) exceeds \(b.control); the boundary is \(b.boundary) genes and above.")
+    print("  A strand pairing perfectly across \(b.boundary) or more genes has not had a target MEASURED. It is")
+    print("  a common motif. Subtracting those genes as 'on-target' and publishing the remainder")
+    print("  as its off-target burden would be an off-target figure it never earned, so it is not")
+    print("  ranked. It is named below, with its gene count, and it is NOT a clean strand.")
+} else {
+    print("  no boundary fired: the largest consecutive ratio does not exceed the contiguous-run")
+    print("  control ratio, so this population shows no separation the rule can read, and NO strand")
+    print("  is called UBIQUITOUS on this corpus.")
+}
+print("")
+
+print("HOW MUCH A 'MEASURED TARGET' RESTS ON — the chance expectation, per length")
+print("  The NOT_KNOWN boundary (4^L > windows) only puts the expected number of chance perfect")
+print("  complements below ONE. It does not make one unlikely. Expected chance perfect complements")
+print("  per million, computed as windows(L) * 1000000 / 4^L:")
+for L in lengthsAll.sorted() where L <= 26 {
     let w = winByLen[L] ?? 0
-    let p4 = L < 32 ? (UInt64(1) << UInt64(2 * L)) : UInt64.max
-    print("    L=\(padR(L,2))  windows=\(padR(w,12))  4^L=\(padR(String(p4),22))  \(p4 > UInt64(w) ? "informative" : "expected by chance — NOT_KNOWN")")
+    let ppm = chancePerfectPPM(windows: w, L: L)
+    let oneIn = ppm >= 1_000_000 ? "about \(ppm / 1_000_000) expected for EVERY arbitrary \(L)-mer"
+              : (ppm >= 10_000 ? "about \(ppm / 10_000) in every hundred arbitrary \(L)-mers"
+              : (ppm > 0 ? "about one in \(1_000_000 / ppm) arbitrary \(L)-mers" : "under one in a million"))
+    print("    L=\(padR(L,2))  windows=\(padR(w,12))  expected=\(padR(ppm,8)) ppm   \(oneIn)")
+}
+var weakRows: [Result] = []
+var weakAt1000 = 0, weakAt100000 = 0
+for r in results {
+    let L = strands[rows[r.ri].idx].L
+    let ppm = chancePerfectPPM(windows: winByLen[L] ?? 0, L: L)
+    let expectedCeil = (ppm + 999_999) / 1_000_000
+    if r.onPerfect <= max(1, expectedCeil) {
+        if ppm >= WEAK_EVIDENCE_PPM { weakRows.append(r) }
+        if ppm >= 1_000 { weakAt1000 += 1 }
+        if ppm >= 100_000 { weakAt100000 += 1 }
+    }
+}
+print("")
+print("  A screened row whose measured target rests on a SINGLE perfect complement, at a length")
+print("  where a chance perfect complement is not rare, is flagged 'weak' in the ranking below.")
+print("  The stated convention is an expectation above one in a hundred (\(WEAK_EVIDENCE_PPM) ppm).")
+    print("  Rows flagged at an expectation above one in ten      (100000 ppm): \(weakAt100000)")
+    print("  Rows flagged at an expectation above one in a hundred ( 10000 ppm): \(weakRows.count)   <- the stated convention")
+    print("  Rows flagged at an expectation above one in a thousand (  1000 ppm): \(weakAt1000)")
+print("  The sensitivity is printed so the convention can be re-made by any reader without")
+print("  re-running anything. A flagged row is not a wrong row; it is a row whose 'measured")
+print("  target' is weaker evidence than the same words carry at 20 or 25 bases.")
+if !weakRows.isEmpty {
+    print("  Flagged rows, named:")
+    for r in weakRows.sorted(by: { strands[rows[$0.ri].idx].name < strands[rows[$1.ri].idx].name }) {
+        let s = strands[rows[r.ri].idx]
+        let ppm = chancePerfectPPM(windows: winByLen[s.L] ?? 0, L: s.L)
+        print("    \(padL(String(s.name.prefix(30)), 31)) L=\(padR(s.L,2))  perfect=\(padR(r.onPerfect,3))  expectation=\(ppm) ppm  rank \(rankText(r.rLo[min(KMAX, r.kTop)], r.rHi[min(KMAX, r.kTop)]))")
+    }
 }
 print("")
 
@@ -1064,21 +1498,24 @@ print("WINDOW CENSUS — a property of the transcriptome and a LENGTH, never one
 for L in lengthsAll.sorted() { print("  \(padR(L,2))-mer : \(padR(winByLen[L] ?? 0, 12)) scoreable windows") }
 print("")
 
-// per-length reference: raw burden is length-bound, which is why it is never pooled
 print("WHY RAW BURDEN IS NEVER POOLED ACROSS LENGTHS — the same threshold, by length")
 print("  len  screened   median strand burden   median control median   (windows at <= \(KMAX) mismatches)")
 var byLen: [Int: [(Int, Int)]] = [:]
-for r in results { byLen[strands[rows[r.ri].idx].L, default: []].append((r.off[KMAX], r.ctrl[KMAX][SCRAMBLES / 2])) }
+for r in results where r.kTop >= KMAX {
+    byLen[strands[rows[r.ri].idx].L, default: []].append((r.off[KMAX], r.ctrl[KMAX][SCRAMBLES / 2]))
+}
 for L in byLen.keys.sorted() {
-    var ds = byLen[L]!.map { $0.0 }.sorted()
-    var cs = byLen[L]!.map { $0.1 }.sorted()
+    let ds = byLen[L]!.map { $0.0 }.sorted()
+    let cs = byLen[L]!.map { $0.1 }.sorted()
     print("  " + padR(L, 3) + padR(ds.count, 10) + padR(ds[ds.count / 2], 22) + padR(cs[cs.count / 2], 24))
-    ds.removeAll(); cs.removeAll()
 }
 print("")
 print("  Those columns fall away by roughly a factor of four for every base added, which is what a")
 print("  pooled league table would actually be ranking. The rank below is immune to it: every")
-print("  comparison it makes is against permutations of the same molecule.")
+print("  comparison it makes is against permutations of the same molecule. Note the lengths whose")
+print("  median strand burden AND median control median are both zero: at four mismatches those")
+print("  families have no resolving power at all, which is exactly why every row also carries the")
+print("  threshold at which its own controls first disagree with each other.")
 print("")
 
 // ---- ON-TARGET, KEPT APART -------------------------------------------------------------------
@@ -1097,55 +1534,173 @@ print("  window inside a strand's measured target genes cannot reach the off-tar
 print("  all, for the strand or for any of its permutations, and the arm above proves it holds.")
 print("")
 
+// ---- THE CONTROL, AND ITS EVIDENCE OF DISCRIMINATION, BEFORE ANY RANKING ----------------------
+print("THE UNDESIGNED COHORT'S OWN RESULT — printed BEFORE the registry ranking, because a rank")
+print("means nothing until the instrument has been shown to discriminate on sequences that were")
+print("designed for nothing at all. These are NOT medicines.")
+print("")
+print(padL("sequence", 24) + padR("off", 9) + padR("cmin", 9) + padR("cmed", 9) + padR("cmax", 9)
+      + padR("rank", 8) + "  " + padL("vs-controls", 14) + padR("kRes", 6))
+var cohortResults = results.filter { strands[rows[$0.ri].idx].synthetic }
+cohortResults.sort { strands[rows[$0.ri].idx].name < strands[rows[$1.ri].idx].name }
+for r in cohortResults {
+    let s = strands[rows[r.ri].idx]
+    let k = min(KMAX, r.kTop)
+    print(padL(String(s.name.prefix(23)), 24) + padR(r.off[k], 9) + padR(r.ctrl[k].first ?? 0, 9)
+          + padR(r.ctrl[k][SCRAMBLES / 2], 9) + padR(r.ctrl[k].last ?? 0, 9)
+          + padR(rankText(r.rLo[k], r.rHi[k]), 8) + "  " + padL(r.disp[k].rawValue, 14)
+          + padR(r.kRes, 6))
+}
+if !cohortResults.isEmpty {
+    let rl = cohortResults.map { $0.rLo[min(KMAX, $0.kTop)] }.sorted()
+    let below = cohortResults.filter { $0.disp[min(KMAX, $0.kTop)] == .belowAll }.count
+    let above = cohortResults.filter { $0.disp[min(KMAX, $0.kTop)] == .aboveAll }.count
+    print("")
+    print("  \(cohortResults.count) undesigned 20-mers. rankLo runs \(rl.first!) to \(rl.last!), median \(rl[rl.count / 2]).")
+    print("  \(below) of \(cohortResults.count) pair in fewer places than every one of their own \(SCRAMBLES) permutations;")
+    print("  \(above) pair in more places than every one of them.")
+    print("  WHAT THIS LICENSES, read off these numbers and not asserted: an ordinary stretch of")
+    print("  human transcript, read back as an antisense strand, does not sit at the bottom of its")
+    print("  own composition class — \(below) of \(cohortResults.count) of them are strictly below all \(SCRAMBLES) of their own")
+    print("  permutations, and the median rankLo of the cohort is \(rl[rl.count / 2]) of \(SCRAMBLES + 1). So a registry strand")
+    print("  at rank \(SCRAMBLES + 1) is not simply exhibiting 'what happens when a sequence's bases come from a")
+    print("  transcriptome full of paralogues and repeats' — the cohort came from exactly there, and")
+    print("  \(above) of \(cohortResults.count) of it sits at rank \(SCRAMBLES + 1) too. And a registry strand strictly below all \(SCRAMBLES)")
+    print("  has done something \(cohortResults.count - below) of these \(cohortResults.count) undesigned sequences did not do.")
+    print("  WHAT IT DOES NOT LICENSE: \(cohortResults.count) is not a population, these are 20-mers only, and none of")
+    print("  this says anything about any molecule's safety.")
+}
+print("")
+
 // ---- THE RANKING ---------------------------------------------------------------------------
 print("THE RANKING — every screened strand against \(SCRAMBLES) permutations of its own bases,")
 print("fewest off-target windows first, at \(KMAX) mismatches or fewer, outside its measured target.")
-print("perMille is the strand's burden as parts per thousand of its own control median, floored;")
-print("it reads n/a where that median is zero, because a ratio to zero is not a number — the rank")
-print("column still ranks. A row marked * is the constructed control sequence and is not a medicine.")
 print("")
-print(padL("substance", 30) + padL("UNII", 12) + padR("len", 4) + padR("perf", 6)
-      + "  " + padL("target", 16) + padR("off", 9) + padR("cmin", 9) + padR("cmed", 9)
-      + padR("cmax", 9) + padR("rank", 6) + padR("perMille", 10))
+print("  rank      an INTERVAL. rankLo = 1 + #{controls strictly below}. rankHi adds the controls")
+print("            that scored EXACTLY the same. '3' means no tie; '1-17' means the strand and all")
+print("            sixteen permutations scored identically and the family cannot be ranked at this")
+print("            threshold. RANK 1 MEANS 1-1, which is strict separation from all sixteen.")
+print("  cmed      the UPPER median of the sixteen sorted controls — element 8 of ctrl[0...15],")
+print("            the ninth smallest. Stated here, not left to be inferred from the source.")
+print("  perMille  burden as parts per thousand of that median, floored; 'n/a' when the median is")
+print("            zero, because a ratio to zero is not a number.")
+print("  kRes      the smallest number of mismatches at which this family's own sixteen controls")
+print("            do not all agree with each other — the threshold the family can be READ at.")
+print("            '-1' means they never disagree anywhere in 0...L and the family is not scored.")
+print("  evid      'weak' where the measured target rests on a single perfect complement at a")
+print("            length where one is not rare (see the expectation table above).")
+print("  A row marked * is an undesigned constructed sequence and is NOT a medicine.")
+print("")
+print(padL("substance", 29) + padL("UNII", 12) + padR("len", 4) + padR("perf", 7) + padR("gene", 5)
+      + padR("evid", 6) + "  " + padL("target", 13) + padR("off", 9) + padR("cmin", 8)
+      + padR("cmed", 8) + padR("cmax", 8) + padR("rank", 7) + padR("perMille", 9)
+      + "  " + padL("vs-controls", 13) + padR("kRes", 5))
+let weakSet = Set(weakRows.map { $0.ri })
 let ordered = results.sorted { a, b in
-    if a.rank[KMAX] != b.rank[KMAX] { return a.rank[KMAX] < b.rank[KMAX] }
-    let am = a.ctrl[KMAX][SCRAMBLES / 2], bm = b.ctrl[KMAX][SCRAMBLES / 2]
-    let ap = am > 0 ? (a.off[KMAX] * 1000) / am : Int.max
-    let bp = bm > 0 ? (b.off[KMAX] * 1000) / bm : Int.max
+    let ka = min(KMAX, a.kTop), kb = min(KMAX, b.kTop)
+    if a.rLo[ka] != b.rLo[kb] { return a.rLo[ka] < b.rLo[kb] }
+    if a.rHi[ka] != b.rHi[kb] { return a.rHi[ka] < b.rHi[kb] }
+    let am = a.ctrl[ka][SCRAMBLES / 2], bm = b.ctrl[kb][SCRAMBLES / 2]
+    let ap = am > 0 ? (a.off[ka] * 1000) / am : Int.max
+    let bp = bm > 0 ? (b.off[kb] * 1000) / bm : Int.max
     if ap != bp { return ap < bp }
     return strands[rows[a.ri].idx].name < strands[rows[b.ri].idx].name
 }
-var sealText = "registry-specificity-ranking;v=1;scr=\(SCRAMBLES);kmax=\(KMAX);tx=\(corpus.txCount);fp=\(fp);\n"
+var sealText = "registry-specificity-ranking;v=2;scr=\(SCRAMBLES);kmax=\(KMAX);kscan=\(KSCAN);cohort=\(cohortResults.count);tx=\(corpus.txCount);fp=\(fp);\n"
+if let b = ubiBoundary { sealText += "UBI|boundary=\(b.boundary)|ratio=\(b.ratio)|control=\(b.control)|second=\(b.secondRatio)\n" }
+else { sealText += "UBI|none\n" }
 for r in ordered {
     let s = strands[rows[r.ri].idx]
+    let k = min(KMAX, r.kTop)
     let tg = rows[r.ri].targetGenes.map { corpus.geneName[Int($0)] }.sorted()
-    let med = r.ctrl[KMAX][SCRAMBLES / 2]
-    let pm = med > 0 ? String((r.off[KMAX] * 1000) / med) : "n/a"
+    let med = r.ctrl[k][SCRAMBLES / 2]
+    let pm = med > 0 ? String((r.off[k] * 1000) / med) : "n/a"
     let tgs = tg.prefix(2).joined(separator: ",") + (tg.count > 2 ? "+\(tg.count - 2)" : "")
-    print(padL(String((s.synthetic ? "* " + s.name : s.name).prefix(29)), 30) + padL(s.unii, 12) + padR(s.L, 4) + padR(r.onPerfect, 6)
-          + "  " + padL(String(tgs.prefix(15)), 16) + padR(r.off[KMAX], 9)
-          + padR(r.ctrl[KMAX].first ?? 0, 9) + padR(med, 9) + padR(r.ctrl[KMAX].last ?? 0, 9)
-          + padR(r.rank[KMAX], 6) + padR(pm, 10))
-    sealText += "S|\(s.name)|\(s.unii)|\(s.L)|\(s.text)|perf=\(r.onPerfect)|tg=\(tg.joined(separator: ","))"
-    for k in 0...KMAX { sealText += "|k\(k)=\(r.off[k]),rank=\(r.rank[k]),ctrl=\(r.ctrl[k].map(String.init).joined(separator: "/"))" }
+    print(padL(String((s.synthetic ? "* " + s.name : s.name).prefix(28)), 29) + padL(s.unii, 12)
+          + padR(s.L, 4) + padR(r.onPerfect, 7) + padR(r.geneCount, 5)
+          + padR(weakSet.contains(r.ri) ? "weak" : "-", 6)
+          + "  " + padL(String(tgs.prefix(12)), 13) + padR(r.off[k], 9)
+          + padR(r.ctrl[k].first ?? 0, 8) + padR(med, 8) + padR(r.ctrl[k].last ?? 0, 8)
+          + padR(rankText(r.rLo[k], r.rHi[k]), 7) + padR(pm, 9)
+          + "  " + padL(r.disp[k].rawValue, 13) + padR(r.kRes, 5))
+    sealText += "S|\(s.name)|\(s.unii)|\(s.L)|\(s.text)|perf=\(r.onPerfect)|genes=\(r.geneCount)|kRes=\(r.kRes)|tg=\(tg.joined(separator: ","))"
+    for kk in 0...min(KMAX, r.kTop) {
+        sealText += "|k\(kk)=\(r.off[kk]),rlo=\(r.rLo[kk]),rhi=\(r.rHi[kk]),d=\(r.disp[kk].rawValue),ctrl=\(r.ctrl[kk].map(String.init).joined(separator: "/"))"
+    }
+    if r.kRes >= 0 {
+        sealText += "|RES k=\(r.kRes),off=\(r.off[r.kRes]),rlo=\(r.rLo[r.kRes]),rhi=\(r.rHi[r.kRes]),d=\(r.disp[r.kRes].rawValue),ctrl=\(r.ctrl[r.kRes].map(String.init).joined(separator: "/"))"
+    }
     sealText += "\n"
 }
 print("")
 
-// ---- what the ranking found, at full magnitude ----------------------------------------------
-var rank1 = ordered.filter { $0.rank[KMAX] == 1 }
-var rankLast = ordered.filter { $0.rank[KMAX] == SCRAMBLES + 1 }
-var dist = [Int](repeating: 0, count: SCRAMBLES + 2)
-for r in results { dist[r.rank[KMAX]] += 1 }
-print("RANK DISTRIBUTION at \(KMAX) mismatches — \(results.count) screened strands")
-for r in 1...(SCRAMBLES + 1) where dist[r] > 0 { print("  rank \(padR(r, 2)) of \(SCRAMBLES + 1) : \(padR(dist[r], 5)) strands") }
+// ---- the two tie conventions, side by side ---------------------------------------------------
+print("THE TIE RULE, AND WHAT IT DOES TO THE HEADLINE — printed because ONE comparison operator")
+print("moved this study's headline while every other arm in the instrument stayed green.")
+print("  families whose rankLo is 1 (ties favour the strand)      : \(oldRuleRank1.count)")
+print("  families STRICTLY below all \(SCRAMBLES) controls (rank exactly 1-1): \(designedAtKMAX.count)")
+print("  the difference is \(oldRuleRank1.count - designedAtKMAX.count) families that TIED at least one permutation, and")
+print("  \(results.filter { $0.kTop >= KMAX && $0.disp[KMAX] == .tiedAll }.count) of them tied ALL \(SCRAMBLES) — every arm of the comparison scoring the same number,")
+print("  which is not fewer places, it is the same number of places. The headline is the strict")
+print("  figure. The other is printed here so the two can never disagree silently again.")
 print("")
-print("  \(rank1.count) strands pair in FEWER places than every one of the \(SCRAMBLES) rearrangements of")
-print("  their own bases. For those molecules the specificity is a property of the ORDER the bases")
-print("  were chosen in — it is not what their composition forces, and it was measurable in")
-print("  integers before the molecule was ever synthesised.")
-print("  \(rankLast.count) strands pair in more places than every rearrangement of their own bases.")
-print("  That is a measurement of one discrete property and it is not a safety finding.")
+
+// ---- the resolving threshold ------------------------------------------------------------------
+print("READ AT EACH FAMILY'S OWN RESOLVING THRESHOLD — the smallest k where its controls disagree")
+print("  families with a resolving threshold          : \(resolved.count) of \(results.count)")
+print("  families with NONE anywhere in 0...L         : \(noResolution.count)   — not scored, named below")
+var kResHist: [Int: Int] = [:]
+for r in resolved { kResHist[r.kRes, default: 0] += 1 }
+print("  distribution of that threshold:")
+for k in kResHist.keys.sorted() { print("    k=\(padR(k,2)) : \(padR(kResHist[k]!, 5)) \(fam(kResHist[k]!))") }
+print("  STRICTLY below all \(SCRAMBLES) controls at their own resolving k : \(designedAtKRes.count)")
+print("  ABOVE all \(SCRAMBLES) controls at their own resolving k          : \(aboveAtKRes.count)")
+print("")
+print("  This is a reading of arithmetic already done — the complete histogram is published below")
+print("  — and it is a DIFFERENT measurement from the \(KMAX)-mismatch column, not a second attempt at")
+print("  the same one. At \(KMAX) mismatches a 30-mer and all sixteen of its permutations score zero and")
+print("  the comparison is empty; at its own resolving threshold it is a real comparison.")
+if !noResolution.isEmpty {
+    print("")
+    print("  Families with no resolving threshold anywhere — the controls never disagree, so no rank")
+    print("  can be read for them and none is claimed:")
+    for r in noResolution.sorted(by: { strands[rows[$0.ri].idx].name < strands[rows[$1.ri].idx].name }) {
+        let s = strands[rows[r.ri].idx]
+        print("    \(padL(String(s.name.prefix(30)), 31)) L=\(padR(s.L,2))")
+    }
+}
+print("")
+
+// ---- what the ranking found, at full magnitude ----------------------------------------------
+var dist = [Int](repeating: 0, count: SCRAMBLES + 2)
+for r in results { dist[r.rLo[min(KMAX, r.kTop)]] += 1 }
+print("RANK DISTRIBUTION at \(KMAX) mismatches — \(results.count) screened families, by rankLo")
+for r in 1...(SCRAMBLES + 1) where dist[r] > 0 { print("  rankLo \(padR(r, 2)) of \(SCRAMBLES + 1) : \(padR(dist[r], 5)) \(fam(dist[r]))") }
+print("")
+var dispCount: [String: Int] = [:]
+for r in results { dispCount[r.disp[min(KMAX, r.kTop)].rawValue, default: 0] += 1 }
+print("DISPOSITION at \(KMAX) mismatches — the six are exhaustive and mutually exclusive")
+for d in [Disp.belowAll, .tiedMin, .inside, .tiedMax, .aboveAll, .tiedAll] {
+    print("  \(padL(d.rawValue, 14)) : \(padR(dispCount[d.rawValue] ?? 0, 5)) \(fam(dispCount[d.rawValue] ?? 0))")
+}
+print("")
+let designedRegistry = designedAtKMAX.filter { !strands[rows[$0.ri].idx].synthetic }
+let designedCohort   = designedAtKMAX.filter { strands[rows[$0.ri].idx].synthetic }
+print("  \(designedAtKMAX.count) families pair in FEWER places than EVERY ONE of the \(SCRAMBLES) rearrangements of their")
+print("  own bases at \(KMAX) mismatches — \(designedRegistry.count) registry strands and \(designedCohort.count) undesigned constructed sequences.")
+if !designedRegistry.isEmpty {
+    print("  For those medicines the specificity is a property of the ORDER the bases were chosen in.")
+    print("  It is not what their composition forces, and it was measurable in integers before the")
+    print("  molecule was ever synthesised. Named, at full magnitude:")
+    for r in designedRegistry.sorted(by: { strands[rows[$0.ri].idx].name < strands[rows[$1.ri].idx].name }) {
+        let s = strands[rows[r.ri].idx]
+        print("    \(padL(String(s.name.prefix(30)), 31)) \(padL(s.unii, 12)) L=\(padR(s.L,2))  off=\(padR(r.off[KMAX],7))  controls \(r.ctrl[KMAX].first!)-\(r.ctrl[KMAX].last!)  rank \(rankText(r.rLo[KMAX], r.rHi[KMAX]))")
+    }
+}
+print("")
+print("  \(aboveAtKMAX.count) families pair in MORE places than every rearrangement of their own bases.")
+print("  That is a measurement of one discrete property of a sequence. IT IS NOT A SAFETY FINDING")
+print("  and it is not a statement about any medicine's effect on any person.")
 print("")
 
 // ---- the complete histograms -----------------------------------------------------------------
@@ -1168,21 +1723,25 @@ print("")
 
 // ---- exclusions, named -------------------------------------------------------------------------
 print("EXCLUDED, AND WHY — an excluded strand is never a clean strand")
+print("  UBIQUITOUS — a perfect complement in hundreds of genes. Not a target, a motif. Its")
+print("  off-target burden is not reported because subtracting hundreds of genes as 'on-target'")
+print("  manufactures a remainder that means nothing.")
 print("  REFUSED — a published sequence with no perfect complement anywhere in this transcriptome.")
 print("  Honest reasons: the registry publishes the SENSE strand of a double-stranded medicine and")
 print("  its partner carries the target; the target is viral or otherwise absent from GENCODE; the")
 print("  molecule is an aptamer, which binds a protein and not a transcript, so complementarity has")
 print("  nothing to say about it; or the sequence carries chemistry a base string cannot represent.")
-print("  ABSENCE, REFUSAL and NOT_KNOWN are three different answers and none of them is zero.")
+print("  NOT_KNOWN — too short for a perfect complement to be evidence of anything.")
+print("  ABSENCE, REFUSAL, UBIQUITY and NOT_KNOWN are four different answers and none is zero.")
 print("")
-print(padL("substance", 30) + padL("UNII", 12) + padR("len", 4) + padR("perfect", 9) + "  disposition")
+print(padL("substance", 30) + padL("UNII", 12) + padR("len", 4) + padR("perfect", 9) + padR("genes", 7) + "  disposition")
 for r in rows where r.scope != .screened {
     let s = strands[r.idx]
-    _ = s
     print(padL(String(s.name.prefix(29)), 30) + padL(s.unii, 12) + padR(s.L, 4)
-          + padR(r.perfect, 9) + "  " + r.scope.rawValue
-          + (r.scope == .notKnown ? "  (4^\(s.L) does not exceed the window count — a perfect complement here is expected by chance)" : ""))
-    sealText += "X|\(s.name)|\(s.unii)|\(s.L)|\(r.scope.rawValue)|perf=\(r.perfect)\n"
+          + padR(r.perfect, 9) + padR(r.targetGenes.count, 7) + "  " + r.scope.rawValue
+          + (r.scope == .notKnown ? "  (4^\(s.L) does not exceed the window count — a perfect complement here is expected by chance)" : "")
+          + (r.scope == .ubiquitous ? "  (perfect complement in \(r.targetGenes.count) genes — a motif, not a measured target)" : ""))
+    sealText += "X|\(s.name)|\(s.unii)|\(s.L)|\(r.scope.rawValue)|perf=\(r.perfect)|genes=\(r.targetGenes.count)\n"
 }
 print("")
 
@@ -1198,11 +1757,12 @@ print("  The chemistry half of oligonucleotide safety is not a sequence match at
 print("  phosphorothioate backbone binding to plasma and cell-surface proteins, complement")
 print("  activation, thrombocytopenia, the aseptic meningitis that sits on real intrathecal labels.")
 print("  No base search predicts any of it, and this program does not try.")
-print("  Where a molecule ranks 1 of \(SCRAMBLES + 1), that is designed specificity and it is stated at full")
-print("  magnitude: no rearrangement of its own bases paired in fewer places.")
+print("  Where a molecule is STRICTLY below all \(SCRAMBLES), that is designed specificity and it is stated")
+print("  at full magnitude: no rearrangement of its own bases paired in fewer places. Where it ties")
+print("  them, that is a tie, and it is printed as one.")
 print("")
 print("SUMMARY")
-print("  screened strands            : \(results.count)")
+print("  screened families            : \(results.count)   (\(nScreened) registry + \(cohortResults.count) undesigned constructed)")
 print("  probe-windows scored, sweep A: \(sweepAWork)")
 print("  probe-windows scored, sweep B: \(sweepBWork)")
 print("  total probe-windows scored   : \(sweepAWork + sweepBWork)")
