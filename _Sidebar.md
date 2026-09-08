@@ -11,6 +11,7 @@
 
 - [**The off-target atlas** — every nucleic-acid medicine the registry publishes](Oligonucleotide-Off-Target-Atlas)
 - [**Where else could this guide cut?** — the whole genome, counted](CRISPR-Genome-Off-Target-Map)
+- [**Where humans actually yield** — the fatigue curves, and where the rules already agree](Where-Humans-Actually-Yield)
 - [**Designed, or forced by its own bases?** — every clinical CRISPR guide, counted](CRISPR-Clinical-Guide-Atlas)
 - [**Are the generated cures new?** — 80,080 peptides against the human proteome](Generated-Peptides-Against-The-Human-Proteome)
 - [**Cures Without the Gatekeeper** — the medicine front door](Cures-Without-The-Gatekeeper)
@@ -20,6 +21,10 @@
 - [**VERVE-102** — the off-target lattice a stranger can re-derive](VERVE-102-The-Verdict-A-Stranger-Can-Re-Derive)
 - [**PM359** — prime editing, certified before anyone is dosed](PM359-Prime-Editing-Certified-Before-Anyone-Is-Dosed)
 - [**Del-Zota** — the one safety question made exact](Del-Zota-The-One-Safety-Question-Made-Exact)
+
+## 🏛 Market surveillance — the indicator, measured
+
+- [**The detector that flags the whole market**](The-Detector-That-Flags-The-Whole-Market) — a manipulation geometry in exact integers, and the regulator's own indicator scored against a legitimate quoter
 
 ## ★ The planetary case
 
