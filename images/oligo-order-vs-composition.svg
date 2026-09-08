@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+ <defs>
+  <style>
+   .bg{fill:#0a0e14}
+   .kick{font-size:12px;letter-spacing:2.5px;fill:#5f7285}
+   .h{font-size:22px;fill:#e8eef6}.serif{font-family:Georgia,'Times New Roman',serif}
+   .sub{font-size:13px;fill:#8195aa}
+   .tiny{font-size:10.5px;fill:#5f7285}
+   .lbl{font-size:10.5px;fill:#8aa0b6;letter-spacing:.3px}
+   .mono{font-size:12px;fill:#8195aa}
+   .num{font-size:25px;fill:#e8eef6}
+   .nums{font-size:12.5px;fill:#8195aa}
+   .good{fill:#4ec9a0}.neutral{fill:#5b7690}.neutral2{fill:#74899c}.arte{fill:#c9973c}
+   .goodt{font-size:13px;fill:#4ec9a0}.artet{font-size:11.5px;fill:#d9a94e}
+   .rule{stroke:#1d2733;stroke-width:1}
+   .lead{stroke:#3a4a5c;stroke-width:1}
+  </style>
+ </defs>
+ <rect class="bg" width="900" height="660"/>
+
+ <text x="42" y="38" class="kick">AFFINE.EARTH · OLIGONUCLEOTIDE SAFETY · ORDER VS COMPOSITION</text>
+ <text x="40" y="76" class="h serif">A list of off-target sites decides nothing. Any 20-mer has hundreds.</text>
+ <text x="40" y="103" class="h serif">The question that decides something is comparative.</text>
+ <text x="42" y="130" class="sub">Every strand was screened against SIXTEEN permutations of its own bases — the identical multiset of</text>
+ <text x="42" y="147" class="sub">A, C, G and T in a different order. A permutation is the molecule's composition with none of its design.</text>
+
+ <line class="rule" x1="42" y1="168" x2="858" y2="168"/>
+ <text x="42" y="190" class="lbl">GENCODE v50 · 670,670 transcripts · 1,467,336,203 scoreable 20-mer windows</text>
+ <text x="42" y="207" class="lbl">5,382,210,713,745 probe-windows counted as they happened · zero floating point</text>
+
+ <text x="42" y="240" class="lbl">188 SCREENED PROBE FAMILIES, EACH AGAINST ITS OWN 16 PERMUTATIONS</text>
+
+ <!-- the stacked bar : x 42..858 = 816px for 188 rows -->
+ <g>
+  <rect class="good"     x="42"    y="252" width="8.7"   height="46"/>
+  <rect class="neutral"  x="50.7"  y="252" width="555.6" height="46"/>
+  <rect class="neutral2" x="606.3" y="252" width="251.7" height="46"/>
+  <rect class="arte"     x="784.2" y="252" width="73.8"  height="46" opacity="0.9"/>
+  <rect x="42" y="252" width="816" height="46" fill="none" stroke="#1d2733" stroke-width="1"/>
+  <text x="328" y="283" class="num" text-anchor="middle">128</text>
+  <text x="695" y="283" class="num" text-anchor="middle">58</text>
+ </g>
+
+ <!-- BELOW, far left under the sliver -->
+ <line class="lead" x1="46" y1="298" x2="46" y2="316"/>
+ <text x="42" y="333" class="goodt">2</text>
+ <text x="42" y="350" class="nums">BELOW all 16</text>
+ <text x="42" y="366" class="tiny">zerlasiran, free acid</text>
+ <text x="42" y="380" class="tiny">and sodium salt —</text>
+ <text x="42" y="394" class="tiny">one sequence</text>
+
+ <!-- INSIDE -->
+ <text x="360" y="322" class="nums" text-anchor="middle">INSIDE their own control range</text>
+ <text x="360" y="339" class="tiny" text-anchor="middle">indistinguishable from their own composition</text>
+ <text x="360" y="354" class="tiny" text-anchor="middle">— measured, and NOT a safety finding</text>
+
+ <!-- ABOVE -->
+ <text x="690" y="322" class="nums" text-anchor="middle">ABOVE every permutation</text>
+ <text x="690" y="339" class="tiny" text-anchor="middle">not a safety finding either: one integer</text>
+ <text x="690" y="354" class="tiny" text-anchor="middle">larger than another integer</text>
+
+ <!-- repeat artefact -->
+ <line class="lead" x1="845" y1="298" x2="845" y2="386"/>
+ <line class="lead" x1="845" y1="386" x2="828" y2="386"/>
+ <text x="820" y="390" class="artet" text-anchor="end">17 are PURE DINUCLEOTIDE REPEATS</text>
+ <text x="798" y="406" class="tiny" text-anchor="end">GTGTGT… / CACACA… — a (CA)n strand pairs at every (TG)n</text>
+ <text x="798" y="420" class="tiny" text-anchor="end">microsatellite; a permutation destroys that periodicity.</text>
+ <text x="798" y="434" class="tiny" text-anchor="end">The rank measures periodicity, not design — and abetimus</text>
+ <text x="798" y="448" class="tiny" text-anchor="end">is a B-cell tolerogen, not an antisense medicine at all.</text>
+
+ <line class="rule" x1="42" y1="474" x2="858" y2="474"/>
+
+ <text x="42" y="500" class="lbl">THE ONE STRAND BELOW ITS OWN FLOOR — specificity as a property of the ORDER its bases were chosen in</text>
+ <text x="42" y="524" class="mono">zerlasiran   19-mer   ATAACTCTGTCCATTACCG   target LPA, LPAL2</text>
+ <text x="42" y="543" class="mono">off-target at &#8804;4 mismatches <tspan class="good">965</tspan>  ·  its 16 controls  min <tspan fill="#e8eef6">991</tspan>  median 1554  max 4089</text>
+ <text x="42" y="562" class="tiny">Nothing at 19/19, 18/19 or 17/19 anywhere outside its target. Measurable in integers before a molecule is ever synthesised.</text>
+
+ <line class="rule" x1="42" y1="582" x2="858" y2="582"/>
+ <text x="42" y="602" class="tiny">A near-complementary window is a place a molecule COULD pair. NOT a cut, NOT an occupancy, NOT a clinical</text>
+ <text x="42" y="617" class="tiny">event, and NOT evidence that any medicine harms anyone. A high rank is not a safety finding; a low rank is not</text>
+ <text x="42" y="632" class="tiny">a clearance. The chemistry half of oligonucleotide safety is not a sequence match, and no base search predicts it.</text>
+ <text x="42" y="650" class="tiny" fill="#3f4d5c">seal 251b640330a7e904254aa097f118acb713e6e52f51d8dcb4344d25c18d3a6557</text>
+</svg>
