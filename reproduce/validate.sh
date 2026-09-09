@@ -72,7 +72,13 @@ if have xcrun || have swiftc; then
             # tracks the law; the structural check below is unchanged and still REFUSES.
             # Verified both ways: the rule returns exactly 2535 on the file the constant
             # was written for, and follows the boundary on the file that moved.
-            END=$(awk '/SECTION 11 . MAIN/{print NR-3; exit}' "$CORE")
+            # THE SAME LOCALE FIX ALREADY LANDED IN wasi-sandwiched-build.sh AND
+            # wasi-sandwiched-one-law.sh, and this THIRD site was missed. It is the one the
+            # harness itself reads, so both wasi tools were still refusing a correct tree with
+            # an EMPTY line number — the marker's dash is an EM DASH, three bytes in UTF-8, and
+            # with LANG and LC_ALL unset awk's `.` matches ONE BYTE. Same anchored pattern as
+            # the other two, so all three sites now agree in every locale.
+            END=$(awk '/^\/\/ SECTION 11 /{print NR-3; exit}' "$CORE")
             if [ -f "$CORE" ] && [ "$(sed -n "${END}p" "$CORE" 2>/dev/null)" = "}" ] \
                && sed -n "$((END+2))p" "$CORE" 2>/dev/null | grep -q '^// ====='; then
                 sed -n "1,${END}p" "$CORE" > "$stage/core-detector.swift"
@@ -175,6 +181,13 @@ check_figure actuarial-domain-exact-vs-float "fewest agreeing significant digits
 check_figure actuarial-domain-exact-vs-float "3,845"     "Study-39-Actuarial-Domain.md"
 check_figure actuarial-domain-exact-vs-float "442, 547, 631" "Study-39-Actuarial-Domain.md"
 
+# --- Study 42: the exact contract, 2.7M NFIP settlements in Int128 cents ---
+check_figure exact-contract-nfip "STUDY42_THE_EXACT_CONTRACT" "Study-42-The-Exact-Contract.md"
+check_figure exact-contract-nfip "SELFTEST PASS" ""
+check_figure exact-contract-nfip "control arms failed = 0" "Study-42-The-Exact-Contract.md"
+check_figure exact-contract-nfip "Int128 String round-trip failures      = 0" "Study-42-The-Exact-Contract.md"
+check_figure exact-contract-nfip "mesh ledger equals whole-corpus ledger = true" "Study-42-The-Exact-Contract.md"
+
 # --- Study 26: the exact discrimination court, and the exhaustive off-target screen ---
 check_figure mr-topology-vs-expression-exact "TOPOLOGY_EXPLAINS: 11 of 17 tumour types" "Study-26-Master-Regulator-Bonds.md"
 check_figure mr-topology-vs-expression-exact "EXPRESSION_ADDS  : 5 of 17 tumour types"  "Study-26-Master-Regulator-Bonds.md"
@@ -257,6 +270,43 @@ check_figure genotype-score-ceiling-exact   "691/1000"                          
 check_figure genotype-score-ceiling-exact   "627/1000"                                                 "The-Ceiling-On-What-A-Genetic-Score-Can-Know.md"
 check_figure genotype-score-ceiling-exact   "278/1000"                                                 "The-Ceiling-On-What-A-Genetic-Score-Can-Know.md"
 check_figure genotype-score-ceiling-exact   "1,105"                                                    "The-Ceiling-On-What-A-Genetic-Score-Can-Know.md"
+# THE RUN-TERMINAL CONTRACT, PRODUCER SIDE. library-admission-law.swift reads a declared
+# terminal by STRUCTURE; these two programs are the first that print one. The harness demands
+# every refusal path quote its published figures, so a figure pin cannot tell quoted from
+# computed — only a run that finished prints COMPLETE, and it is pinned here for both.
+check_figure genotype-score-ceiling-exact       "RUN_TERMINAL  COMPLETE"                                                 "The-Ceiling-On-What-A-Genetic-Score-Can-Know.md"
+
+# --- WHAT A GENE'S LENGTH ALREADY DECIDES ---
+# Complete enumeration: every base of every catchment on every chromosome, and every gene
+# carrying a LOEUF. These rows were dropped by a concurrent commit — the program and its page
+# were never absent, only the pins, so the harness checked none of its figures.
+check_figure nearest-gene-length-lottery-exact  "RUN_TERMINAL  COMPLETE"                                                 "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "GENE_LENGTH_INSTRUMENT__NEAREST_GENE_LOTTERY_AND_LOEUF_DENOMINATOR"     "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "c11ae542d7344b95abd87ee84d065954f322d0118d2609b236fe69ae1dda4489"       "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "arms run = 16   failed = 0"                                             "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "pins disagreeing = 0"                                                   "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "19,704"                                                                 "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "19,197"                                                                 "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "66,591"                                                                 "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "243,881"                                                                "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "114,478"                                                                "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "2,070,253,229"                                                          "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "1,261,815,650"                                                          "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "1,628,025,115"                                                          "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "3662/1000"                                                              "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "1719/1000"                                                              "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "3359/1000"                                                              "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "4366/1000"                                                              "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "4092/1000"                                                              "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "3143/1000"                                                              "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "1626000"                                                                "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "484000"                                                                 "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "1799000"                                                                "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "412000"                                                                 "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "1686000"                                                                "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "-124,600"                                                               "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "-391,700"                                                               "What-A-Gene-Length-Already-Decides.md"
+check_figure nearest-gene-length-lottery-exact  "10 of 10"                                                               "What-A-Gene-Length-Already-Decides.md"
 
 
 # --- MARKET SURVEILLANCE: the detector that flags the whole market -----------------
@@ -415,6 +465,38 @@ check_figure wasi-sandwiched "median 476 ten-thousandths of the output that was 
 # over the slice. It is on the page so a stranger can re-derive it in one command:
 #   sed -n '1,2535p' reproduce/extraction-exact.swift | shasum -a 256
 check_figure wasi-sandwiched "6b093daa07214dd589156235cc4fcb04b21de3750d6b76f008e35baf0c9e2799" "The-Detector-That-Flags-The-Whole-Market.md"
+
+# --- THE PRE-TRADE CHECK: the same law, asked before the signature instead of after -----
+# wasi-exposure carries NO law of its own either. Section 2 above compiles it against the
+# SAME verbatim byte slice of extraction-exact.swift that wasi-sandwiched is built from.
+#
+# NEITHER THE SLICE DIGEST NOR ITS LINE RANGE IS PINNED HERE, deliberately. Both move when
+# the law legitimately grows — measured 2026-09-08, the detector went from 2,688 lines to
+# 3,011 in one afternoon — and a pin on a moving number goes red over a change that broke
+# nothing. That two tools carry ONE law is a relation between two binaries, and
+# wasi-exposure-one-law.sh measures it by reading the digest out of both.
+#
+# Given no pool it measures nothing, says so, prints the published reference figures and
+# exits 4 — so every row here comes off a no-argv, no-network, no-corpus path, which is
+# what makes a refusal auditable. Each was checked with grep -F on BOTH sides before it
+# was written here; nothing that only the network path prints is pinned, because a pin
+# that needs the wire is a pin a stranger cannot check.
+check_figure wasi-exposure "BEFORE YOU SIGN: HOW MUCH OF WHAT YOU ARE DUE CAN BE TAKEN?" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "affine.earth market-shear · one pool · one trade · one shape" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "A GATE GIVEN NOTHING MUST NOT PASS" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "== NOTHING WAS GIVEN ==" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "ZERO — no API key, no account, no registration, nobody's permission" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "Ethereum blocks 14,000,000–14,000,999 · 13,586 s of one chain" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "108 inserted trades · 87 costed EXACTLY · 21 NOT_KNOWN, named" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "MEDIAN 476 ten-thousandths of the output that was due" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "MEDIAN 0.170457244547709297 ETH ≈ 558 USDC per victim" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "28,889,398,990,674,697,077 wei = 28.8894 WETH = 94,645.77 USDC" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "min 47 · p10 49 · p25 102 · MEDIAN 476 · p75 1,785 · max 9,999" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "constant-product 73 victims median 575 · concentrated 14 median 105" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "pool-relative size Kendall tau +491 permille" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "48 distinct pools, ONE carries 22 of 108 (203 permille)" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "47 false positives per 212,769 leg pairs" "The-Detector-That-Flags-The-Whole-Market.md"
+check_figure wasi-exposure "COULD, NOT WILL" "The-Detector-That-Flags-The-Whole-Market.md"
 
 # --- the generated-peptide novelty screen (cures family) ---
 check_figure protein-novelty-exact "8c50b3e877d1dac7b68244464ae679fc43ed273d9fd38e7e348b823c3e80563b" "Generated-Peptides-Against-The-Human-Proteome.md"
@@ -672,6 +754,92 @@ check_figure silicon-shear-telemetry "4 of 5 rungs"                             
 check_figure silicon-shear-telemetry "1,499,438-1,500,676 of 3,000,000"             "Study-41-What-The-Ordering-Cost.md"
 check_figure silicon-shear-telemetry "-45 to +938 cycles"                           "Study-41-What-The-Ordering-Cost.md"
 check_figure silicon-shear-telemetry "ABSENT is not ZERO and is not PASS"           ""
+
+# --- STUDY 43 — the cross-venue ledger.  Nine venue-sessions, three exchange operators, two
+# --- continents, two rulebooks, 2003 to 2026.  market-shear-cross-venue.swift measures no
+# --- market: it carries the counts market-shear-exact.swift printed on each session, names the
+# --- file each was read out of, and RE-DERIVES every published rate from those counts in whole
+# --- numbers.  It takes no argv, reads no file and applies no threshold, so it has exactly one
+# --- exit path and prints the complete ledger before taking it — including when it refuses.
+# --- Proven able to fail in both directions before these rows were written: move one published
+# --- rate by 1 and it exits 1 naming the row; break one closure identity and it does the same.
+PAGE43=Study-43-Almost-Every-Order-Is-Cancelled.md
+check_figure market-shear-cross-venue "12,676,036"   "$PAGE43"
+check_figure market-shear-cross-venue "12,156,283"   "$PAGE43"
+check_figure market-shear-cross-venue "2,921,796"    "$PAGE43"
+check_figure market-shear-cross-venue "2,732,598"    "$PAGE43"
+check_figure market-shear-cross-venue "16,165,067"   "$PAGE43"
+check_figure market-shear-cross-venue "15,952,637"   "$PAGE43"
+check_figure market-shear-cross-venue "53,909"       "$PAGE43"
+check_figure market-shear-cross-venue "253,809"      "$PAGE43"
+check_figure market-shear-cross-venue "251,097"      "$PAGE43"
+check_figure market-shear-cross-venue "121,297"      "$PAGE43"
+check_figure market-shear-cross-venue "120,331"      "$PAGE43"
+check_figure market-shear-cross-venue "82,132"       "$PAGE43"
+check_figure market-shear-cross-venue "81,648"       "$PAGE43"
+check_figure market-shear-cross-venue "108,421"      "$PAGE43"
+check_figure market-shear-cross-venue "108,137"      "$PAGE43"
+check_figure market-shear-cross-venue "130,683"      "$PAGE43"
+check_figure market-shear-cross-venue "130,451"      "$PAGE43"
+check_figure market-shear-cross-venue "287,986"      "$PAGE43"
+# the non-degenerate composite contrast — never the 0-against-0 cell, whose control is also 0
+check_figure market-shear-cross-venue "88,900"       "$PAGE43"
+check_figure market-shear-cross-venue "63,140"       "$PAGE43"
+check_figure market-shear-cross-venue "7,451"        "$PAGE43"
+check_figure market-shear-cross-venue "6,491"        "$PAGE43"
+check_figure market-shear-cross-venue "3,157"        "$PAGE43"
+check_figure market-shear-cross-venue "3,014"        "$PAGE43"
+check_figure market-shear-cross-venue "1,970"        "$PAGE43"
+# the BX/PSX contrast is CONFOUNDED and the confounder is a count, so it is pinned as one
+check_figure market-shear-cross-venue "4,636,704"    "$PAGE43"
+# compute cost, stated as an envelope over a set of builds and sized on the slowest run
+check_figure market-shear-cross-venue "46.568 s"     "$PAGE43"
+check_figure market-shear-cross-venue "328.043 s"    "$PAGE43"
+check_figure market-shear-cross-venue "11.4 microseconds" "$PAGE43"
+check_figure market-shear-cross-venue "13.586 seconds"    "$PAGE43"
+check_figure market-shear-cross-venue "28,734,686"   "$PAGE43"
+check_figure market-shear-cross-venue "63,447"       "$PAGE43"
+# the blockchain arm — already published, cited not re-measured
+check_figure market-shear-cross-venue "22,287"       "$PAGE43"
+check_figure market-shear-cross-venue "4.8 per 1,000" "$PAGE43"
+# the three feeds that cannot carry the check, each failing a DIFFERENT way
+check_figure market-shear-cross-venue "13,081,242"   "$PAGE43"
+check_figure market-shear-cross-venue "344,258"      "$PAGE43"
+check_figure market-shear-cross-venue "772,868"      "$PAGE43"
+check_figure market-shear-cross-venue "536,870,912"  "$PAGE43"
+check_figure market-shear-cross-venue "68123fc57aeef19f331acd74803b4c28" "$PAGE43"
+check_figure market-shear-cross-venue "EMPTY AT SOURCE" "$PAGE43"
+# scope that must survive into the prose, and did
+check_figure market-shear-cross-venue "CTEST"        "$PAGE43"
+check_figure market-shear-cross-venue "NOT MEASURED" "$PAGE43"
+check_figure market-shear-cross-venue "11 of 25"     "$PAGE43"
+check_figure market-shear-cross-venue "8,407"        "$PAGE43"
+check_figure market-shear-cross-venue "100,337"      "$PAGE43"
+check_figure market-shear-cross-venue "136,091"      "$PAGE43"
+check_figure market-shear-cross-venue "5,356"        "$PAGE43"
+# no threshold anywhere, and the ledger's own verdict marker
+check_figure market-shear-cross-venue "RATIO_PUBLISHED_NO_THRESHOLD" "$PAGE43"
+check_figure market-shear-cross-venue "LEDGER_CLOSES_EXACT" "$PAGE43"
+
+# STUDY 44 — the Atlas container. Every figure is an integer count of bit patterns,
+# and the program greps the container sentence out of the proto rather than quoting it.
+check_figure atlas-container-pigeonhole-exact "ATLAS_CONTAINER_CANNOT_DISTINGUISH_ITS_OWN_ROWS" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "642d84b418825906d7bc2ec2933f2c8c50b61f3f74f11445d7c89d44ed62e631" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "037e8ca50171582db7bf63780e87cb37d8dfeb2c078573412bdd71c0d69f1ed9" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "4,294,967,296" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "16,777,214" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "4,278,190,082" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "9,000,000,000" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "9,299,252,154" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "3,099,750,718" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "4,721,809,918" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "1,065,353,216" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "7,934,646,784" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "4,607,182,418,800,017,408" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "1,000 variants in 4,278,190,082 slots forces 0 collisions" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "9,000,000,000 variants in 4,278,190,082 slots forces 4,721,809,918" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "arms: 7 run, 7 passed, 0 failed" "Study-44-The-Atlas-Container.md"
+check_figure atlas-container-pigeonhole-exact "Values are stored as single" "Study-44-The-Atlas-Container.md"
 
 
 echo "=== 3b. the admission law grades the three libraries in ONE run ==="
