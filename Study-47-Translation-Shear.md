@@ -1,79 +1,68 @@
 # Study 47 — Translation shear: the meaning that survives a language, and the meaning that does not
 
-*Read this page in your own language with the strip at the top of the home. What you are watching is
-not a translation in the usual sense. The meaning is held as one sealed invariant in the discrete
-lattice; each language is a chart over that same invariant; switching languages is a change of
-coordinates, computed in exact integers. Nothing is re-guessed on the way across.*
-
-**Status: CHARTER — the instrument is scaffolded and typechecks; the measurement has not run.** The
-mined material is present (13,096,954 sealed integer bonds, mined from public model weights and
-their compiled intermediate form). What remains is deriving each language's chart from those bonds.
-Until a chart exists for a language pair, the court **refuses** that pair — it never guesses.
+**Status: CHARTER. Nothing on this page has been measured yet.** The language strip at the top of the
+home projects five languages today from an authored seed of the interface text, and shows the English
+source with *projection pending* for the other twenty. The exact projection court this page describes
+is scaffolded and typechecks; it refuses every language pair until that pair's chart exists. This page
+is the design of the measurement, written down before the run so the run cannot move it.
 
 ---
 
-## The claim under grading
+## The instrument under grading
 
-Mainstream machine translation treats a sentence as a cloud of floating-point vectors and *samples*
-a target string with a temperature. The output drifts: run it twice, or on two models, and the
-meaning moves — a number changes, a negation drops, a "should" softens to a "could". **The subject
-under grading here is that instrument, never the languages.**
+A generative translator turns a sentence into floating-point vectors and samples a target string at a
+temperature. Because it samples, the same input can return different outputs on different runs or
+different models. **The subject under grading is that instrument, never the languages.**
 
-Affine.Earth's discipline is the opposite. Meaning is an **invariant** in the discrete lattice; a
-language is a local chart ψ over that invariant; translating from A to B is the exact transition map
-ψ_B⁻¹ ∘ ψ_A on the mined integer weights. Zero float, zero temperature. So the same source must yield
-the **byte-identical** target every time, and the round trip must return the invariant exactly — a
-shear residual of **0**.
+The projection court takes the opposite discipline. Meaning is held as an invariant in the discrete
+lattice; a language is a chart ψ over that invariant; translating from A to B is the transition map
+ψ_B⁻¹ ∘ ψ_A, computed in integers. No float, no temperature. If the transform preserves the invariant
+the target string is emitted; if it does not (shear residual ≠ 0) the court refuses; if a chart is
+absent the court refuses; if the source language is not stated the court refuses — it does not guess
+a source.
 
-## What we will measure — all integers, all sealed
+## The measurement, frozen before the run
 
-1. **Drift.** For N sealed source statements, call each generative baseline K times, and round-trip
-   A→B→A. Count the statements whose target is **not** byte-identical across the K runs. Through
-   the invariant court the count is **0 by construction**, and we prove it rather than assert it.
-2. **Token shear.** For every statement carrying an exact token — an integer dose, a negation, a
-   modal, a named entity — seal each case where a generative path **changes that token** in the
-   target while the source meaning did not. Reported as counts, per model, per token class, with the
-   source and both renderings quoted. Research, not a clinical claim.
-3. **Round-trip residual.** A→B→A through the court returns the source token multiset exactly
-   (residual 0) or the court refuses (REFUSED_SHEAR). Generative round trips accumulate a non-zero
-   residual we count exactly.
+- **The statement set.** N = 100 source statements, each carrying at least one exact token: an
+  integer dose, an interval, a negation, a modal ("must", "must not"), a named entity. The set is
+  committed and digest-pinned before any translator is called; no statement is added or removed
+  after.
+- **Runs.** K = 5 calls per statement per instrument, plus one round trip A→B→A.
+- **Drift.** A statement drifts under an instrument when its K target strings are not byte-identical.
+  Each target's SHA-256 is kept, so drift is re-checkable from the digests without keeping the text.
+- **Token shear.** For each exact token in a statement, a shear event is a target in which that token
+  is absent, altered, or negated while the source was not. Counted per instrument, per token class.
+- **Round-trip residual.** One definition, used everywhere: the integer count of exact tokens in the
+  source that are absent or altered after A→B→A. The court is required to return residual 0 or refuse.
 
-## What we call, and what we refuse to call
+Every reported figure is an integer count. Baseline target texts are not republished; their digests
+and the quoted shear pairs are.
 
-**We call:** generative translation is non-deterministic and shears exact tokens at a rate we can
-count; the invariant projection, where a chart exists, is deterministic and preserves the invariant
-by construction — and refuses rather than drift where it cannot.
+## What this study can and cannot call
 
-**We refuse to call:** that the projection is "better prose" or "more fluent". Fluency is not
-graded here. We grade *drift* and *token preservation* — the two properties a safety-critical
-sentence about a dose, a dosage interval or a contraindication actually needs.
+**If the counts come back as designed,** the study will call: *the generative instruments tested
+drift and shear exact tokens at the counted rates; the projection court, on every pair for which a
+chart existed, returned residual 0 or refused, and never returned a drifted target.*
 
-**ABSENT:** every language pair whose chart is not yet derived. The court says so; no page fills it
-in. On the home today, five languages project through an authored seed while the charts are built;
-the other twenty show the English source and say *projection pending*. That honesty is the product.
+**It will not call,** whatever the counts: that the projection is better prose, more fluent, or more
+natural — fluency is not graded here; that any translated sentence is fit for a clinical decision —
+no page on this wiki grades that; or anything about a language pair whose chart did not exist at run
+time — those pairs are recorded as **ABSENT**, refused by the court, and are not estimated.
 
-## Why it matters beyond us
+## What must exist before the run
 
-A clinician, a regulator, a family reading a consent form: each of them is handed a translation and
-told to trust it. If the instrument that produced it can return two different sentences for one
-input, the trust was never earned — it was assumed. An exact projection gives them a sentence they
-can **re-derive**, in their own language, and get the same bytes back. That is what "the same on
-every machine alive" means when the machine is speaking to a person.
-
-## What must exist first
-
-- **Mined material — present.** 13,096,954 sealed integer bonds in the corpus store, read live
-  through the public court.
-- **The court — scaffolded.** `AffineTranslateCourt.swift`: the exact transition-map kernel, zero
-  float, typechecked under strict concurrency, with an honest per-pair refusal until a chart exists.
-- **The derivation — next.** Each language's vocabulary trie and its integer lift into / projection
-  out of the invariant lattice, derived from the bonds for the first-wave locales.
-
-## Reproduce (once the charts land)
-
-Run `affine_translate_text` over the sealed statement set, K times each, beside two generative
-baselines; seal the drift counts and the shear cases. Every figure an integer. The pulled baseline
-outputs are discarded after the counts are taken; only counts and quoted pairs survive.
+- **Material.** The cell's corpus feed reports 13,096,954 sealed integer bonds mined from the compiled
+  intermediate form of public model weights. That figure is quoted from the feed, not re-counted by
+  this study; the run will count what it reads.
+- **The court.** `AffineTranslateCourt.swift`: the transition-map kernel in integers, typechecked, with
+  a per-pair refusal until a chart exists and a refusal for an unstated source language. It is not yet
+  served on the public court; the run cannot start until it is.
+- **The charts.** For each first-wave language: a vocabulary trie and the integer lift into, and
+  projection out of, the invariant lattice, derived from the bonds. Whether a usable chart can be
+  derived from those bonds is itself a result of this work, not a premise of it.
+- **The runner.** A `reproduce/` program that takes the pinned statement set, calls each instrument K
+  times, keeps digests, and prints every figure this page will carry. It is not written yet; when it
+  is, this page gains a Reproduce section and a seal, and its status leaves CHARTER.
 
 ## Related
 
