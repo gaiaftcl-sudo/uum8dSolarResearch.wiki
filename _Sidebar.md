@@ -57,6 +57,7 @@ any medicine safe or unsafe.**
 compute the same quantity in exact integers, and seal the cases where the two render opposite
 verdicts. The subject under grading is always the instrument, never the phenomenon.**
 
+- [**Study 47** — translation shear: the meaning that survives a language](Study-47-Translation-Shear) — **CHARTER**: translation as an exact coordinate transform on the mined lattice; drift and token-shear counted against generative translation
 - [**Study 34** — the observer-invariant verdict](Study-34-Observer-Invariant-Verdict) — why a safety verdict needs an exact law, not a bigger computer
 - [**Study 35** — the safety brain that forgets](Study-35-The-Safety-Brain-That-Forgets) — deaf in 8.4 seconds, forgets across machines, disagrees with itself
 - [**Study 36** — the language game of Fermat's Last Theorem](Study-36-The-Language-Game-of-Fermats-Last-Theorem) — guess and shear, or project
