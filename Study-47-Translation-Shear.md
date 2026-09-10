@@ -1,8 +1,8 @@
 # Study 47 — Translation shear: the meaning that survives a language, and the meaning that does not
 
 **Status: CHARTER. Nothing on this page has been measured yet.** The language strip at the top of the
-home projects five languages today from an authored seed of the interface text, and shows the English
-source with *projection pending* for the other twenty. The exact projection court this page describes
+home carries an authored string table for five languages today — the site chrome only, not the
+studies — and shows the English source, marked *projection pending*, for the other nineteen. The exact projection court this page describes
 is scaffolded and typechecks; it refuses every language pair until that pair's chart exists. This page
 is the design of the measurement, written down before the run so the run cannot move it.
 
