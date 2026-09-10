@@ -98,6 +98,7 @@ verdicts. The subject under grading is always the instrument, never the phenomen
 ## ⚛️ Run a court yourself
 
 - [**Explore the live courts**](Affine-Earth-Lattice-Endpoints)
+- [**Minecraft — the exact language game**](Minecraft-The-Exact-Language-Game) — eight claims a player can make, graded on the lattice; line of sight is a swept segment, never a sampled ray · [play the games card](https://affine.earth/language-game/minecraft/games.html)
 - [MCP user guide — all 49 tools](Affine-Earth-MCP-User-Guide) · [Deterministic no-float courts for LLMs](MATH-COURT-MCP)
 - [Court Client — generic wasm IDE for every court](Affine-Court-Client-Template) · [Court-client checkpoint](Shear-Studies-Court-Client-Checkpoint)
 - [Coding Court — the verdict IS the artifact](Affine-Coding-Court-Architecture)
