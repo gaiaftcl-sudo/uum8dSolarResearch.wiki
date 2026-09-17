@@ -24,14 +24,14 @@ the cell, the shell it can load is Rust `#![no_std]` wasm32, and this page is th
 
 ### 1. Every court tool, from the tool's own schema
 
-`tools/list` → 49 tools → one button each, grouped into courts by name (Coding Court, Quantum & QMA,
+`tools/list` → 51 tools → one button each, grouped into courts by name (Coding Court, Quantum & QMA,
 Math Court, Corpus census, Exact geometry, Render & language games, Membrane & controller). Clicking
 a tool renders a form **generated from that tool's `inputSchema`** — enums become selects, objects
 and arrays become JSON boxes, everything else is a text field that posts a string. Nothing is
 hand-listed, so a fiftieth tool appears the moment the cell serves it, and a tool the cell stops
 serving disappears the same way.
 
-Measured: `initialize` → `tools/list` → **49 tools, HTTP 200**; `math_court {}` → **49 domains**;
+Measured 2026-09-17 per cell on all nine A records: `initialize` → `tools/list` → **51 tools, HTTP 200**; `math_court {}` → **50 domains**; *(read 49 and 49 on 2026-09-02 — the Coding Court's `cs` domain and two tools have joined since, and the count follows the fleet)*;
 `execute_exact_permanent` on the all-ones 3×3 → `WIN`, `energy_num 6`.
 
 ### 2. Local files → long-running UUM-8D language games
@@ -158,7 +158,7 @@ await CourtClient.instantiate(bytes, name)       // digest-checked module → ca
 | `clients/math-court-mcp/briefs/generic-wasm-ide-client.brief.txt` | the same brief, for agents working from the clients tree |
 | `apps/AffineWasmIDE` | the Rust `#![no_std]` shell the brief describes; `affine_wasm_ide.wasm` is its built artifact |
 
-Related: [Affine Coding Court](Affine-Coding-Court-Architecture.md) · [MCP user guide](Affine-Earth-MCP-User-Guide.md) · [Math Court bind guide](Math-Court-User-Guide.md)
+Related: [Affine Coding Court](Affine-Coding-Court-Architecture) · [MCP user guide](Affine-Earth-MCP-User-Guide) · [Math Court bind guide](Math-Court-User-Guide)
 
 ## The checkpoint: every study replayed through this page
 
@@ -167,4 +167,4 @@ each study page cites, unchanged — and records what the cell said. Run 2026-09
 apex: **50 LIVE · 2 LEARN · 12 NOT_ON_MCP of 64 rows**, every QC verifier LIVE with the energy the
 alignment table names, every `STUDY*_PROVEN` marker returned by the cell. The full table, the six
 stale fixtures the courts refused by name, and the one forwarder defect the run exposed:
-[Shear studies — Court Client checkpoint](Shear-Studies-Court-Client-Checkpoint.md).
+[Shear studies — Court Client checkpoint](Shear-Studies-Court-Client-Checkpoint).
