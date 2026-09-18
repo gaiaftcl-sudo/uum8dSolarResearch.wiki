@@ -106,6 +106,8 @@ verdicts. The subject under grading is always the instrument, never the phenomen
 - [MCP user guide — all 51 tools](Affine-Earth-MCP-User-Guide) · [Deterministic no-float courts for LLMs](MATH-COURT-MCP)
 - [Court Client — generic wasm IDE for every court](Affine-Court-Client-Template) · [Court-client checkpoint](Shear-Studies-Court-Client-Checkpoint)
 - [Coding Court — the verdict IS the artifact](Affine-Coding-Court-Architecture)
+- [**Zed — the coding agent, for developers**](Zed-Affine-Earth-Coding-Agent-Developer-Guide) — set Zed 1.20.2 up on `https://affine.earth/v1`, no language model anywhere; what a turn does, the wire, the autonomous closure
+- [**Zed — Minecraft comes to life**](Zed-Minecraft-Comes-To-Life) — the two-person interaction, sealed: it asks, cites, clones a sibling with a value you supply, verifies by replay; the court flips `REFUSED_UNKNOWN_BUDGET → WIN`
 - [Math Court on Glama](Affine-Math-Court-Glama) · [Math Court user guide](Math-Court-User-Guide) · [Example app — entire court](Math-Court-Example-App)
 - [Quantum algorithms inventory](Quantum-Algorithms-Inventory) · [Shor witness certifier](Lion-Shor-Witness-Certifier)
 - [MCP clients (public)](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp)
