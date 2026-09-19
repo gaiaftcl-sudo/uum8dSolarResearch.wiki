@@ -52,6 +52,7 @@ that armed Zed's built-in OpenAI provider with the Affine key and put its model 
   "subagent_model":         { "provider": "affine-earth", "model": "franklin-membrane" },
   "tool_permissions": { "default": "allow" },
   "sandbox_permissions": {
+    "allow_unsandboxed": true,
     "allow_all_hosts": true,
     "network_hosts": ["huggingface.co", "affine.earth", "github.com"],
     "write_paths": ["/Users/<you>/.gaiaftcl", "/Users/<you>/.swiftpm",
@@ -80,6 +81,13 @@ Why each line is there:
   log to `/tmp` and build under `$TMPDIR`; `~/Library/Logs/GaiaFTCL` because the build law appends
   its queue log there (`scripts/gaiaftcl-mac-build.sh:75`) — measured in Zed as *Operation not
   permitted* on the first live build.
+- `allow_unsandboxed: true`. Measured on the first live LAW 7 build inside Zed's terminal
+  (2026-09-19): SwiftPM compiles the package manifest under its **own** `sandbox-exec`, and
+  Seatbelt refuses a nested sandbox — `sandbox-exec: sandbox_apply: Operation not permitted` — so
+  `swift build` cannot run in a sandboxed terminal however many paths are granted; and this repo's
+  `cells/xcode/.build` is a symlink into `~/Library/Caches`, outside the worktree. This is Zed's
+  documented persistent off-switch (`agent_settings.rs:427-434`): the plain `terminal` tool runs.
+  The grants below stay as the record of what a sandbox would have needed.
 - `allow_all_hosts: true`. Measured in Zed 1.20.2's source (`crates/agent/src/sandboxing.rs:181-189`,
   `crates/sandbox/src/macos_seatbelt.rs:357-369`): with a host allowlist the sandboxed terminal may
   reach only one loopback **proxy** port — it cannot bind a port of its own or `curl 127.0.0.1`.
