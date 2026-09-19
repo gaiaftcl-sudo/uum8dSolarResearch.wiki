@@ -231,14 +231,23 @@ read the request off a socket. Measured after the fix, on a local cell:
 | three real chat turns | 2 → 6 | 0 → **3** |
 
 The second thing wrong was the probe. Nine cells that predate the counter have no `served` key at
-all, and a missing key read as a zero would have printed a nine-way even split of nothing. Section 6
+all, and a missing key read as a zero would have printed a nine-way even split of nothing. The probe
 prints `NOT MEASURABLE` instead and names how many cells cannot answer, because a cell that cannot
 answer and a cell that answers zero are opposite states.
 
-Until the counter is on all nine, the agent's close still refuses to claim a split — a predicate
-fails the turn if it says traffic is spread or that a cell is carrying it. That is the same
-discipline as every other instrument here: an instrument that cannot see a thing has to say so,
-rather than answer the adjacent question it *can* see.
+### The answer, once the counter was on all nine
+
+Rolled to the fleet on 2026-09-19. Within the hour, running the four teach domains against the apex
+round-robin put **91 chat turns across nine cells, and 63 of them — 69% — on `netcup-cell04`.**
+
+That is the founder's concern, with a number on it. Nothing about the fleet caused it: any of the
+nine would have served those turns identically. The client's resolver picked one address and the
+connect race kept picking it. Stickiness is a property of whoever is calling, and the only thing the
+fleet can do about it is be worth landing on anywhere, which it measurably is.
+
+The counters reset when a unit restarts, which is why `since_iso` ships beside them and why one row
+reads lower than its neighbours after a repair. A count with no start time is a number, not a
+measurement.
 
 ### The probe grades itself in two directions
 
@@ -248,13 +257,35 @@ rather than answer the adjacent question it *can* see.
   surface differences than the untouched set *and* name the key it removed.
 - **the digest** — take one real `/games` body, change one byte, and require the two digests to
   differ.
-- **the split** — drive section 6's arithmetic with planted rows in both directions: an even five
-  and five must not name a busiest cell above its share, a lopsided ninety-nine must name the right
-  cell at the right percentage, and an idle fleet must say there is nothing to split yet. This arm
-  exists because every live cell reads `ABSENT` today, so the branch that actually answers the
-  founder's question would otherwise ship having never run.
+- **the split** — drive the traffic arithmetic with planted rows in three directions: a tie must
+  name *both* cells, a lopsided ninety-nine must name the right one at the right percentage, and an
+  idle fleet must say there is nothing to split yet. The tie case exists because the first cut
+  printed "busiest netcup-cell04 with 4 (50%)" on a fleet where another cell also had 4, naming one
+  of two equals on the line a reader takes the answer from.
+- **the frame** — truncate a real frame to 251 bytes and require the size check to catch it before
+  any digest is read, then flip one byte and require the digest to move.
 
-All three passed on 2026-09-19 (`SELF_TEST_DISCRIMINATES clean=0 planted=1 arms=3/3`). Before they
+All four passed on 2026-09-19 (`SELF_TEST_DISCRIMINATES clean=0 planted=1 arms=4/4`).
+
+### The cell that passed every surface and served a broken product
+
+The frame arm exists because of `hel-01`. It sat in DNS, answered `/healthz` with 200, declared the
+same surface as its eight peers, and served the byte-identical `/games` digest. Asked for the
+projection room's own frame it answered **503 after 20 seconds, then 200 with 251 bytes where its
+peers return 65,536.** Every check above was green while the actual product was broken on one cell
+of nine.
+
+A restart repaired it — 0.74s and a full frame on three consecutive tries. The point is not the
+repair. It is that a fleet can agree about itself perfectly and still not draw the same picture, so
+the probe now asks for the picture and compares the bytes.
+
+It compares the size first. A short body and a different body are indistinguishable by digest alone,
+and a cell returning 251 bytes is not drawing a different picture, it is not drawing one. And when
+the sizes agree while the digests do not, it sweeps once more before calling it a split: the picture
+comes from the C⁴ tip, the tip advances, and a sweep of nine takes about eight seconds. Measured, the
+digest held across seven frames in twenty seconds and had moved five minutes later. A tip that moves
+mid-sweep needs nothing done about it; a real split needs a cell repaired. Same reading, opposite
+remedies, so the instrument distinguishes them rather than leaving it to the reader. Before they
 existed the probe was wrong twice in the always-red direction: it first compared raw health reports,
 so `cell_id` and the timestamp made every cell a pet, and then the self-probed endpoint map made
 them pets again by flapping between two samples of the *same* cell. Four classes — identity, clock,
