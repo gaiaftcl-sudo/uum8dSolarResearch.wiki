@@ -157,3 +157,111 @@ A forbidden token inside a **citation** or inside a **backticked line an instrum
 recorded `UNRULED`, not failed — those are measured bytes, not the agent's words. And every run
 ends with a control arm that plants a forbidden token into a copy of the last close and checks the
 verdict falls; a run whose control arm cannot fail is reported as a defective instrument, not a pass.
+
+---
+
+## Cattle, not pets — and the two questions that get confused
+
+The founder's instruction was one sentence: *"all server should be cattle. we may be getting
+traffic but we should not be sticky to any one server."* Ask the agent **"are the servers cattle, or
+are we sticky to one?"** and it runs `instruments/cattle-probe.sh` and answers from what the probe
+printed. The probe exists because the question hides two different questions, and a fleet can pass
+one while failing the other.
+
+**Interchangeability — is any cell as good as any other?** This is a property of the fleet, and it
+is the one that decides whether losing a cell costs anything. Measured 2026-09-19 against all nine
+A records, one request each:
+
+| measurement | result |
+|---|---|
+| cells that answered a readable health report | 9 of 9 |
+| differences in the surface they describe | 0 |
+| distinct sha256 of `/language-invariant/games` across the nine | **1** — `bb5d1f463a0a`, 56 capabilities, 5 absent |
+
+The digest is the stronger half. A health report is each cell describing *itself*, so nine cells can
+agree there and still serve different bytes. Asking every cell for the actual product surface and
+digesting the answer is the test that cannot be passed by agreeable self-description.
+
+**Spread — does traffic actually reach more than one cell?** This is a property of the *client*, and
+here the probe found that the header of its own earlier version was wrong.
+
+- **The authority does not rotate.** Forty queries, twenty to each of `ns75` and
+  `ns76.domaincontrol.com`, returned the same nine addresses in the same order every single time.
+  The first record was `77.42.85.60` in 40 of 40. GoDaddy serves a fixed order; there is no
+  round-robin at the authority.
+- **The local resolver does vary**, handing back six different first records over twelve lookups.
+- **The connect still pins one cell.** Ten HTTPS requests from this host all landed on
+  `netcup-cell01`, which is *not* the first authoritative record. The cell a client talks to is
+  chosen by that client's resolver and connect race.
+
+So different clients land on different cells, and any one client sticks to one. That is a client
+property, not a fleet property, and no change to the nine cells alters it.
+
+### What the probe cannot see, and the number that nearly said otherwise
+
+The health report carries `feed.language_game_turns`. Read across the fleet it looks decisive:
+`netcup-cell03` at 124, one cell at 2, seven cells at 0. Written up as "124 of 126 turns on one
+cell" it would have been the founder's answer, with a percentage.
+
+It is not a request counter. `netcup-cell01` read 0, was sent four real chat turns through the apex
+name pinned to it with `--resolve`, answered all four with HTTP 200, and still read 0. The field
+counts rows in that cell's own language ledger. The 124 is a ledger population.
+
+No cell counted its requests, so on the morning of 2026-09-19 the founder's question had no
+instrument at all. The answer to that is a counter, not a caveat.
+
+### The counter, and the two ways it was wrong first
+
+`served.requests_total` and `served.chat_turns` now sit in the health surface beside
+`served.since_iso`, incremented at the serve actor's single route entry so no route can be answered
+without being counted and no future route has to remember to opt in. Both are `Int64` and neither is
+a rate: a rate needs a division, and division is where a float would enter a value that reaches the
+wire. A reader who wants one divides by the span from `since_iso` outside the substrate.
+
+The first version counted the cell watching itself. Health checking is an in-process re-entry into
+the cell's own route table, and proving the chat handler is bound means POSTing
+`/v1/chat/completions` to itself — so one health probe raised `requests_total` by about twelve and
+`chat_turns` by one. A counter that rises when a cell is merely *watched* measures the watcher.
+Counting is now gated on `fromClient`, which exactly one of the three callers passes: the one that
+read the request off a socket. Measured after the fix, on a local cell:
+
+| action | requests_total | chat_turns |
+|---|---|---|
+| two health reads | 1 → 2 | 0 → 0 |
+| three real chat turns | 2 → 6 | 0 → **3** |
+
+The second thing wrong was the probe. Nine cells that predate the counter have no `served` key at
+all, and a missing key read as a zero would have printed a nine-way even split of nothing. Section 6
+prints `NOT MEASURABLE` instead and names how many cells cannot answer, because a cell that cannot
+answer and a cell that answers zero are opposite states.
+
+Until the counter is on all nine, the agent's close still refuses to claim a split — a predicate
+fails the turn if it says traffic is spread or that a cell is carrying it. That is the same
+discipline as every other instrument here: an instrument that cannot see a thing has to say so,
+rather than answer the adjacent question it *can* see.
+
+### The probe grades itself in two directions
+
+`--self-test` plants a defect for each claim the probe makes and requires it to notice:
+
+- **the classifier** — remove one declared key from one cell's real answer; the run must report more
+  surface differences than the untouched set *and* name the key it removed.
+- **the digest** — take one real `/games` body, change one byte, and require the two digests to
+  differ.
+- **the split** — drive section 6's arithmetic with planted rows in both directions: an even five
+  and five must not name a busiest cell above its share, a lopsided ninety-nine must name the right
+  cell at the right percentage, and an idle fleet must say there is nothing to split yet. This arm
+  exists because every live cell reads `ABSENT` today, so the branch that actually answers the
+  founder's question would otherwise ship having never run.
+
+All three passed on 2026-09-19 (`SELF_TEST_DISCRIMINATES clean=0 planted=1 arms=3/3`). Before they
+existed the probe was wrong twice in the always-red direction: it first compared raw health reports,
+so `cell_id` and the timestamp made every cell a pet, and then the self-probed endpoint map made
+them pets again by flapping between two samples of the *same* cell. Four classes — identity, clock,
+workload, reading — are now decided before looking, and only a key one cell declares and another
+lacks makes a pet.
+
+One more defect was mine, not the fleet's. The summary line was split on whitespace while a key is
+`endpoints.GET /feed.xml`, which contains a space, so one key tore into two fields and inflated the
+count to 3 on a fleet whose next two samples both read 0. It is tab-delimited now. A verdict that
+flaps between runs is an instrument bug until proven otherwise.

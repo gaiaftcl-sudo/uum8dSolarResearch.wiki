@@ -108,7 +108,7 @@ verdicts. The subject under grading is always the instrument, never the phenomen
 - [Coding Court — the verdict IS the artifact](Affine-Coding-Court-Architecture)
 - [**Zed — the coding agent, for developers**](Zed-Affine-Earth-Coding-Agent-Developer-Guide) — set Zed 1.20.2 up on `https://affine.earth/v1`, no language model anywhere; what a turn does, the wire, the autonomous closure
 - [**Zed — Minecraft comes to life**](Zed-Minecraft-Comes-To-Life) — the two-person interaction, sealed: it asks, cites, clones a sibling with a value you supply, verifies by replay; the court flips `REFUSED_UNKNOWN_BUDGET → WIN`
-- [**Zed — the agent that teaches the whole domain**](Zed-The-Agent-That-Teaches-The-Whole-Domain) — architecture, protocols, server management and git, each answered from lines it read and instruments it ran; four closures PROVEN on the apex
+- [**Zed — the agent that teaches the whole domain**](Zed-The-Agent-That-Teaches-The-Whole-Domain) — architecture, protocols, server management and git, each answered from lines it read and instruments it ran; five closures PROVEN, and the cattle question answered with a counter the fleet did not have
 - [Math Court on Glama](Affine-Math-Court-Glama) · [Math Court user guide](Math-Court-User-Guide) · [Example app — entire court](Math-Court-Example-App)
 - [Quantum algorithms inventory](Quantum-Algorithms-Inventory) · [Shor witness certifier](Lion-Shor-Witness-Certifier)
 - [MCP clients (public)](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp)
