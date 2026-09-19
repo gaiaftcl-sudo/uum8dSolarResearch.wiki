@@ -107,7 +107,7 @@ The continuous form of this law carries **6/5** of structural entropy — more t
 the exact form removes exactly **1/5**. What remains is **unity: one answer, replayable on any
 machine, by anyone.** That is what the public gets: volume is a count a regulator can replay.
 
-Verified by [`reproduce/flourishing-entropy-ledger.swift`](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/blob/main/reproduce/flourishing-entropy-ledger.swift),
+Verified by [`reproduce/flourishing-entropy-ledger.swift`](reproduce/flourishing-entropy-ledger.swift),
 which carries a control arm proving the identity can fail. Nine of the forty-eight served domains
 declare such a triple; the other thirty-nine do not, and are not counted.
 

@@ -126,7 +126,7 @@ This page exists so the seal's meaning equals what the kernel proved — no more
 | Lean ECDLP | `ShorECDLP.lean` · couplings `QFTToShorCoupling.lean`, `QPEToShorCoupling.lean` | In tree |
 | ECDLP substrate | the ECDLP substrate module (private repo)| Live 3D path: `Secp256k1ECDLPVerificationDispatcher` |
 | Typed QC-001 shell | `AlgorithmCatalog.swift` `QC001Shor` / `QC001ECDLPShor` | Throws `vmNotConnected` until a VM is moored |
-| Inventory | [Quantum algorithms inventory](Quantum-Algorithms-Inventory.md) | Maps Glama vs Lean vs stripped |
+| Inventory | [Quantum algorithms inventory](Quantum-Algorithms-Inventory) | Maps Glama vs Lean vs stripped |
 
 ## What was stripped (cite the commits)
 
@@ -141,7 +141,7 @@ This page exists so the seal's meaning equals what the kernel proved — no more
 
 ## Glama / public MCP
 
-**Shor IS a public court tool — as a presented-witness verifier, never a period search.** This paragraph read "Shor is not a public court tool; `tools/list` has 23 names" until 2026-09-02, which was true on 2026-08-27 and is stale: live `tools/list` is **49**, measured per cell on all nine A records, and it carries `verify_shor_witness` (QC-001: N, halfPow, factor, cofactor — 15 = 3×5 answers WIN/CALORIE), `verify_period` (a^r ≡ 1 mod N), `project_shor_twin` (post halfPow, receive the factors by gcd; post the factors, receive a by CRT — a bijection, not a search), plus `verify_grover`, `verify_qft_phases`, `verify_vqe_energy` and `verify_qaoa_energy`. None of them finds a period, a marked item or a variational minimum; each certifies what the caller presents. There is still no `shor`, `prove_shor` or `period_find` tool, and the Lean certifier below remains the textbook. See [Math Court on Glama](Affine-Math-Court-Glama.md) and the [MCP user guide](Affine-Earth-MCP-User-Guide.md).
+**Shor IS a public court tool — as a presented-witness verifier, never a period search.** This paragraph read "Shor is not a public court tool; `tools/list` has 23 names" until 2026-09-02, which was true on 2026-08-27 and is stale: live `tools/list` is **49**, measured per cell on all nine A records, and it carries `verify_shor_witness` (QC-001: N, halfPow, factor, cofactor — 15 = 3×5 answers WIN/CALORIE), `verify_period` (a^r ≡ 1 mod N), `project_shor_twin` (post halfPow, receive the factors by gcd; post the factors, receive a by CRT — a bijection, not a search), plus `verify_grover`, `verify_qft_phases`, `verify_vqe_energy` and `verify_qaoa_energy`. None of them finds a period, a marked item or a variational minimum; each certifies what the caller presents. There is still no `shor`, `prove_shor` or `period_find` tool, and the Lean certifier below remains the textbook. See [Math Court on Glama](Affine-Math-Court-Glama) and the [MCP user guide](Affine-Earth-MCP-User-Guide).
 
 ## Leftover Python wrapper
 

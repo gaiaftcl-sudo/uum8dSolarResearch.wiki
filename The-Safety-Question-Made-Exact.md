@@ -86,6 +86,28 @@ On-target and off-target are kept strictly apart, because conflating them makes 
 
 **That is the design-stage result, and it is the transferable one.** The off-target burden of a candidate oligonucleotide can be ranked against its own composition's control distribution *before synthesis*, at the cost of one pass over a public file, and the ranking is an integer that reads the same in every laboratory forever.
 
+### And the same question asked in floating point
+
+The screen above has no cutoff inside it and no parameter to choose, so there is nothing in it to
+shear. The conventional instrument does have both: it scores each window as a binding free energy in
+`Double` and calls a window a candidate below a chosen cutoff. `reproduce/aso-offtarget-exact-vs-float.swift`
+runs that comparison on representative sequences — it is deliberately not the real drug, because the
+point is the *kind* of divergence, not this molecule's numbers:
+
+- **Exact returns one off-target set** — the same on every machine, with no parameter to choose,
+  re-derivable byte-for-byte by a regulator years later. **MEASURED.**
+- **Float returns a set that disagrees with itself.** A borderline site — 17 of 20 matches — is
+  *flagged* under one defensible thermodynamic parameter set and *cleared* under another equally
+  defensible one. The classification turns on which constants the program rounded to, not on the
+  biology. **MEASURED** — marker `ASO_OFFTARGET_EXACT_IS_OBSERVER_INVARIANT`.
+
+This is the sequence-safety analogue of the shear this wiki measured on the reactor floor, where the
+same density-limit verdict flipped on which rational value of π the program used
+([Study 34](Study-34-Observer-Invariant-Verdict)); on the time axis, a floating-point running memory
+goes deaf while the exact invariant never drifts ([Study 35](Study-35-The-Safety-Brain-That-Forgets)).
+For this class of drug the safety-relevant off-target question is discrete, and answered exactly it
+is observer-invariant.
+
 ### Two programs, written separately, returning the same integers
 
 This screen is a single-drug instrument. The [off-target atlas](Oligonucleotide-Off-Target-Atlas) is a different program that screens all 472 registry strands at once and reads each drug's target *from the transcriptome* rather than from its label. Run independently on the same public bytes, the atlas returns for zilganersen the identical histogram — 2 at 20/20, 11 at 17/20, 313 at 16/20, 3,994 at 15/20 — the identical measured target *GFAP*, the identical four genes at 17/20, and the identical off-target burden of **324** at 16/20 or better. **Neither program was adjusted to agree with the other**, and the agreement is what a re-derivable result is supposed to look like.
