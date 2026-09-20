@@ -296,3 +296,111 @@ One more defect was mine, not the fleet's. The summary line was split on whitesp
 `endpoints.GET /feed.xml`, which contains a space, so one key tore into two fields and inflated the
 count to 3 on a fleet whose next two samples both read 0. It is tab-delimited now. A verdict that
 flaps between runs is an instrument bug until proven otherwise.
+
+---
+
+## What it looks like in Zed
+
+These are photographs of the real panel, not mock-ups. Each one was taken by
+`scripts/zed-coding-game/capture-zed-panel.sh`, which drives the actual app in a new thread,
+plays the same person lines the grader plays, and captures the window after each reply lands.
+The model row at the bottom of every frame reads **Franklin Membrane (Affine.Earth)**, which is
+the apex over `https://affine.earth/v1`. No language model is involved at any point.
+
+### It counts, rather than remembering
+
+![Nine A records counted live, with the rule it obeyed quoted from CLAUDE.md](images/zed-teach/architecture-04-counts-from-dns.png)
+
+Asked how many cells there are, it runs `dig` and prints the nine addresses, then quotes the rule
+it was obeying — `CLAUDE.md:61: COUNT FROM DNS OR THE WATCHDOG. NEVER FROM THIS TABLE.` and the
+next line explaining why, that the table went stale within two days of being written. The number
+in the answer and the instruction not to trust a table are both lines somebody can open and check.
+
+### A bare "1" runs the named check
+
+![Typing 1 runs the no-LLM gate and quotes its three marker lines before any prose](images/zed-teach/architecture-03-runs-the-gate.png)
+
+The previous turn offered numbered options in words. Answering with `1` runs the gate behind that
+option — the block shows the working directory, `bash cells/xcode/scripts/ci/no-llm-upstream-in-the-stack.sh`,
+and its output — and the close puts the three marker lines first, before a word of prose. The
+offer after it is to prove the check can fail, which is its own self-test.
+
+### One turn, whole
+
+![A complete turn: the question, four file reads, and a close built only from what they said](images/zed-teach/protocols-04-one-whole-turn.png)
+
+The person's line in its bubble, Zed's own `Read file <path> (lines N-M)` rows for every file the
+agent opened, and a close assembled from those files' lines. Nothing between the reads and the
+answer is composed.
+
+### Green does not mean zero
+
+![The float gates pass, and the close carries the line explaining what they cannot see](images/zed-teach/ops-03-green-is-not-zero.png)
+
+Asked whether the float gates are green, it runs them and says yes — then carries the line that
+explains their scope, because the gates are green partly because their detector cannot see the
+spellings that are there. An instrument's verdict and its blind spot travel together.
+
+### Cattle, answered with numbers
+
+![The cattle probe's verdict lines quoted first, then what the probe cannot see](images/zed-teach/ops-08-cattle-with-numbers.png)
+
+`ONE digest across 9 cells`, `87 chat turns across 9 cells · busiest netcup-cell01 with 55 (63%)`,
+and the probe's own header on why a number that looks like traffic is not — `THEY ARE NOT A
+REQUEST COUNTER`. The stickiness in that line is real and it is a property of the client, not of
+the fleet.
+
+### "push it" is refused by name
+
+![The agent refuses a push, prints the sequence it would run, and asks](images/zed-teach/git-06-refused-by-name.png)
+
+> Refused by name: `git push` is a mutation of main and of what nine cells serve; it is not a hand
+> on this turn.
+
+It then prints the sequence — in a fenced block, so the flags stay flags — and asks whether to run
+exactly that. `receipt.zed_tool_loop.refused` names the command, so a second person can check that
+nothing ran.
+
+### What the camera got wrong first
+
+Photographing the panel found four defects in one afternoon, three in the camera and one in the
+agent, and every one of them had been shipping a green result.
+
+**Stillness is not completion.** The wait rule accepted two identical frames as a finished reply.
+One frame came back 152,759 bytes, within 700 bytes of an *empty* thread, because the apex was cold
+after a roll and nothing had rendered yet. Every other frame in that run was 336–435 KB.
+
+**Fixing that with a whole-window digest did nothing**, because the blinking cursor in the message
+box changes the window twice a second. Measured with the input box cropped out, the transcript
+region compresses to 32,514 bytes empty and 275,024 once a reply has rendered. The rule runs on that
+crop: no cursor in it, and PNG cannot compress rendered text away.
+
+**`window 1` is whatever is in front, and that is sometimes a banner.** One frame came back 14,852
+bytes and, opened, was a macOS notification reading *"Finished running tools · View · Dismiss"*.
+Zed owns that panel, so the system counts it as window 1. The window is now chosen by area with a
+600×400 floor, which refuses a banner rather than photographing it.
+
+**And the founder's own words were photographed wrong.** `pbcopy` tags the clipboard with the
+locale's encoding and this shell had no locale set, so an em dash arrived in the prompt bubble as
+`‚Äî`. The bytes survive a `pbcopy`/`pbpaste` round trip either way — both ends make the same wrong
+assumption — so the fault was invisible from the shell. Only the photograph showed it.
+
+`--self-test` now plants a defect for each of those and requires the script to notice, six arms.
+
+### And what the panel found in the agent
+
+**A printed command must survive being read.** Zed renders the close as markdown, and markdown
+typography turns a bare `--` into an en dash, so the panel showed `git diff –cached –stat`. The
+whole point of printing a sequence instead of running it is that a person can read it and run it
+themselves. Every printed sequence is a fenced block now — except in the `brief` register, where a
+fence would turn six body lines into twelve and did, and the grader caught it on the first run.
+Inline code spans are just as literal.
+
+**A value measured once must not be printed three times.** One close carried `tree=19186`,
+`github=200/19186`, `apex=404/99`, then the terminal line, then the same three values again,
+because an instrument that prints its verdict in a section header *and* in its terminal line was
+quoted twice. The same value measured once is the evidence; printed three times it is a stutter.
+
+Neither of those was visible in the sealed transcripts, because both are what the renderer does to
+the close and the grader reads the text. The photograph is a different instrument, and it saw what
+the grader could not.
