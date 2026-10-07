@@ -43,6 +43,21 @@ that is the next piece of this work and it is not built.
 
 ---
 
+# The IDE now proves itself before it ships, and IceCube's neutrinos are read from the hits
+
+**Affine IDE 0.2.6.5 β went out on 2026-10-07.** It is the first release that could not ship until it had proved itself. Before the roll, a release agent opens every study inside the built app. It reads what is on the screen: which stage drew, whether the frame is lit, what the chat says. It writes all of that into one record. The court on the nine cells grades that record and seals it against the sha256 of the disk image it came from. If one study opens on the wrong stage, Franklin does not sign, and nothing reaches you. The sealed record this release rolled on: 96 of 96 arms over 78 studies, bound to dmg `4daa481b270542b5…`.
+
+**Study 55 reads IceCube's neutrinos from the hits.** IceCube publishes the light its sensors recorded as calibrated hits: a time, a charge and a sensor for each flash. The IDE reads those published bytes itself, byte for byte, with no float anywhere. It stands the detector's 86 strings in a hologram and lights each event sensor by sensor, in the order its light arrived. It read four published files, 9,749 events and 2,289,821 hits, and every hit joined to its sensor. Each file carries a census seal and an event-index seal, and any laptop re-derives both from the same bytes. The January 2013 run's 71 events seal to `237012b7…`. The Glashow event's 18,135 pulses, on 453 sensors across 30 strings, seal to `68360339…`. IceCube's own published table of 28 events appears beside the hits, labelled as IceCube's reconstruction. Where a neutrino came from, and how much energy it carried, needs reconstruction; at this tier it is not measured. [Open the study](Study-55-IceCube-Light-In-The-Ice).
+
+**Your work stays whole.** A file opens whole and saves whole: a 49-line file stays 49 lines. If something else changed it on disk, the IDE says so and writes nothing. The studies inside the app are read-only — fork one to make it yours. Your own folders sit beside the public studies under **Public studies ▸ My projects**, and the sidebar is now folders, with the open study lit.
+
+**One rule for every study: the same bytes for every observer.** Every number a study shows must come from the substrate's own law, over bytes anyone can fetch, and read the same on every machine. We measured every study against that rule. Study 55 is the first brought into line, and this release leaves out the stage files whose numbers no law computed.
+
+**[Download Affine IDE 0.2.6.5 β](https://affine.earth/download/AffineIDE-0.2.6.5.dmg)** · [download page](https://affine.earth/download/) · [Install wiki](Affine-IDE-Beta.md) · still beta · Developer ID signed, notarized and stapled; verify the sha256 on the download page.
+
+---
+
+
 # The machines that serve it hold no model, no GPU, and no float
 
 Three measurements, each on all nine machines behind `affine.earth` and each taken per machine rather
