@@ -129,6 +129,8 @@ answers. The two are different filings of the same work, on purpose.**
 - [Study 14 — protein lattice](Study-14-Protein-Lattice-Manifold) · [Study 16 — disease type](Study-16-Disease-Type) · [Study 17 — chemistry InChIKey](Study-17-Chemistry-InChIKey)
 - [Study 18 — material STD](Study-18-Material-STD) · [Study 19 — Go First dice](Study-19-Go-First-Dice)
 - [**Study 26** — master regulator bonds](Study-26-Master-Regulator-Bonds) — **17 tumour types, every finding published**
+- [**Study 56** — MATH, read exactly](Study-56-MATH-Read-Exactly) — **12,500 problems read blind: 10,533 keys close, 1,967 cannot, each with the law's reason; OpenAI's marks and printed figures set beside it afterwards, labelled theirs**
+- [**Frontier models in mathematics** — beside Study 56](Frontier-Models-In-Mathematics-Sampled-Or-Sealed) — **they train their models and sample them; Affine.Earth trains nothing: each lab's printed figure, labelled theirs with its runs and its grader, beside one sealed reading of every key and every answer**
 
 **🔴 LIVE CLAIM — standing, not sealed**
 

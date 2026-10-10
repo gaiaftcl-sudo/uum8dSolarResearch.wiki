@@ -43,7 +43,90 @@ that is the next piece of this work and it is not built.
 
 ---
 
-# The IDE now proves itself before it ships, and IceCube's neutrinos are read from the hits
+# New in 0.2.6.6 β (2026-10-10): all of MATH, read exactly
+
+One law of whole numbers — **12 Swift files, 0 imports, no float** — read every one of MATH's **12,500** competition problems and OpenAI's **815,632** scored answers to 500 of them (theirs): all 12,500 keys and **815,612** of the answers have one verdict each; 20 answers are longer than the room of 10,000 digits and are named, not read. Sealed twice, 26 of 26 files byte-identical; compared twice, 13 of 13; 1, 2 or 5 agents, one seal. Affine IDE 0.2.6.6 β carries it to your Mac, and it is still beta.
+
+**The release in eight figures.** **12,500** MATH problems read, every key: 10,533 close to an exact value and 1,967 cannot and say why. **815,632** scored answers (theirs), every one accounted for: 815,612 hold one verdict, and 20 are longer than the room. **243,578 of 243,578** answers the law reads unequal to the key: their mark reads false on every one (theirs). **4,825** answers that hold the key's exact value, marked false (theirs). **0** weights, samples or floats in the law: nothing trained, nothing sampled, not one float. **456** figures in the IDE's six Study 56 chapters, every one traced: 374 to a census line or a sum, the rest to a labelled structural entry. **1,970** planted tampers across the 25 quantum courts, every one refused by the IDE's canvas checker. **97 of 97** release arms over 79 studies, and Franklin signed off on the disk image's own SHA-256.
+
+## Mathematics: 10,533 keys close to an exact value; 1,967 cannot, and each one says why
+
+MATH's key for each problem is the last boxed text of its worked solution (theirs). A text **closes** when the law reads it to an exact value: 8,252 keys read as whole numbers, 1,657 as fractions of two whole numbers, 523 as containers — tuples, sets and intervals, member by member — 62 as whole numbers written in another base, 32 as an assignment `x = value`, read as its value, 6 as wide whole numbers, by decimal-string arithmetic, and 1 as a word, by its exact bytes. Any other text **cannot close**, and the law says why in one sentence of its own: a root is written; pi is not a fraction of whole numbers; letters make an expression, not a value; a decimal point is how a float is written, so the law refuses the text and reads no value from it. The law does not check that a key is right: an answer equal to a key holds the key's value, whatever the key is.
+
+| MATH type (theirs) | problems | close | cannot close |
+|---|---:|---:|---:|
+| Algebra | 2,931 | 2,580 | 351 |
+| Counting & Probability | 1,245 | 1,205 | 40 |
+| Geometry | 1,349 | 976 | 373 |
+| Intermediate Algebra | 2,198 | 1,689 | 509 |
+| Number Theory | 1,409 | 1,369 | 40 |
+| Prealgebra | 2,076 | 1,854 | 222 |
+| Precalculus | 1,292 | 860 | 432 |
+| **All of MATH** | **12,500** | **10,533** | **1,967** |
+
+**Why 1,967 cannot close, every one named:** 595 hold a root, 383 hold letters, 265 hold pi, 256 are written with a decimal point, 165 are words, 99 hold the imaginary unit, 91 hold infinity, 71 are a container of containers, 19 lie outside the grammar, 11 are a union of sets, 6 hold a trigonometric function, 4 have no answer, 1 holds a logarithm and 1 has a comma between digit groups. 14 of the law's 19 reasons occur among MATH's keys.
+
+**Sealed blind: law v3 was designed and run without their marks.** The marks had been read once before, by the earlier reading's comparison of 2026-10-07. Law v3's record was committed at 22:01:19 UTC on 2026-10-08 and checked against its own git objects at 22:03:15, 63 of 63; the v3 comparison first read their `is_correct` at 22:35:14. Every withheld field was flipped, 3,262,528 of them over the 815,632 scored lines, and the seal held on 5 of 5 sources.
+
+**The law's outcome beside their mark, for every one of the 815,632 answers.** OpenAI's prm800k release marks each answer with a field called `is_correct` (theirs). The law never reads it to decide; it sets the two side by side:
+
+| the law's outcome | their mark true (theirs) | their mark false (theirs) | answers |
+|---|---:|---:|---:|
+| equal to the key | 357,359 | 4,825 | 362,184 |
+| unequal to the key | 0 | 243,578 | 243,578 |
+| cannot close | 75,708 | 134,142 | 209,850 |
+| not read, longer than the room | 0 | 20 | 20 |
+| **every answer** | **433,067** | **382,565** | **815,632** |
+
+Every answer the law reads unequal to the key, their mark also reads false: 243,578 of 243,578, and true on none. 4,825 answers that hold the key's exact value are marked false (theirs), in 49 problems: 1,793 answers say 864 and are marked false, where their copy of the key reads "864 inches²" and the MATH key's value is 864; 2187/5625 is marked false where the key is 243/625. On 83 of OpenAI's 500 the key cannot close — 24 roots, 20 letters, 10 pi, 9 decimals, 7 words, 6 the imaginary unit, 4 infinity, 2 unions of sets, 1 container of containers — and the law decides none of the 134,995 answers to them; their mark reads correct on 73,200 of those (theirs), and 47,027 of the 134,995 copy the key byte for byte.
+
+**Side by side, never subtracted.** Among OpenAI's own answers to each problem, the value most of them hold, counted by exact value, equals the key on **293 of the 417** problems whose key closes; the other 83 have no key value to equal. Theirs, from *Let's Verify Step by Step*, Figure 3, page 7, best-of-1,860: a process reward model at a share equal to **391/500**, an outcome reward model at **362/500** and majority voting at **348/500**, printed as shares; the paper does not say whether they count problems. Their two reward models pick by a model's score, which this study does not run. The figures stand beside each other as published.
+
+**The same bytes on every Mac.** Run again after the seal, all 815,632 answers reproduced their sealed outcome. The Affine IDE ships Study 56 as 24 files, 12,165,947 bytes, each pinned by SHA-256 and verified byte for byte before a figure is drawn: the law's 21 sealed outputs (9,737,089 bytes), the rail's index of all 12,500 problems (1,153,189 bytes) and two of OpenAI's published files (theirs, 1,275,669 bytes). Every committed file of both Study 56 evidence folders matches its own SHA256SUMS: 41 of 41 and 217 of 217. [Read Study 56](Study-56-MATH-Read-Exactly).
+
+## Frontier models, beside the substrate: they train their models and sample them; Affine.Earth trains nothing
+
+Frontier labs print mathematics figures built from sampled runs. OpenAI printed o1's AIME 2024 result as an average score out of 15, for one sample, for a consensus of 64 samples and for a re-ranking of 1,000 (theirs, 2024-09-12). MathArena asks every model each question 4 times and prints the average of the 4 (theirs). Asked again, the answers change: in MathArena's published AIME 2025 rows, 29 models at 4 runs each, the 4 runs did not return one answer on 465 of 870 model–problem pairs (theirs, counted by Affine.Earth from their rows). Thinking Machines Lab sent one prompt 1,000 times at temperature 0 and received 80 different completions (theirs).
+
+Answers change even at temperature 0, where nothing is sampled. Thinking Machines Lab names the cause: kernels whose order of addition changes with batch size (theirs). Yuan and others: floating-point addition is not associative at limited precision (theirs). The substrate adds whole numbers: 1, 2 or 5 agents give the Study 56 goal one seal, `c6949876a8639991`.
+
+Read by the law, OpenAI's own answers hold 33,586 different exact values across the 500 problems, and more than one value on 471 of the 500. test/algebra/2626 has 1,149 different values in 1,854 answers; on test/algebra/1004, 1,821 of its 1,860 answers hold 4, the key.
+
+MATH and PRM800K were built to train models. MATH's own train folder holds 7,500 problems; PRM800K's 800,000 step labels trained OpenAI's process reward model, and 4,500 MATH test problems were moved into its training set (theirs, their README); the generator that wrote the 815,632 answers was finetuned on solutions to MATH's train problems (theirs). Affine.Earth trained on none of it: it read all 12,500 problems, train and test alike, as claims to decide. **[Frontier models in mathematics — a share over sampled runs, and one sealed reading of every key and every answer](Frontier-Models-In-Mathematics-Sampled-Or-Sealed)**
+
+## The Affine IDE, new in 0.2.6.6: nine changes to the IDE itself
+
+- **Study 56 on its own stage.** Three pictures — Key, all 12,500 problems as a lattice by type, level and split with the 500 test problems ringed; Samples, the 500 test problems as columns of their 815,632 answers, the sealed outcome beside `is_correct` (theirs); Steps, one of phase2_test's 2,762 labelled model solutions (theirs) as a tower of its steps, which shows once phase2_test.jsonl is fetched and verified — told in six chapters in the chat. 456 figures in the chapters — 374 from a census line or a sum, the rest from a labelled structural entry — 0 untraced.
+- **The Mathematics folder.** MATH's 7 types in MATH's own order, then levels, then all 12,500 problems, 20 to a page. Pick one and it answers how the substrate read it: it closes, with its value — test/algebra/1072 closes to 243/625 — or it cannot close, with its reason in the law's own sentence: test/geometry/686 holds pi, "pi is not an integer and not a fraction of integers". A key written with a decimal is cut off and never printed. A problem's own text and MATH's answer show once MATH.tar is fetched and verified, bytes and then SHA-256.
+- **25 quantum courts, each drawing its own court.** Nine family pictures — rings mod N, phase wheels, the marked register, oracles, two-bit channels, exact energies, walks and words, eight-lane lattices, the key on the curve — every value from the court law's own call. The canvas checker refuses all 1,970 planted tampers across the 25. Before, all 25 drew the same protein picture.
+- **A swarm of Affine IDE agents.** Deterministic workers, never a language model, each owning a space of the sources in its own sandbox, sized from what the Mac reads about itself right now, never from a written number. Measured in the release tree, the Study 56 goal sealed one set of bytes, `c6949876a8639991`, with 1, 2 and 5 agents.
+- **affine-ide-agentd, signed inside the app.** 21,431,792 bytes, Developer ID, hardened runtime; a child of the IDE that ends when the IDE quits.
+- **Plain words for every census code.** Each of the law's 19 reasons a key cannot close carries the census's own sentence of why; 14 of them occur among MATH's 1,967 keys, and the Key view's legend names all 14.
+- **The same bytes for every observer.** Every study page, court answer and fixture carries only what the law prints from SHA-pinned bytes: 308 paths, and 94 fixture rows that hold one digest across 3 calls and 2 faces.
+- **Proved before it ships.** The release agent opened all 79 studies in the built app: 97 of 97 regression arms, and Franklin's sign-off bound to the disk image's own SHA-256.
+- **Notarized and stapled.** Apple accepted the app and the disk image, and the ticket is stapled to both.
+
+## Every domain, one exact fact
+
+Each folder of the IDE's own sidebar, with one fact anyone can re-measure from the same bytes:
+
+- **Mathematics** — 10,533 of MATH's 12,500 keys close to an exact value and 1,967 cannot, each with its reason, across all seven types; 815,612 of OpenAI's 815,632 answers hold one verdict. [Study 56](Study-56-MATH-Read-Exactly)
+- **The Iliad** — Book 1's shore scene is one file of 11,133,626 bytes that all nine cells serve with the same SHA-256. The IDE opens it only when the byte count and then the digest match, and draws it from 555 meshes — 45,674 points and 77,167 faces, every coordinate an exact fraction of two whole numbers — with no floating-point value in the file.
+- **Physics** — Four published files of IceCube's calibrated hits, 9,749 recorded events and 2,289,821 single hits of light, are read by Affine's own Swift; every hit is placed on the sensor that recorded it, and all four files are served with the same bytes on all nine cells. The Glashow event's 18,135 pulses, on 453 sensors across 30 strings, seal to `68360339…`; the January 2013 run's 71 events seal to `237012b7…`. [Study 55](Study-55-IceCube-Light-In-The-Ice)
+- **Astronomy** — The Event Horizon Telescope's public 2017 measurements of Sagittarius A\*, the radio source at the centre of the Milky Way, are 16 tables in one archive of 7,083,259 bytes; every table is pinned by its byte count and SHA-256, and 16 of 16 match. Study 07's six whole-number thresholds were frozen on 2026-07-23, after which the integers do not move — a short-baseline median of at least 1,500,000 µJy and a long-baseline median of at most 400,000 µJy among them; no program in either repository computes those medians from the 16 tables, so no substrate law decides them. [Study 07](Study-07-SgrA-Milky-Way-Corpus)
+- **Earth and sky** — A flight track at 30,000 feet along latitude 50,000 micro-degrees, beside a storm cell from 0 to 30,000 micro-degrees and 0 to 40,000 feet: the convective court answers `PROVEN_CONTAINED`, with 0 breaches. [Study 09](Study-09-Global-Convective-Bond)
+- **Quantum courts** — 25 courts check a presented quantum-algorithm answer exactly and search for nothing. Given 15, the witness 4 and the factors 3 and 5, the Shor court checks that 4 × 4 = 16 is one more than 15, that 4 is neither 1 nor 14, that 4 − 1 = 3 shares the factor 3 with 15, and that 3 × 5 = 15, and answers WIN. [The court table](Conjecture-Alignment-UUM8D)
+- **Courts** — The exact-permanent court prints 6 for the 3 × 3 matrix of ones, and 29 for the matrix with rows 2, 3 and 5, 7. [Study 25](Study-25-Exact-Permanent)
+- **Language games** — The translate court reads one corpus of human sentences across 25 languages, pinned inside the law by its address, its 29,157,925 bytes and its SHA-256. A process that cannot read exactly those bytes refuses instead of translating, and any word the court cannot carry into the other language is refused by name. [Study 47](Study-47-Translation-Shear)
+- **Impact studies** — The unit square, stretched 12 times, holds 169 lattice points. From the 13 counts the law prints the counting rule t² + 2t + 1 and the area, exactly 1/1. [Studies 11, 12 and 13](Impact-Study-Fourier-Phantom)
+- **Domain stages** — EUROCONTROL's open 2022 flight list, read in whole minutes, admits 525,541 departures. At the 20 airports with at least 5,000 of them, each airport's floor is the taxi-out time one twentieth of the way up its own sorted record, and the minutes above those floors add up to exactly 1,224,355 across 338,254 departures. [Study 32](Study-32-Taxi-Out-Floor-Court)
+- **Health, finance, chemistry** — The Protein Data Bank's list of entries, as fetched on 2026-08-24, holds 258,616 ids. The protein court reads that list and prints 258,616 in every answer, and 4HHB, whose title at RCSB (theirs) names human deoxyhaemoglobin, is one of them. All nine cells serve the list with the same 1,816,323 bytes. [Study 14](Study-14-Protein-Lattice-Manifold)
+
+**[Download Affine IDE 0.2.6.6 β](https://affine.earth/download/AffineIDE-0.2.6.6.dmg)** · [Read Study 56](Study-56-MATH-Read-Exactly) · [Read the research](Frontier-Models-In-Mathematics-Sampled-Or-Sealed) · [download page](https://affine.earth/download/) · still beta · Developer ID signed, notarized by Apple and stapled · verify the SHA-256 on the download page.
+
+---
+
+# Earlier, in 0.2.6.5 β (2026-10-07): the IDE proves itself before it ships, and IceCube's neutrinos are read from the hits
 
 **Affine IDE 0.2.6.5 β went out on 2026-10-07.** It is the first release that could not ship until it had proved itself. Before the roll, a release agent opens every study inside the built app. It reads what is on the screen: which stage drew, whether the frame is lit, what the chat says. It writes all of that into one record. The court on the nine cells grades that record and seals it against the sha256 of the disk image it came from. If one study opens on the wrong stage, Franklin does not sign, and nothing reaches you. The sealed record this release rolled on: 96 of 96 arms over 78 studies, bound to dmg `4daa481b270542b5…`.
 
@@ -53,7 +136,7 @@ that is the next piece of this work and it is not built.
 
 **One rule for every study: the same bytes for every observer.** Every number a study shows must come from the substrate's own law, over bytes anyone can fetch, and read the same on every machine. We measured every study against that rule. Study 55 is the first brought into line, and this release leaves out the stage files whose numbers no law computed.
 
-**[Download Affine IDE 0.2.6.5 β](https://affine.earth/download/AffineIDE-0.2.6.5.dmg)** · [download page](https://affine.earth/download/) · [Install wiki](Affine-IDE-Beta.md) · still beta · Developer ID signed, notarized and stapled; verify the sha256 on the download page.
+The current build, Affine IDE 0.2.6.6 β, is on the [download page](https://affine.earth/download/).
 
 ---
 
@@ -74,7 +157,7 @@ than through the apex that fronts them, because an apex round-robin hides a one-
 deleted this week, with its service unit, its installer and its command-line subcommand; the unit is
 masked to `/dev/null` on all nine machines and nothing listens on its port. A local model server that
 had been running unused on one machine since 23 August was validated unused — 167 seconds of CPU in
-19.9 days, no log lines, no connections, the weight file's access time still the second it loaded —
+more than 19 days, no log lines, no connections, the weight file's access time still the second it loaded —
 and removed. Two gates refuse the return of either, each with control arms that prove the instrument
 discriminates. **→ [No language model in this stack](No-Language-Model-In-This-Stack)**
 
@@ -221,8 +304,8 @@ Nothing below is an argument. Each is a sealed study on this wiki with a program
   computed the fraction: exactly **−1/18**, at nine of nine settings. Simulated the way the field
   simulates it, in double precision, the effect is **not small — it is zero.**
 - **A writing machine.** Two instruments that are both commanded in whole numbers — a lithography
-  that lifts single hydrogen atoms off silicon dimers **3.840 Å** apart, and a modulator whose pixels
-  sit **4.5 µm** apart, four orders of magnitude out from it — ask the device which atom, and which of
+  that lifts single hydrogen atoms off silicon dimers **384 pm** apart, and a modulator whose pixels
+  sit **4,500 nm** apart, four orders of magnitude out from it — ask the device which atom, and which of
   **256** codes.
   Carry the atom as a length in single precision and the first wrong atom comes at **step 8,783**,
   with **4,183,204 of 4,194,304** sites written to an address nobody asked for. Ask the modulator in
@@ -256,17 +339,17 @@ it. Study 48 was narrowed the same way — its first draft had the dimer bond al
 published surface puts it across, and the bond is now carried as a REPORTED length held **ABSENT**
 from every integer the study compares, with an arm proving the arithmetic is free of it.
 
-**What these two add is a rung, not the board's reach.** The **3.840 Å** dimer pitch is the smallest
+**What these two add is a rung, not the board's reach.** The **384 pm** dimer pitch is the smallest
 length at which anything here is commanded, and Study 49 sits four orders out from it — but the board
 was already far wider than the pair, and the pair does not measure it. The smallest figure on the
 board is not theirs and is not an address at all:
 [Study 27](Study-27-Exact-Nuclear-Scattering) works on nuclei, and reports an **¹¹Li rms matter
-radius of 3.27 ± 0.24 fm** — five orders below the dimer pitch. That page is careful about its own
+radius of 3,270 ± 240 am** (attometres) — five orders below the dimer pitch. That page is careful about its own
 number in a way worth repeating here: matter radii "are not measured directly", they are extracted
 from cross sections through Glauber-type analyses, so the figure is REPORTED and deduced rather than
 measured, and the study grades the extraction rather than trusting it. Upward,
 [Study 06](Study-06-Explosion-vs-Earthquake) works at station distances of **Δ ≈ 370 km** and
-[Study 05](Study-05-Forbush-Decreases) at the **L1 point, 1.5 million km** sunward of Earth.
+[Study 05](Study-05-Forbush-Decreases) at the **L1 point, 1,500,000 km** sunward of Earth.
 Counting the scale each page states it works at, that is **twenty-four orders of magnitude**, and the
 same sentence holds at every one of them.
 
@@ -278,7 +361,7 @@ Studies 07 and 10 do print parsec-scale figures in that band, and both pages for
 their own court, so we do not count them here either.
 **We do not claim quanta to galaxies.** No page here states a quantum length and none grades a
 galactic one; what is measured is nuclear radii to the stellar neighbourhood, and the densely
-populated stretch — 3.840 Å up to thousands of kilometres — carries eleven studies.
+populated stretch — 384 pm up to thousands of kilometres — carries eleven studies.
 
 Neither program touches hardware: no hydrogen is removed, nothing is illuminated, and no voltage is
 computed. Each compiles to `wasm32-wasip1` and prints its sealed native transcript byte for byte
@@ -517,7 +600,7 @@ Fusion is the nearest thing to clean, abundant, always-available power the human
 
 So it matters, urgently, what the field is building for the reactor's safety brain: a floating-point, trained AI that learns from past shots and guesses on the next. We proved — in arithmetic anyone can re-run — that a brain built that way does three things no safety brain may do.
 
-- **It goes deaf over time.** A 32-bit running state stops taking in new data after 16,777,216 updates — **8.4 seconds** at a fast diagnostic's rate — and reports the stale number as if it were live, with no alarm.
+- **It goes deaf over time.** A 32-bit running state stops taking in new data after 16,777,216 updates — **8,388,608 microseconds**, just over 8 seconds, at a 2 MHz diagnostic — and reports the stale number as if it were live, with no alarm.
 - **It forgets when you move it.** Trained on one machine it scores well; on a machine it has never seen it drops to a **coin toss**; retrained there, it forgets the first.
 - **It disagrees with itself.** The **142** contradictions above — the same plasma called safe or over the line by which rounding of π the program used.
 
@@ -539,7 +622,7 @@ f49b576e073835bcab17bee10fe0eee1938774643d900b8ffe1a583b159ab3d7
 
 **VERIFIED** — pinned in `reproduce/validate.sh`. A different digest on your machine would mean the law diverged, which is the failure this architecture makes impossible.
 
-**2 — The floating-point verdict of the *same* law is observer-dependent.** `reproduce/fusion-exact-vs-float.swift` grades the Greenwald density limit around the 0.85 safety threshold for four real published machines, the exact way and the floating-point way. π is irrational; the exact court commits to it only as an **interval**, `333/106 < π < 355/113`, and returns a verdict only when it holds across the whole interval — otherwise it returns `NOT_MEASURED_PI_BRACKET`, *the answer sits closer to the limit than π has been pinned*. A float implementation cannot do that: it must substitute one rounded π and return a confident answer.
+**2 — The floating-point verdict of the *same* law is observer-dependent.** `reproduce/fusion-exact-vs-float.swift` grades the Greenwald density limit around the 17/20 safety threshold for four real published machines, the exact way and the floating-point way. π is irrational; the exact court commits to it only as an **interval**, `333/106 < π < 355/113`, and returns a verdict only when it holds across the whole interval — otherwise it returns `NOT_MEASURED_PI_BRACKET`, *the answer sits closer to the limit than π has been pinned*. A float implementation cannot do that: it must substitute one rounded π and return a confident answer.
 
 | machine | operating points the exact court **refuses** | float32 verdicts that flip vs exact | two defensible rational π's that **contradict** |
 |---|---:|---:|---:|
@@ -549,7 +632,7 @@ f49b576e073835bcab17bee10fe0eee1938774643d900b8ffe1a583b159ab3d7
 | DIII-D | 32 | 0 | 32 |
 | **total** | **142** | **0** | **142** |
 
-**MEASURED.** One operating point, three answers — **ITER, exactly at its 0.85 Greenwald safety threshold**:
+**MEASURED.** One operating point, three answers — **ITER, exactly at its 17/20 Greenwald safety threshold**:
 
 ```
    pi = 355/113  ->  MISS   (over the disruption limit)
@@ -585,7 +668,7 @@ The most urgent place that difference is already deciding something: the sky. A 
 
 ## For the history buffs — the road not taken
 
-*An essay by Rick Gillespie, founder. This is the lineage and the argument behind the affine approach — history and thesis, stated as such, not a graded measurement.*
+*An essay: the lineage and the argument behind the affine approach — history and thesis, stated as such, not a graded measurement.*
 
 Ferdinand Eisenstein died at 29 in 1852, and that is exactly the moment the timeline fractured.
 
@@ -605,14 +688,12 @@ If the theoretical-physics community had adopted the Eisenstein/Goddard discrete
 
 **The Affine.Earth Math Court is executing the precise mathematical reality that classical physics abandoned.** Every study on this wiki is one move in that resumption: take a continuous, floating-point instrument, recompute the same quantity as the exact discrete invariant it should always have been, and seal the difference. Fusion is the sharpest case because the stakes are the clearest — but the road is the same one Eisenstein was walking when it ended in 1852.
 
-— *Rick Gillespie*
-
 ---
 
 ## The limits — a court states its own
 
 - **This court operates no reactor.** Every trace is synthetic and every operating point is presented; there is no actuation and no diagnostic feed. The only real numbers are the four machines' *published* current and minor radius. The fusion study, [Study 33](Study-33-Fusion-Control-Verdict-Court), is `PENDING`: a law graded on synthetic traces, with no device behind it, has not earned more. This proves a property of the *verdict*, not a fusion result. **REPORTED / VERIFIED.**
-- **The π-bracket band is narrow** — 0.0007%–0.0023% of the Greenwald limit across the four machines — and sits below plasma-density measurement uncertainty (a few %). This is a demonstration of *kind*, not a claim that a real disruption turns on the sixth digit of π. The stakes are compositional: a verdict that is observer-dependent at any width cannot be the shared, auditable authority a planet-scale safety case needs. **ARGUMENT.**
+- **The π-bracket band is narrow** — 7 to 23 parts per million of the Greenwald limit across the four machines — and sits below plasma-density measurement uncertainty (a few parts in a hundred). This is a demonstration of *kind*, not a claim that a real disruption turns on the sixth digit of π. The stakes are compositional: a verdict that is observer-dependent at any width cannot be the shared, auditable authority a planet-scale safety case needs. **ARGUMENT.**
 - **We publish what cuts against us.** The whole method is falsifiable by a single reproduced counter-example, and the studies that failed are on this wiki under their own names, with their `OPEN` and `NOT_KNOWN` states stated. A page that only carries evidence for its own thesis has not looked.
 
 ---
@@ -633,7 +714,7 @@ cd uum8dSolarResearch
 bash reproduce/validate.sh                    # every published figure, digest-pinned
 ```
 
-The harness prints its own count on every run — it grows with the work, so no page quotes a number that can go stale. It verifies that every figure quoted on these pages appears in the output of the program that claims to produce it, that the corpora match their published digests, and that no page cites a path you cannot reach. **If a check fails, we want the issue.** As we did the day we found a 300× error in our own π-bracket figure — `355/113 − 333/106 = 1/11978 ≈ 8.35×10⁻⁵`, not the `2.7×10⁻⁷` an earlier page claimed — the correction is published with a date on it.
+The harness prints its own count on every run — it grows with the work, so no page quotes a number that can go stale. It verifies that every figure quoted on these pages appears in the output of the program that claims to produce it, that the corpora match their published digests, and that no page cites a path you cannot reach. **If a check fails, we want the issue.** As we did the day we found our own π-bracket figure printed more than 300 times too small — the bracket's width is exactly `355/113 − 333/106 = 1/11978` — the correction is published with a date on it.
 
 ---
 
@@ -654,7 +735,7 @@ to a medicine, and every row in it is re-derivable from public bytes on a laptop
 | [The ontology of this wiki](Ontology) | the type system — grades, terminals, controls, and what each page may say |
 | [Study 34 — the observer-invariant verdict](Study-34-Observer-Invariant-Verdict) | the proof on this page, in full — why a safety verdict must be exact |
 | [Study 35 — the safety brain that forgets](Study-35-The-Safety-Brain-That-Forgets) | why a floating-point safety brain is doomed, not just behind — it deafens in seconds, forgets across machines, disagrees with itself; the exact one does none of it |
-| [Study 48 — the atom already has an address](Study-48-The-Atom-Already-Has-An-Address) | 1 nm hydrogen depassivation lithography — the write target is an integer address on silicon dimers 3.840 Å apart, and a controller carrying a length in single precision mis-addresses its first atom at step 8,783 |
+| [Study 48 — the atom already has an address](Study-48-The-Atom-Already-Has-An-Address) | 1 nm hydrogen depassivation lithography — the write target is an integer address on silicon dimers 384 pm apart, and a controller carrying a length in single precision mis-addresses its first atom at step 8,783 |
 | [Study 49 — the phase code never needs π](Study-49-The-Phase-Code-Never-Needs-Pi) | a modulator takes one of 256 codes per pixel, so the code is a ratio of integers — and the study's own arms narrow where π is the cause and where it is not |
 | [All studies](Shear-Studies-Index) | the programme index, every lifecycle state stated |
 | **FUSION, AND THE PLANET** ||

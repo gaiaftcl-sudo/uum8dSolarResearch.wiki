@@ -40,13 +40,13 @@ No licence statement was found on either release page or inside the archives. Th
 
 **When the bytes were recorded.** `startTime` counts tenths of a nanosecond from 1 January of the event's year; the day index below counts from 0 on 1 January. The time scale (UTC or GPS) is not stated.
 
-| File | Time in the bytes, as the law prints it |
+| File | First and last `startTime` in the bytes, as the law prints them — then the day and the whole second they fall in |
 |---|---|
-| T | run 115150, 2010: day 0 16:44:13.1945487298 … day 0 16:45:35.8034004069 |
-| N | run 121585, 2013: day 8 23:07:57.6968501434 … day 9 03:07:12.8495407656 |
-| L | run 122252, 2013: day 116 03:46:39.8214307428 … day 116 03:57:56.2844899400 |
+| T | run 115150, 2010: 602,531,945,487,298 … 603,358,034,004,069 — day 0, 16:44:13 … day 0, 16:45:35 |
+| N | run 121585, 2013: 7,744,776,968,501,434 … 7,888,328,495,407,656 — day 8, 23:07:57 … day 9, 03:07:12 |
+| L | run 122252, 2013: 100,359,998,214,307,428 … 100,366,762,844,899,400 — day 116, 03:46:39 … day 116, 03:57:56 |
 | G | no run, year or time in the release bytes; the date is in the Nature paper, cited and not ingested |
-| H (catalogue) | MJD 55351.3222110 … 56048.5704171 |
+| H (catalogue) | MJD × 10^7, as the study holds it (§7): 553513222110 … 560485704171 — days 55351 … 56048 |
 
 The law compares those days with the catalogue's, day by day only, because the time scale is not stated. Its words, as the prover printed them with all four files open (chapter 7 in the IDE's chat, under IceCube's table):
 
@@ -77,9 +77,9 @@ By day, 0 of 28 rows fall on a day an open ODF file recorded (N, L, T); the Glas
 
 IceCube's format page gives the trigger count as 4 bytes; IceCube's own reader uses 8, and so do the files: read with 4 bytes, the first event of the test data is refused (the law's arm 4, below). Every refusal is raised before any digest is computed.
 
-**The ODF number.** IceCube's format page calls these 8-byte values floats. Its own encoder writes them another way: a sign bit s, an 11-bit exponent E and a 52-bit integer M, with the value (−1)^s · M · 2^(E−1023) / 10^15. That is a decimal-scaled mantissa, not an IEEE-754 double, and its exact value is always a terminating decimal. Affine reads each value as its 64-bit pattern and holds (s, E, M) as integers; nothing becomes a float. The difference is visible on the first event of the test data, whose length is stored as `4042386f26fc1000`: read as IEEE-754 it would be 36.440892…; read the encoder's way it is exactly 20.
+**The ODF number.** IceCube's format page calls these 8-byte values floats. Its own encoder writes them another way: a sign bit s, an 11-bit exponent E and a 52-bit integer M, with the value (−1)^s · M · 2^(E−1023) / 10^15. That is a decimal-scaled mantissa, not an IEEE-754 double, and its exact value is always a terminating decimal. Affine reads each value as its 64-bit pattern and holds (s, E, M) as integers; nothing becomes a float. The difference is visible on the first event of the test data, whose length is stored as `4042386f26fc1000`: read as IEEE-754 it would be a value between 36 and 37; read the encoder's way it is exactly 20.
 
-IceCube's Open Data page prints that same event as an example: run 115150, start 2010-01-01 16:44:13.1945487298, eventLength 20.0, two triggers at 10000.0 (IN_ICE_STRING and IN_ICE_SIMPLE_MULTIPLICITY), 30 hits. The law's reading of the bytes gives the same run, start, length, triggers and hit count, with hit 0's five values (q, t, x, y, z) held exactly:
+IceCube's Open Data page shows that same event as an example, theirs: run 115150, a start on 2010-01-01 within the second 16:44:13, an eventLength of 20, two triggers at 10000 (IN_ICE_STRING and IN_ICE_SIMPLE_MULTIPLICITY), 30 hits. The law's reading of the bytes gives the same run, start, length, triggers and hit count, with hit 0's five values (q, t, x, y, z) held exactly:
 
 ```
 Study 55 calibrated-hit law 4. PLANTED a 4-byte ntriggers (the page text) is refused at event 0: ODF_HITS_PAST_END: event 0: nhits 9677450012, 1267 bytes left; with 8 bytes: 2 triggers (IN_ICE_STRING, IN_ICE_SIMPLE_MULTIPLICITY at 10000, 10000), 30 hits
@@ -87,7 +87,7 @@ Study 55 calibrated-hit law 5. PLANTED an IEEE-754 reader of 4042386f26fc1000 gi
 Study 55 calibrated-hit law 1. PLANTED bit 0 of T event 0's eventLength (…1000 → …1001) reads 20.000000000000032 and moves the index seal cee6fbcf121b… → 560d35056c3d…; untouched (fixture 1303 B, sha256 8249c07825ef6025…) the eventLength is exactly 20
 ```
 
-**The Glashow release (G).** `event.txt` is plain ASCII in four sections, each a `## title` line, a `# header` line and rows of space-separated values. Every number is read from its own digits as an exact integer over a power of ten, at the decimal places IceCube printed — a pulse time `13529.378492008134` is 13529378492008134 / 10^12, and nothing is rounded.
+**The Glashow release (G).** `event.txt` is plain ASCII in four sections, each a `## title` line, a `# header` line and rows of space-separated values. Every number is read from its own digits as an exact integer over a power of ten, at the decimal places IceCube printed — the earliest pulse time, printed with twelve digits after its point, is read as 13529378492008134 / 10^12, and nothing is rounded.
 
 | Section, as titled in the file | Rows | Columns |
 |---|---:|---|
@@ -133,7 +133,7 @@ The two maps against each other, record by record (law arm 23): of the 5,480 rec
 
 ## 4 · The census, file by file
 
-Each block below is the law's own transcript, pasted whole. The last two lines of each are its run terminal and its seal.
+Each block below is the law's own transcript, pasted whole. The last two lines of each are its run terminal and its seal. The lines above those two, joined by a newline, hash with SHA-256 to that seal, so anyone can check each block from this page alone; that is why the values stand exactly as the law printed them.
 
 ### G — the Glashow release
 
@@ -285,7 +285,7 @@ Study 55 census of T equals the published pin: census 16df2135561150f6…, index
 Study 55 T: PLANTED day 1 is not the census's; chapter 7's day 0 … day 0 of 2010 is its START and RUNS lines' (MJD 55197 … 55197)
 ```
 
-Building a census twice can only show that one law agrees with itself; the pin is what sees a change to the law. The pins were measured by planting such a change: with the decimal comparator's last step removed (`return sa < 0 ? -c : c` → `return c`, so two negative values compare by magnitude alone), the prover read `AFFINE_IDE_LAW_BROKEN (3 of 532 arms did not hold)` with the checkout's files and `AFFINE_IDE_LAW_BROKEN (5 of 543 arms did not hold)` with L and T as well. Its census printed L's earliest t as -8 and T's as -38.831115626444224, and both seals moved off their pins.
+Building a census twice can only show that one law agrees with itself; the pin is what sees a change to the law. The pins were measured by planting such a change: with the decimal comparator's last step removed (`return sa < 0 ? -c : c` → `return c`, so two negative values compare by magnitude alone), the prover read `AFFINE_IDE_LAW_BROKEN (3 of 532 arms did not hold)` with the checkout's files and `AFFINE_IDE_LAW_BROKEN (5 of 543 arms did not hold)` with L and T as well. Its census printed L's earliest t as -8 and T's as a value between -39 and -38, and both seals moved off their pins.
 
 Two prover runs on this Mac from two separate builds of the law, at 12:33 and 13:34 on 2026-10-07, wrote byte-identical transcripts and indexes for all four files. Every machine that reads the same bytes must reach the same seals; so far that is measured on one machine.
 
@@ -309,7 +309,7 @@ One canvas draws the law's own draw list, and every view on it is a hologram you
 - **Clock** — space and time: every hit stands at its DOM's published (x, y) and is lifted by its place in the exact time order (the height is the order scaled, never a unit), so each string is a column of time. Hits after the playhead are dim; the playhead is a magenta plane climbing the columns. For G, each exclusion window is a segment on its DOM's column, from its start to its end, and the pulses inside one are ringed.
 - **Sky** — IceCube's 28 published directions from `eventsummary.txt`, labelled *IceCube's reconstruction, as published*, on the sky's sphere turned so that up is declination −90°, the zenith at the South Pole, and the celestial equator lies level as the Pole's horizon (a rotation of the equatorial frame, not a mirror). Each direction is a disc in its published topology's colour (Shower or Track), sized by its published energy, ringed at its published angular resolution, with its id beside it; the two rows at or above 1 PeV carry a second ring.
 
-The hit rows the Table view used to draw around the playhead are now a table in the chat (chapter 2: the first eight hits in exact time order, with t and q exact and, for ODF files, their 16-hex bits, then the law's counts and the event's sequence and lit-DOM digests). IceCube's 28 published rows and the Glashow release's three CSV files are a table and a list in the chat (chapter 7). Until 2026-10-07 the Catalogue view drew them on the canvas as text; the founder's rule moved them.
+The hit rows the Table view used to draw around the playhead are now a table in the chat (chapter 2: the first eight hits in exact time order, with t and q exact and, for ODF files, their 16-hex bits, then the law's counts and the event's sequence and lit-DOM digests). IceCube's 28 published rows and the Glashow release's three CSV files are a table and a list in the chat (chapter 7). Until 2026-10-07 the Catalogue view drew them on the canvas as text; they moved to the chat because anything flat is the chat's, never the canvas's.
 
 Each view carries a legend: every row a colour swatch and what it means (the data, such as positions, hits, charge and times, or the drawing, such as disc size and colour). The numbers for the event on screen are on the two forms. Controls: **◀ ▶** one event, **◀ file / file ▶** move through G, N, L and T, **LIVE** runs the playhead and then the next event; **Orbit / Slide / Zoom / Reset**, or drag to orbit, scroll to zoom, double-click to reset.
 
@@ -377,7 +377,7 @@ The Nobel Prize in Physics 2026 was awarded to Francis Halzen “for decisive co
 | `contour_hybrid.csv` | 6,412 | `19a1a51c45cf1a876ea24a4e206482e65ce138ea3f17ae82281c08a002bc9c6b` | `d67396dc` |
 | `piecewise.csv` | 222 | `91d4a1b666cd9d597bfd9b419e7911c1f9f46ad117634df2ab9ca421c07a3001` | `cd0307fe` |
 
-The release page states IceCube's reconstruction of that event as a visible energy of 6.05 ± 0.72 PeV.
+The release page states IceCube's reconstruction of that event as a visible energy of 6,050 ± 720 TeV.
 
 **Citations**
 

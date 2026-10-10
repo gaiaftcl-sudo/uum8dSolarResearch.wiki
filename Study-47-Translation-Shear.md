@@ -4,25 +4,39 @@
 and has not moved, and the court answers in public on the nine cells right now. Measured for the
 exact court, first run 2026-09-11 and again fleet-wide 2026-09-12 (see "What was measured" below).
 **The generative comparison arm is ABSENT: there is no generative translator in the stack.** The language strip at the top
-of the home renders the site chrome from sealed templates for five languages and shows the English
+of the home renders the site chrome from sealed templates for twenty-five languages and shows the English
 source, marked as such, for everything the court refuses. The exact projection court this page
 describes is served on the nine cells; it refuses every word it cannot project and names it. The
 design of the measurement below was written before the run and has not moved.
 
+CORRECTED 2026-10-07 — the chart the nine cells serve today is not the Qwen3.5-9B row chart this page
+describes under "What must exist before the run" and "What was measured on 2026-09-11". Measured on
+2026-10-07 with `affine_translate_text` `{"source_lang":"en","target_lang":"es","text":"Book"}`: engine
+`affine.earth-topology-v1/human-text`, `lattice.source` `human-text`, digest
+`838ef34c8983184cec072841b007161b0d4411e1ec942938f1daa68c79c23f3f`, 150,363 rows, dimension 512, 25
+languages, 7,383 sealed template entries over 24 pairs; `Book` → `Lees`, and `cat` →
+`REFUSED_NO_PROJECTION`. The `Book` answer was the same bytes on all nine cells (one `curl --resolve`
+per cell; structuredContent 1,089 B, sha256 prefix `2703565e090e8452`). The counted corpus is
+`https://affine-earth-blob-transit.hel1.your-objectstorage.com/nats/affine-local-transit/human-text/fe5c04465205561e747026b5f1ee76b424a273db99b6af4a94a99b3771237e91.tgz`,
+29,157,925 B (HTTP `content-length`, HEAD 2026-10-07), sha256
+`fe5c04465205561e747026b5f1ee76b424a273db99b6af4a94a99b3771237e91`, and the membrane refuses any byte
+that is not that digest. The binary the cells run reads that pin from
+`cells/xcode/scripts/cell-deploy/gaiaftcl-language-invariant.service` (`GAIAFTCL_HUMAN_TEXT_URL`,
+`GAIAFTCL_HUMAN_TEXT_SHA256`); the law source now carries the same three values as constants,
+`AffineLatticeCourtInputs.humanTextCorpusURL`, `humanTextCorpusBytes` and `humanTextCorpusSHA256` in
+`AffineLatticeChart.swift`, and reads no environment for them. Every figure below that names Qwen3.5-9B, BF16 rows, the 4,096-cell order,
+the lattice `a053fbf7…` or a rendered or withheld count is the 2026-09-11/12 record of that earlier
+chart, served until commit `3af394666` (2026-09-23).
+
 ---
 
-## The instrument under grading
+## The court
 
-A generative translator turns a sentence into floating-point vectors and samples a target string at a
-temperature. Because it samples, the same input can return different outputs on different runs or
-different models. **The subject under grading is that instrument, never the languages.**
-
-The projection court takes the opposite discipline. Meaning is held as an invariant in the discrete
-lattice; a language is a chart ψ over that invariant; translating from A to B is the transition map
-ψ_B⁻¹ ∘ ψ_A, computed in integers. No float, no temperature. If the transform preserves the invariant
-the target string is emitted; if it does not (shear residual ≠ 0) the court refuses; if a chart is
-absent the court refuses; if the source language is not stated the court refuses — it does not guess
-a source.
+Meaning is held as an invariant in the discrete lattice; a language is a chart ψ over that
+invariant; translating from A to B is the transition map ψ_B⁻¹ ∘ ψ_A, computed in integers. No
+float, no sampling. If the transform preserves the invariant the target string is emitted; if it
+does not (shear residual ≠ 0) the court refuses; if a chart is absent the court refuses; if the
+source language is not stated the court refuses — it does not guess a source.
 
 ## The measurement, frozen before the run
 
@@ -43,9 +57,12 @@ and the quoted shear pairs are.
 
 ## What this study can and cannot call
 
-**If the counts come back as designed,** the study will call: *the generative instruments tested
-drift and shear exact tokens at the counted rates; the projection court, on every pair for which a
-chart existed, returned residual 0 or refused, and never returned a drifted target.*
+**If the counts come back as designed,** the study will call: *the projection court, on every pair
+for which a chart existed, returned residual 0 or refused, and never returned a drifted target.*
+
+CORRECTED 2026-10-07 — this call also named rates for "the generative instruments tested". That
+clause is removed: the generative arm was never run (see Status), and no count on this page is a
+count of another instrument.
 
 **It will not call,** whatever the counts: that the projection is better prose, more fluent, or more
 natural — fluency is not graded here; that any translated sentence is fit for a clinical decision —
@@ -75,14 +92,14 @@ time — those pairs are recorded as **ABSENT**, refused by the court, and are n
 ## What was measured on 2026-09-11 (first run — the court alone; no generative instrument was called)
 
 **Status: MEASURED for the exact court, en→es. The generative arm of the charter is not run: no
-generative translator is in the stack (founder, 2026-09-11), so the comparison column stays ABSENT.**
+generative translator is in the stack (as of 2026-09-11), so the comparison column stays ABSENT.**
 
-### The court that answered
+### The court that answered on 2026-09-11 (the Qwen-row chart, not the chart served today)
 
 `affine_translate_text` on the nine cells. Two exact paths, no model:
 
 1. **The sealed template** — a source string and its projection sealed by a named author, data on
-   the cell. Interface strings only today (36 per language, five languages).
+   the cell. Interface strings only today (36 per language, twenty-five languages).
 2. **The ψ chart, derived in context** — nothing written anywhere. On every start each cell reads the
    raw BF16 rows of `model.language_model.embed_tokens.weight` from `Qwen/Qwen3.5-9B` at revision
    `c202236235762e1c871ad0ccb60c8ee5ba337b9a` (2,034,237,440 bytes, by HTTP Range, header
@@ -96,6 +113,16 @@ generative translator is in the stack (founder, 2026-09-11), so the comparison c
    spelling is not also a word of a third language. Each row is digested by the rule a mined bond
    carries as its s2 — the same rule, on the same bytes.
 
+**The inputs of that chart, by URL, bytes and sha256** (added 2026-10-07). The 2,034,237,440 bytes
+are the tensor (248,320 rows × 4,096 columns × 2 B, `AffineLatticeCourtInputs.tensorRows`,
+`tensorCols`), read by HTTP Range from
+`https://huggingface.co/Qwen/Qwen3.5-9B/resolve/c202236235762e1c871ad0ccb60c8ee5ba337b9a/model.safetensors-00001-of-00004.safetensors`.
+That file is 5,276,436,216 B with sha256
+`db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e`, as the host reports it for that
+revision (`X-Linked-Size`, `X-Linked-ETag`, HEAD 2026-10-07; the file was not downloaded). The law
+pins the file's 1,776-byte header by sha256
+`9bcf722bdd0eee137b7f0e225f4bfb50683b9b33c42de0d560498ce92a8c63b0` and refuses any other header.
+
 **What that digest ties, and what it does not.** It is a rule, not a provenance. No bond in the live
 corpus was sealed from this tensor: the mining registry holds no Qwen3.5-9B, the default mining mode
 excludes tensors whose name contains `embed`, and 0 of the court's 947 distinct row digests appear
@@ -104,8 +131,9 @@ embedding rows would close that gap; this page does not claim it is closed.
 
 **Why the rows and not the bonds.** A bond keeps a 3-D centroid of its row, and measured on the
 court's own rows every centroid sits within about a thousand of the lattice centre 1,048,576 —
-the centroid is the row's mean, and a row's mean is very near zero. Ranked over the same 3,125
-Spanish members, with each row's exact dyadics handed to the bond sealer itself:
+the centroid is the row's mean, and a row's mean is very near zero. Ranked on 2026-09-11 over the
+same 3,125 Spanish members of the Qwen-row chart, with each row's exact dyadics handed to the bond
+sealer itself:
 
 | probe | rank of the expected translation under the court's order (4,096 cells) | rank under the bond's centroid (3 numbers) | what the centroid picks instead |
 |---|---|---|---|
@@ -121,11 +149,13 @@ Spanish members, with each row's exact dyadics handed to the bond sealer itself:
 The bonds prove a row was mined; the row is what separates the words. Re-run it with
 `gaiaftcl gaiaftcl-os translate-chart bond --source en --target es`, which calls
 `OmniMinerJordanBond.bond(row:)` — the sealer, not a copy of it — on the rows the court serves from.
+Since commit `3af394666` (2026-09-23) those are the human-text rows, so a re-run today reads different
+rows and this table is the 2026-09-11 record.
 
 ### The statement set
 
 100 statements, committed and digest-pinned before the run:
-`reproduce/study-47/statements.v1.txt`, sha256 `c0d3dc7db0ab09c90ef01fcbc774f5689297654ae2ec1077c612d15d63e9403a`.
+`reproduce/study-47/statements.v1.txt`, 3,793 B, sha256 `c0d3dc7db0ab09c90ef01fcbc774f5689297654ae2ec1077c612d15d63e9403a` (re-verified 2026-10-07 with `shasum -a 256`: the file at that path hashes to the pin).
 Every statement carries at least one exact token — an integer, an interval, a negation, a modal or
 a named entity.
 
@@ -209,6 +239,19 @@ computed the same charts did not. It does now:
 The identity gate, `prove-translate-court-identity.sh`, passes on the live fleet and refuses a
 mutated digest, a still-warming cell, and an empty fleet.
 
+CORRECTED 2026-10-07 — run twice on 2026-10-07 against the live fleet, the prover as committed at
+`845c3dde2` exits 1 with `TRANSLATE_COURT_IDENTITY_REFUSED`, both runs byte-identical. Every cell
+reports one chart (`838ef34c…`, 150,363 rows) and every cell prints `saturated_cells=-1`: the prover's grade requires
+`.report.warm.saturated_cells == 0`, and the human-text self-test
+(`/language-invariant/translate-chart-selftest`) carries no such field. "Passes on the live fleet"
+was measured against the 2026-09-12 chart. The prover as repaired on 2026-10-07 reads the bound the way each
+cell's warm states it (`max_cell` ≤ 2^20 for a human-text warm, `saturated_cells` = 0 for a model
+warm) and compares each cell's court answer by sha256. Run three times against the live fleet on
+2026-10-07 it exits 0 with byte-identical output (sha256 prefix `14eff65ad134bdd1`): one chart
+`838ef34c…` with 150,363 rows across 9 cells and one answer sha256 prefix `dd29d1867c054836` across
+9 cells. Its `--self-test` refuses a mutated digest, a still-warming cell, an empty fleet, a bound
+broken either way, a differing answer and an absent answer, with two control arms.
+
 ### What this run calls
 
 - **The court is one machine.** Nine cells derived their charts independently, in memory, from the
@@ -232,5 +275,5 @@ the twenty-five languages on the strip); anything clinical.
 ## Related
 
 - [Study 34 — the observer-invariant verdict](Study-34-Observer-Invariant-Verdict) — why a safety verdict needs an exact law
-- [Study 35 — the safety brain that forgets](Study-35-The-Safety-Brain-That-Forgets) — what a floating instrument does across machines
+- [Study 35 — the safety brain that forgets](Study-35-The-Safety-Brain-That-Forgets)
 - [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) — the method in one page
