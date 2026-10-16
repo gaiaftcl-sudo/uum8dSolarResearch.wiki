@@ -12,17 +12,15 @@
 | Affine story | https://affine.earth/language-game/#story/Study-17-Chemistry-InChIKey | this charter |
 | GitHub | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/Study-17-Chemistry-InChIKey | door |
 
-The win is the **verified bond** to a public compound identity. SMILES is a cookbook, not this court. Float MW / logP are not a verdict.
+The win is the **verified bond** to a public compound identity. The court's keys are `inchikey` and `cid`; a `smiles` field answers `REFUSED_COOKBOOK`, and a decimal MW / logP field answers `REFUSED_FLOAT` on the ingest path.
 
-Chemist door: [Discoveries by user](Discoveries-By-User) · IDE [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi).
+Chemist door: [Discoveries by user](Discoveries-By-User) · IDE [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi). Walk: tap **CID 2244** — [Low-friction user flows](Low-Friction-User-Flows#chemist--claim). Chemistry uses lattice frame proteins/frame: [How the IDE hologram works](How-the-IDE-Hologram-Works).
 
 Fixture this hour (PubChem PUG): CID **2244** aspirin · **962** water · **702** ethanol · **5291** imatinib · **123631** gefitinib · **176870** erlotinib.
 
-**Combinations** with a PDB id: [Combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 14](Study-14-Protein-Lattice-Manifold). Two keys, not a dock.
+**Combinations** with a PDB id: [Combinations](Discoveries-By-User#combinations--small-molecule--protein) · [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 14](Study-14-Protein-Lattice-Manifold). Two keys, not a dock.
 
 **Manufacture contract:** CLASS `chemical` for CID 2244. [Manufacture contracts](Manufacture-Contracts).
-
-**Using something that is not accurate (because it shears) may not be useless — it may be dangerous.**
 
 ---
 
@@ -41,7 +39,9 @@ Name a molecule the way PubChem already names it: **InChIKey** (27-char standard
 | `hbd` `hba` `lipinski_violations` | Int64 | optional; `>= 0` |
 | `source` + `role` | required | empty source → `REFUSED_UNATTRIBUTED` |
 
-`logp`, `molecular_weight`, `combined_score` → HTTP 400 `REFUSED_FLOAT`. `smiles` → `REFUSED_COOKBOOK`.
+`logp`, `molecular_weight`, `combined_score` → HTTP 400 `REFUSED_FLOAT`. `smiles` → `REFUSED_COOKBOOK`. Both refusals are on the ingest path (`POST /language-invariant/game/chemistry/ingest`).
+
+CORRECTED 2026-10-07 — this line did not name the door. On the MCP door, `math_court` copies only its listed argument keys into the court and drops the rest without a refusal: extra decimal fields sent to `math_court` chemistry answered CALORIE WIN on 18/18 calls across the nine cells, and the same tool dropped `smiles`, `logp`, `tpsa` and `confidence` before the court on the `rife` domain. Those measurements are of the binary served on 2026-10-07. A pending change hands `math_court` the whole arguments object as the court body, so the same extra decimal fields reach the float refusal on the MCP door as well; it reaches the cells with the next roll and is re-measured there.
 
 ---
 
@@ -57,6 +57,8 @@ Name a molecule the way PubChem already names it: **InChIKey** (27-char standard
 | 176870 | AAKJLRGGTJKAMG-UHFFFAOYSA-N | C22H23N3O4 | PUG cid/176870 Title=Erlotinib (2026-08-25) |
 
 Affine already LOOKS CID 2244 on the molecular ledger. This court CLAIMS it.
+
+Provenance: the 2026-08-24/25 PubChem PUG response bytes were not kept. Each row now carries a source pin — the PUG URL, its byte count and its sha256, from two identical fetches on 2026-10-07 — beside the row in `IndustryStandardCourts.swift` (`chemistryFixture`), and a WIN returns it as `cited_source_url` / `_bytes` / `_sha256` / `_fetched`.
 
 ---
 
@@ -88,11 +90,9 @@ Affine already LOOKS CID 2244 on the molecular ledger. This court CLAIMS it.
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not host SMILES, sequences, or SOP steps
-- Does not seal float MW / logP / confidence
-- Does not dump generated-candidate chemistry CSVs
-- Does not invent a docking court
+- Grades InChIKey + CID with integer hbd / hba / lipinski
+- Refuses a float MW / logP with REFUSED_FLOAT
 
-Swift: the shipped substrate · domain `chemistry`.
+Swift: `IndustryStandardCourts.swift` · domain `chemistry`.

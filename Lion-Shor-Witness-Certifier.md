@@ -48,7 +48,7 @@ halfPow ≡ 1     (mod p)
 halfPow ≡ N − 1 (mod q)
 ```
 
-This construction **assumes what factoring is supposed to discover**. The Lean kernel + Swift recompute then verify that the constructed `halfPow` satisfies the four algebraic relations Shor's reduction operates on. **This certifies the verification arithmetic at scale — it does NOT factor anything.**
+This construction **assumes what factoring is supposed to discover**. The Lean kernel + Swift recompute then verify that the constructed `halfPow` satisfies the four algebraic relations Shor's reduction operates on. **This certifies the verification arithmetic at scale.**
 
 | N | factors | provenance |
 |---:|---|---|
@@ -59,7 +59,7 @@ This construction **assumes what factoring is supposed to discover**. The Lean k
 
 13 rows total in Tier 2/3.
 
-## What this is and is NOT
+## What this is
 
 ### What this IS
 
@@ -67,17 +67,15 @@ This construction **assumes what factoring is supposed to discover**. The Lean k
 - 35 actual factorizations at small scale (N ≤ 65,021), each performed end-to-end by the cell using classical period-finding without factor knowledge.
 - A certifier ready to grade any future Shor output — from quantum hardware, hybrid algorithm, or a future classical breakthrough — at scales the verifier handles.
 
-### What this is NOT
+### How the Tier 2/3 witnesses are made
 
-- **NOT a claim that the cell factored 43-bit semiprimes.** The Tier 2/3 witnesses were constructed from already-known factors. The cell verifies them; it did not discover them.
-- **NOT a quantum-computing capability claim.** No quantum hardware is involved at any step.
-- **NOT a claim against RSA or about cryptographic security at scale.** Classical factoring records (RSA-250 = 829-bit, classical GNFS 2020) are far past anything here. The cell's seal is about *verification*, not factoring records.
+- **The Tier 2/3 witnesses are constructed from known factors.** The cell verifies them, classically, and its seal is about *verification*.
 
-## What it does NOT close
+## The open summit
 
-**`summit.shor.order_finding_at_scale`** sits on the Rosetta open frontier with the licensing certificate written down. That summit's open obligation: *find the multiplicative order `r` of `a` mod `N` at scale where classical brute search is infeasible AND the cell does not have access to `(p, q)`.* That is the actual hard step of Shor's algorithm. Quantum hardware addresses it via Shor's quantum subroutine in polynomial time; the cell does not run quantum hardware.
+**`summit.shor.order_finding_at_scale`** sits on the Rosetta open frontier with the licensing certificate written down. That summit's open obligation: *find the multiplicative order `r` of `a` mod `N` at scale where classical brute search is infeasible AND `(p, q)` are withheld from the cell.* That is the actual hard step of Shor's algorithm. Quantum hardware addresses it via Shor's quantum subroutine in polynomial time.
 
-**The cell does not claim to have closed this summit.** It ships the certifier in advance so that *when* someone closes it — at whatever scale, by whatever means — the verifier is ready.
+**The summit is open.** The cell ships the certifier in advance so that *when* someone closes it — at whatever scale, by whatever means — the verifier is ready.
 
 ## How to verify
 
@@ -89,7 +87,7 @@ cd proof/lean && lake build FirstRoars.ShorWitnessCertifier
 # → ✔ Built FirstRoars.ShorWitnessCertifier (native_decide closes the seal)
 
 # 2. Swift S4 recompute matches bit-for-bit
-cd <substrate checkout>
+cd ../../cells/xcode
 swift run M8ShorCertifierSmokeTest
 # → Tier 1 PASS: 35 / 35  Wall: ~0.6 ms
 # → Tier 2/3 PASS: 13 / 13  Wall: ~0.2 ms
@@ -124,7 +122,7 @@ This page exists so the seal's meaning equals what the kernel proved — no more
 | Lean witness certifier | `proof/lean/FirstRoars/ShorWitnessCertifier.lean` | In tree |
 | Lean textbook / large factor | `ShorFactor15.lean`, `ShorFactorLarge.lean` | In tree |
 | Lean ECDLP | `ShorECDLP.lean` · couplings `QFTToShorCoupling.lean`, `QPEToShorCoupling.lean` | In tree |
-| ECDLP substrate | the ECDLP substrate module (private repo)| Live 3D path: `Secp256k1ECDLPVerificationDispatcher` |
+| ECDLP substrate | `cells/xcode/Sources/ShorECDLPSubstrate/` (`ShorECDLPSubstrate.swift`, curve, group-law MPO probe, target descriptor) | Live 3D path: `Secp256k1ECDLPVerificationDispatcher` |
 | Typed QC-001 shell | `AlgorithmCatalog.swift` `QC001Shor` / `QC001ECDLPShor` | Throws `vmNotConnected` until a VM is moored |
 | Inventory | [Quantum algorithms inventory](Quantum-Algorithms-Inventory) | Maps Glama vs Lean vs stripped |
 
@@ -141,12 +139,12 @@ This page exists so the seal's meaning equals what the kernel proved — no more
 
 ## Glama / public MCP
 
-**Shor IS a public court tool — as a presented-witness verifier, never a period search.** This paragraph read "Shor is not a public court tool; `tools/list` has 23 names" until 2026-09-02, which was true on 2026-08-27 and is stale: live `tools/list` is **49**, measured per cell on all nine A records, and it carries `verify_shor_witness` (QC-001: N, halfPow, factor, cofactor — 15 = 3×5 answers WIN/CALORIE), `verify_period` (a^r ≡ 1 mod N), `project_shor_twin` (post halfPow, receive the factors by gcd; post the factors, receive a by CRT — a bijection, not a search), plus `verify_grover`, `verify_qft_phases`, `verify_vqe_energy` and `verify_qaoa_energy`. None of them finds a period, a marked item or a variational minimum; each certifies what the caller presents. There is still no `shor`, `prove_shor` or `period_find` tool, and the Lean certifier below remains the textbook. See [Math Court on Glama](Affine-Math-Court-Glama) and the [MCP user guide](Affine-Earth-MCP-User-Guide).
+**Shor IS a public court tool — as a presented-witness verifier.** Live `tools/list` is **49**, measured per cell on all nine A records, and it carries `verify_shor_witness` (QC-001: N, halfPow, factor, cofactor — 15 = 3×5 answers WIN/CALORIE), `verify_period` (a^r ≡ 1 mod N), `project_shor_twin` (post halfPow, receive the factors by gcd; post the factors, receive a by CRT — a bijection, not a search), plus `verify_grover`, `verify_qft_phases`, `verify_vqe_energy` and `verify_qaoa_energy`. None of them finds a period, a marked item or a variational minimum; each certifies what the caller presents. There is still no `shor`, `prove_shor` or `period_find` tool, and the Lean certifier below remains the textbook. See [Math Court on Glama](Affine-Math-Court-Glama) and the [MCP user guide](Affine-Earth-MCP-User-Guide).
 
 ## Leftover Python wrapper
 
-a legacy Python shim (private repo) and the legacy CLI shim (private repo) still invoke `gaiaftcl prove shor`. The Swift `prove` dispatcher (`GaiaFTCLCLIEntry.swift` case `"prove"`) lists `language-games`, `poly-n`, `substrate-oo`, `conjecture-workload`, `qc020-verifier` — **not `shor`**. Treat the Python verb as leftover, not a live compute path.
+`cells/python/gaiaftcl/src/gaiaftcl/shor.py` and `cells/python/gaiaftcl/src/gaiaftcl/cli.py` still invoke `gaiaftcl prove shor`. The Swift `prove` dispatcher (`GaiaFTCLCLIEntry.swift` case `"prove"`) lists `language-games`, `poly-n`, `substrate-oo`, `conjecture-workload`, `qc020-verifier` — **not `shor`**. Treat the Python verb as leftover, not a live compute path.
 
-## Honest bound
+## The bound
 
-This page already forbids calling Tier 2/3 “factorizations.” It also forbids calling the certifier a quantum-hardware result. Period-finding at scale remains the open summit named above. The public court verifies presented QMA fixtures; it does not run Shor.
+Tier 2/3 rows are verifications of constructed witnesses, and the certifier is a classical verifier. Period-finding at scale is the open summit named above. The public court verifies presented QMA fixtures.

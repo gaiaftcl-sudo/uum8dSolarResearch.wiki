@@ -1,24 +1,30 @@
 # How the studies read QCD — confinement and “freedom” are one appointment
 
 **Status: PUBLIC READING — 2026-08-23**  
-**Against:** the continuum paradox that quarks are permanently bound and nearly free.  
+**Question:** how particles can be permanently bound and nearly free at the same time.  
 **Anchors:** [Impact study](Impact-Study-Death-of-Continuous-Shear) · [11 Ehrhart](Study-11-Ehrhart-Volume-Results) · [12 QPR](Study-12-Quantum-Parallel-Repetition-Results) · [13 Connes](Study-13-Connes-Rigidity-Results) · [07](Study-07-SgrA-Milky-Way-Results) · [10](Study-10-Fermi-Gamma-Shear-Dark-Matter)
 
-**Live court:** `POST https://affine.earth/language-invariant/game/qcd/ingest` — [explorer](Affine-Earth-Lattice-Endpoints). Measured 2026-08-23: `role=phenomenologist` `q_bin=1` `dilation_t=2` → **WIN**.
+**Live court:** `POST https://affine.earth/language-invariant/game/qcd/ingest`, or `math_court` domain `qcd` — [explorer](Affine-Earth-Lattice-Endpoints). The court reads `color_isolated`, `dilation_t` and `q_bin`. It answers WIN when `color_isolated` is `0` and MISS otherwise; `q_bin` and `dilation_t` are returned, not graded.
 
-Gross, Wilczek, and Politzer (1973) are not on trial. Their **picture** — a non-Abelian coupling that weakens toward the ultraviolet — is the best 1973 continuum sketch of a fact the detectors already wrote: **no isolated color charge in the raw table; high-energy jets that factor as if the short-distance subprocess were weakly coupled.**
+CORRECTED 2026-10-07 — the line above read “Measured 2026-08-23: `role=phenomenologist` `q_bin=1` `dilation_t=2` → **WIN**”. That call, re-sent on 2026-10-07, returns HTTP 400 `REFUSED_NO_INSTANCE`, detail “this study grades on color_isolated, dilation_t, q_bin; missing color_isolated”, 357 B and the same bytes on all nine cells (one `curl --resolve` per cell), and the same refusal through `math_court` domain `qcd`. The grader has required `color_isolated` since commit `64426af36` (2026-08-31).
 
-The studies do not recompute \(\beta(g)\). They say **which description is a court**.
+CORRECTED 2026-10-07 — on the binary the nine cells run on 2026-10-07, a `color_isolated` outside the Int64 decimals (`x`, `1/2`, `1x`, `99999999999999999999`) is read as `0` and answers WIN, echoed back as `color_isolated` 0 (measured on hel-00); only `1` answered MISS in that probe. The grader in `LatticeDomainIntegration.swift` as corrected on 2026-10-07 reads the three fields exactly and refuses such a value as `REFUSED_NOT_INTEGER`; the rule line above is that grader's rule (`verdict_reads` `[color_isolated]`).
+
+CORRECTED 2026-10-08 — this page quoted and answered "the post" with no URL, bytes or sha256, said "The post is right about that", and stated three times what detector tables record ("no isolated color charge in the raw table", "The detectors never wrote an isolated quark", "The table never wrote a free quark") while no corpus is pinned here. It also set the lattice reading against "the float that lit up" and "a new particle being born in layer 47". Those sentences are removed; the page computes nothing about a detector table.
+
+Gross, Wilczek, and Politzer (1973) described a non-Abelian coupling that weakens toward the ultraviolet. No detector table is pinned on this page (see the last section), so it states nothing about what one holds.
+
+The studies do not recompute \(\beta(g)\). This page relates that published picture to integer laws that Studies 11, 12 and 13 already hold.
 
 ---
 
-## The post’s question
+## The question
 
 > How can particles be permanently confined and nearly free at the same time?
 
 Continuum answer: \(\alpha_s\) **runs**. Gluons carry color and couple to themselves. Large distance → strong. Short distance / high \(Q\) → weak. No contradiction: same force, different scale.
 
-That answer is a **magnitude story**. “Strong” and “weak” are sizes. The shear grammar never grades size. It grades whether the **table kept an appointment**.
+“Strong” and “weak” are sizes. The integer laws below do not grade a size; they count lattice points, words and rationals.
 
 ---
 
@@ -26,7 +32,7 @@ That answer is a **magnitude story**. “Strong” and “weak” are sizes. The
 
 **There is one interaction, written as one integer law. Scale is dilation. “Free” is the leading term at small \(t\). “Confined” is the same polynomial when the lower-degree terms become the appointment. Pulling a quark does not free a generator — it lengthens the word until the relators emit a pair.**
 
-No running real. No paradox. The continuum \(\alpha_s(Q^2)\) is the **picture**. The court is the table at resolution \(t\).
+In these integer laws no real-valued coupling runs; the sealed object is the count table at resolution \(t\).
 
 ---
 
@@ -39,9 +45,8 @@ Ehrhart: one lattice polytope \(P\). Dilate it by the integer \(t\). Count \(h_P
 | Short distance / high energy | Small \(t\) — few lattice points; the leading term dominates; the body looks “almost free” of its boundary |
 | Long distance / low energy | Large \(t\) — the full polynomial speaks; boundary (confinement) is the appointment |
 | \(\alpha_s(Q^2)\) runs in \(\mathbb{R}\) | \(t\in\mathbb{Z}\); the **same** \(h_P\); no second force |
-| Float volume \(\int_P\) | **Adversary** — missed every sealed polytope at \(t=12\) |
 
-The Nobel “running” is what a continuum reader sees when they replace \(h_P(t)\) with a real function of a real \(Q\). Two cells cannot seal that function. They can seal the count table.
+What two cells can seal byte for byte is the count table \(h_P(t)\) at integer \(t\).
 
 **Freedom and confinement are two readings of one polynomial.** That is the “no contradiction,” stated as an integer.
 
@@ -60,9 +65,7 @@ Lattice court: a word in generators. Abelian presentation (Study 13 free \(\math
 | Gluon self-interaction | The walk is non-commutative. Photon’s \(U(1)\) is the abelian control; QCD is the relator-rich walk |
 | Color singlet | Rigid class: two words that are the same element land on the **same** \((q,r)\) |
 
-`Z2_a2b` and `Z2_aba` already did this on the sealed corpus: different spellings, **one link**, after the relator. That is confinement as identity, not as a stronger float.
-
-The spectral proxy (float “gap”) **missed every row**. A running \(\alpha_s\) that only exists as a float eigenvalue is that adversary.
+`Z2_a2b` and `Z2_aba` already did this on the sealed corpus: different spellings, **one link**, after the relator. That is confinement as identity.
 
 ---
 
@@ -70,33 +73,33 @@ The spectral proxy (float “gap”) **missed every row**. A running \(\alpha_s\
 
 Jets, PDFs, Higgs production are said to be calculable because \(\alpha_s\) is small in the UV. Continuum court: \(\mathbb{C}\) amplitudes, then \(\lvert\alpha\rvert^2\).
 
-Lattice court: a discrete product. CHSH’s ceiling \(3/4\) multiplies as \((3/4)^n\). The float \(751/1000\) never equals it.
+Lattice court: a discrete product. CHSH’s ceiling \(3/4\) multiplies as \((3/4)^n\).
 
 High-energy “almost free” = **few rungs** — a short product, a bound two cells can share.  
-Low-energy “nonperturbative” = the continuum refusing to emit a reader. The lattice does not owe that refusal a second force. It owes it a **longer word** (Study 13) and a **larger \(t\)** (Study 11).
+Low-energy “nonperturbative” = a **longer word** (Study 13) and a **larger \(t\)** (Study 11).
 
 ---
 
-## Studies 07 and 10 — do not name the factorization fork as a particle
+## Studies 07 and 10 — the factorization fork
 
-The detectors never wrote an isolated quark. They wrote **color-singlet sprays** and bound-state counts. The parton is what you see **after** a factorization / PDF / shower fork — the same class of move as:
+A detector table is pinned when a study opens. In the published picture the observed objects are color singlets — jets and bound states — and the parton is read **after** a factorization / PDF / shower fork, the same class of move as:
 
-- Study 07: raw CSV **WIN**; lightcurve-normalized imaging table **MISS**. The ring is not a row.
-- Study 10: a stacked line with an Inner Galaxy **null** cannot be canonical annihilation. The stack is the adversary.
+- Study 07: the court reads the raw visibility CSV; the lightcurve-normalized table the ring image was built from is a separate file, made after a processing fork.
+- Study 10: a line reported from a stack of three clusters, a sum formed before any one region’s table is read on its own.
 
-If “constituent quark,” “sea,” or “gluon field” appears only after the float running-coupling pipeline, it is ontology at the shear. The appointment is: **which integer bins of \(Q\) (or \(t\)) write free-color rows?** They do not. They write singlets whose short-distance subprocess, once the fork is named, looks weakly coupled.
+The question an integer reading would ask of a pinned table is: **which integer bins of \(Q\) (or \(t\)) write free-color rows?** This page has no pinned table and does not answer it.
 
-Gross–Wilczek–Politzer remain the **sketch of why the UV fork is useful**. They are not a license to treat \(\alpha_s(Q^2)\) as a sealed object.
+This page treats \(\alpha_s(Q^2)\) as a published continuum function, not as a sealed object.
 
 ---
 
-## The deep-learning analogy in the post — relocated
+## A layer as a dilation
 
-The post asks: as layers transform a representation, which features survive?
+The question: as layers transform a representation, which features survive?
 
-Continuum ML: float activations, a feature that “appears at a level.” That is Study 12’s adversary with extra GPUs.
+Continuum ML: float activations, a feature that “appears at a level.”
 
-Lattice answer: a **layer is a dilation**. What survives is the **invariant** — Jordan bond, linking class, Ehrhart leading coefficient — not the float that lit up. What disappears is everything that was never in the table. What becomes visible only at a level is a **lower-degree term** that needed a larger \(t\). That is confinement becoming the appointment, not a new particle being born in layer 47.
+Lattice answer: a **layer is a dilation**. What survives is the **invariant** — Jordan bond, linking class, Ehrhart leading coefficient. What becomes visible only at a level is a **lower-degree term** that needed a larger \(t\).
 
 ---
 
@@ -106,16 +109,16 @@ On this wiki, **confinement** already means: the response lives **inside the tra
 
 QCD confinement is the same grammar at color: the charge lives **inside the singlet**. You cannot take it off the track. Spending energy lengthens the word; the track emits another singlet. Asymptotic freedom is the same track read at small \(t\), where the leading term is the useful description.
 
-Freedom is not distance. The post is right about that. Freedom is **the UV reading of a law that never let the generator leave**.
+Freedom is not distance. Freedom is **the UV reading of a law that never let the generator leave**.
 
 ---
 
-## What this does not claim
+## What a sealed study would pin
 
-It does not claim a new evaluation of \(\beta_0 = 11 - \tfrac{2}{3}n_f\) in floats. That formula is a continuum picture. A sealed QCD study, if opened, would pin **integer \(Q\) bins, raw event tables (jets as counts, no isolated color), and the running-coupling pipeline as adversary** — same four pieces as every other charter.
+A sealed QCD study, if opened, would pin **integer \(Q\) bins and raw event tables (jets as counts, no isolated color)**, each named by URL, bytes and sha256.
 
 Until that corpus is pinned, this page is the **reading**, not a LAW FROZEN grade on LHC ntuples.
 
 ---
 
-**Same interaction. Same polynomial. Scale is \(t\). The table never wrote a free quark. The continuum named the dilation a paradox.**
+**Same interaction. Same polynomial. Scale is \(t\).**

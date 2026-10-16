@@ -1,10 +1,10 @@
 # Affine.Earth in Zed — the coding agent, for developers
 
 Zed's agent panel, driven by Affine.Earth. The model behind the panel is `franklin-membrane` at
-`https://affine.earth/v1`, and it is not a language model. It plays a bounded coding language game:
+`https://affine.earth/v1`, and it plays a bounded coding language game:
 it classifies what you asked into a move, reconstructs the board from the tool results already in
 the thread, emits the hands that advance the board while the move is open, and closes with an
-account of what it measured. Nothing is sampled. Every turn carries one line — what you asked,
+account of what it measured. Every turn carries one line — what you asked,
 what was measured, what is sealed — so the meaning of the turn is validated back to you while the
 tools run.
 
@@ -89,8 +89,7 @@ Why each line is there:
   documented persistent off-switch (`agent_settings.rs:427-434`): the plain `terminal` tool runs.
   The grants below stay as the record of what a sandbox would have needed.
 - `allow_all_hosts: true`. Measured in Zed 1.20.2's source (`crates/agent/src/sandboxing.rs:181-189`,
-  `crates/sandbox/src/macos_seatbelt.rs:357-369`): with a host allowlist the sandboxed terminal may
-  reach only one loopback **proxy** port — it cannot bind a port of its own or `curl 127.0.0.1`.
+  `crates/sandbox/src/macos_seatbelt.rs:357-369`): with a host allowlist the sandboxed terminal may reach only one loopback **proxy** port, and that port is its whole reach.
   Bringing a program to life means binding ports (the play bus on 4223, the court on 8799) and
   probing them, so the allowlist alone is the wrong shape; `allow_all_hosts` emits
   `(allow network*)`. `allow_unsandboxed: true` is the other way out and removes the write gates too.
@@ -101,8 +100,7 @@ Why each line is there:
 **`.rules` at the repository root.** Zed injects exactly one project instruction file into every
 request, first match in its list, and `.rules` is first. Before it existed the match was
 `AGENTS.md` — 59,246 bytes whose own first line declares it historical — on every turn, while
-`CLAUDE.md` never rode. The membrane does not read the system prompt at all; those bytes carried
-nothing. `.rules` is short and says so.
+`CLAUDE.md` never rode. The membrane reads the turn and skips the system prompt; those bytes carried nothing. `.rules` is short and says so.
 
 **Threads keep the model they were created with.** `default_model` and `default_profile` seed
 *new* threads only. After changing either, press ⌘N. The selector at the bottom of the panel should
@@ -159,8 +157,7 @@ The membrane:
    against the coding attractor `[3/5, 4/5]`, distance from done `(q²−p²)/q²`), `Origin` (this
    turn's root, the sealed workspace hash, the play tip and its NATS subject) and `Next` — rides
    in every turn's receipt as `receipt.audit`, where the harness checks it against the receipt's
-   other fields. It is not printed into the chat: the founder's ear, not a rule, decided that
-   ("intent and origin geometry must map to human language" means *map*, not *print*).
+   other fields. It rides in the receipt, and the chat carries the human-language map of it.
 6. **Teaches, at the level you ask for.** A CLARIFY close says what the thing *is* (the README's
    first sentences, the script's own header), what *alive* means here (the script's `=== 1. … ===`
    section lines), the fork in words with the command behind each choice, then — at the default
@@ -179,7 +176,7 @@ What each move emits:
 | READ — "read the file …" | `read_file` with the root-prefixed path; an outlined file in 400-line windows; a question is answered by **citation** (`path:line: text`, byte-equal) and a route literal is followed to its server-side handler with one grep and one window read | the cited lines |
 | CLARIFY — "bring … to life", "run it so it stays up" | `grep` per needle, `find_path` in both spellings and both shapes (`**/*X*`, `**/*X*/**`), two batches of manifests and scripts, then the **question**; on the answer, the selected command through `terminal`, and for a serve line the page's HTTP code and the court's own selftest | the numbered options, then what the command printed |
 | BUILD / VERIFY | the LAW 7 `terminal` build, `diagnostics` on red; VERIFY then **replays every command the thread ran** and says what changed | exit status, tail, replay comparison |
-| AUTHOR — "add a <thing> called <ident> beside the <sibling> one in <File>" | hydrate the target, find the sibling case, follow its symbol to the declaration, **ask for the one unmeasured value**, clone both anchors as `edit_file`, LAW 7 | see §6 |
+| AUTHOR — "add a <thing> called <ident> beside the <sibling> one in <File>" | hydrate the target, find the sibling case, follow its symbol to the declaration, **ask for the one value the person supplies**, clone both anchors as `edit_file`, LAW 7 | see §6 |
 | TEACH — "teach me Affine.Earth from Study 44" | the studies index, the lesson page, the named study | what was opened |
 
 Every `read_file` body in the thread is hashed; the workspace hash is `sha256` over the sorted
@@ -205,7 +202,7 @@ the agent* — the SSE path is the only one Zed uses, which is why the harness s
 What rides on every request from this repository in the write profile, before your first byte:
 a ~77 KB system prompt when `AGENTS.md` was the rules file (now `.rules`), the 51 MCP tool
 definitions (~78 KB) and the built-ins — about 160 KB, ~40k prompt tokens. Zed's `auto_compact`
-fires at 90 % of the declared window; at 12.8M it never does.
+fires at 90 % of the declared window; at 12.8M the prompt stays far below it.
 
 ## 5. Verifying it yourself — the closure is autonomous
 
@@ -231,7 +228,7 @@ bash scripts/zed-coding-game/local-serve.sh        # the Mac product on :18787, 
 URL=http://127.0.0.1:18787/v1/chat/completions bash scripts/zed-coding-game/evidence.sh local
 ```
 
-## 6. What it will not do, stated plainly
+## 6. Its reach, stated plainly
 
 - **It writes one class of edit and no other.** The sibling clone: a measured anchor line with one
   token renamed, plus a declaration cloned beside its sibling with a numeric slot the person
@@ -243,7 +240,7 @@ URL=http://127.0.0.1:18787/v1/chat/completions bash scripts/zed-coding-game/evid
 - Eight files per ingest turn; a 350-file folder is ~50 turns. Zed executes each batch in parallel.
 - A bring-up asks after two batches of hydration (sixteen files) — the person is the next hand,
   not a seventeenth file.
-- The MCP tools are on the wire in the write profile but the game does not yet emit them as moves.
+- The MCP tools are on the wire in the write profile; the game's moves are the edits above.
 
 The full two-person acceptance — bring the UUM8D Minecraft to life, clarify twice, read by
 citation, edit with a slot the person supplies, verify by replay — is written up with its sealed

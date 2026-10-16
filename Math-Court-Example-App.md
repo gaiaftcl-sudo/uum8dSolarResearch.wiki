@@ -58,7 +58,7 @@ GLAMA 29 LIVE · 0 LEARN of 29
 
 The 2026-08-26 walk printed `n=21` before `corpus_coverage` and `corpus_capability_map` were counted. Canonical `tools/list` is **23**.
 
-Eclipse and EHT returned `MISS` and still counted LIVE — the court graded the appointment; the sky numbers in the fixture were not a hit.
+Eclipse and EHT returned `MISS` and still counted LIVE — the court graded the appointment, and the sky numbers in the fixture missed it.
 
 ## What this proved
 
@@ -66,7 +66,7 @@ Eclipse and EHT returned `MISS` and still counted LIVE — the court graded the 
 |---|---|
 | The court is public | Any laptop can POST the same JSON-RPC the Glama connector uses |
 | The court is the whole court | One binary walks every domain, not four toy endpoints |
-| Floats cannot enter | The client never sends a JSON number |
+| Floats are refused at the door | The client sends decimal strings |
 | QMA fixtures are exact | −1/1, −1, WIN, 6 |
 | The bond is the win | `AFFINE_JZ_SHEAR_ZERO` · miner verbs off `tools/list` |
 

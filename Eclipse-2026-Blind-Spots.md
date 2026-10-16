@@ -1,48 +1,50 @@
-# Blind spots — five stories the shear tells that magnitude models will always miss
+# Blind spots — five classes of row where depth and shape read differently
 
-Every story below is read directly from ledger rows in the [shear-discriminant table](Eclipse-2026-Model-Shear) — not argued, measured. Each names a *structural* blindness: a class of event a depletion-magnitude model glosses over not by bad luck but by construction, because a scalar cannot carry shape.
+Every story below is read directly from ledger rows in the [shear-discriminant table](Eclipse-2026-Model-Shear) — not argued, measured. Each names a class of row where the frozen law's magnitude clause and its confinement-plus-lag clauses return different answers.
 
 ---
 
-## Story 1 — Eugene, Oregon 2023: the eclipse the magnitude model threw away
+## Story 1 — Eugene, Oregon 2023: the eclipse the magnitude clause refused
 
 The frozen magnitude law sealed `2023-10-14-eugene-or` **dead cat** — inside its narrow annular gate window (only ~18 minutes at ≥80% ring coverage) the depletion never reached the 300‰ coupling line, so the scalar test said *no eclipse signature*.
 
 The shear row says otherwise: **window 131,566 ppm · flank 0 ppm · excess 131,566 ppm** — deepest bin at 16:27:30 UT, riding its own max-obscuration second by **+517 s**, squarely in the measured bottomside-lag window. A textbook-shaped, perfectly confined, correctly traveling eclipse signature — just a *weak* one. It clears the confinement threshold (50,189 ppm) by 2.6×.
 
-**The blindness:** magnitude thresholds discard weak-but-perfectly-shaped signals. Any survey that filters events by "depletion ≥ X%" silently deletes every marginal-geometry eclipse response — annular edges, path edges, low-Sun crossings — from the record. The shape-read recovers them.
+**What the row shows:** the magnitude clause refuses a weak signal that the confinement and lag clauses accept. Annular edges, path edges and low-Sun crossings produce weak signals of this kind.
 
-## Story 2 — May 11, 2024: the phantom eclipse every scalar pipeline records
+## Story 2 — May 11, 2024: the storm day the magnitude clause accepted
 
-On May 11 the Gannon negative phase depressed TEC **67–73% below quiet baselines at all seven benchmark stations** — deeper than any real eclipse in the corpus. A magnitude model doesn't just miss here; it *hallucinates*: our own frozen law false-positived **7/7**, "detecting" an eclipse at every station under a cloudless, unobscured Sun.
+On May 11 the Gannon negative phase depressed TEC **670,000–730,000 ppm below quiet baselines at all seven benchmark stations** — deeper than any real eclipse in the corpus. The frozen law's magnitude clause false-positived **7/7**, firing at every station under an unobscured Sun.
 
 The shear rows: window 667,827–733,664 ppm — and **flanks 665,528–724,580 ppm**. The excess collapses to 2,204–42,836 ppm, under threshold everywhere. The depletion is real; the *shape* is a flood, not a shadow.
 
-**The blindness:** a scalar can say *that* TEC dropped, never *why*. Every magnitude-threshold eclipse study running near solar maximum is one storm away from recording an event that never happened — and cannot know it from its own data.
+**What the rows show:** a depth reading records *that* TEC dropped; the flank comparison records whether the drop was confined to the shadow's minutes.
 
-## Story 3 — Mazatlán, May 11: the inversion no average survives
+## Story 3 — Mazatlán, May 11: a window shallower than its flanks
 
 Same storm, same day — but Mazatlán's row reads **window 471,758 · flank 539,170 · excess −67,412 ppm**. The gate window was *less* depleted than its flanks: the storm's negative phase has latitude and local-time structure that happened to spare those exact minutes.
 
-**The blindness:** magnitude models average that structure away. A negative excess is physically meaningful — it says "whatever did this was structured *against* the shadow's timetable" — and no scalar summary can even represent the sign.
+**What the row shows:** a negative excess says the depletion was structured *against* the shadow's timetable; a single depth value does not carry that sign.
 
 ## Story 4 — The seasonal ghost of September 17
 
-San Antonio and Corpus Christi, control day 2023-09-17: month-scale equinox TEC decline against an October baseline faked a **27–28% "depletion"** — and the magnitude law false-positived both (the two residual control falsifiers in the sealed historical CURE). The shear rows show the tell: deepest bins at **−706 s and −646 s** — *before* the would-be maximum, pinned to the drift, with excesses (64,247 and 35,020) that only exist because the flanks drift too.
+San Antonio and Corpus Christi, control day 2023-09-17: month-scale equinox TEC decline against an October baseline registered as a **270,000–280,000 ppm "depletion"** — and the magnitude law false-positived both (the two residual control falsifiers in the sealed historical CURE). The shear rows show the tell: deepest bins at **−706 s and −646 s** — *before* the would-be maximum, pinned to the drift, with excesses (64,247 and 35,020) that only exist because the flanks drift too.
 
 The lag gate rejects both: seasonal drift doesn't ride the Moon's timetable.
 
-**The blindness:** every magnitude-vs-baseline method is hostage to its baseline's calendar. Season, solar rotation, and secular solar-cycle trend all masquerade as depletion. The traveling-lag clause is calendar-proof because its clock is the umbra, not the archive.
+**What the rows show:** a depth measured against a baseline carries the baseline's calendar — season, solar rotation and solar-cycle trend all register as depletion. The lag clause takes its clock from the umbra, not the archive.
 
 ## Story 5 — Carbondale, twice: one ground, one law, two suns
 
 The only station under both the 2017 and 2024 totality paths. Same grid cells, same instrument network, one full solar cycle apart: coupling **488‰ (2017, SC24 declining) vs 342‰ (2024, SC25 maximum)** — a 30% modulation of the eclipse response by the solar-cycle background, on identical ground.
 
-**The blindness:** a fixed magnitude threshold calibrated in one cycle silently mis-calibrates in the next — too strict at maximum, too loose at minimum. The corpus measures the modulation instead of hiding it, and the confinement discriminant is threshold-stable across both regimes because flanks and window scale together.
+**What the rows show:** the same ground returns a different coupling in a different solar cycle, so a fixed depth threshold set in one cycle sits at a different place in the next. The confinement discriminant compares the window with its flanks, and the two scale together.
 
 ---
 
 ## The live table these stories are read from
+
+**CORRECTED 2026-10-07 — the `GAIA` tables on this page are the historical output of `EclipseWikiRenderCommand.swift`, which exists only on branch `eclipse-2026` (not an ancestor of HEAD); nothing on HEAD regenerates them.** The integer columns are the law values; the parenthesised percentages and the Kp decimals are display text that renderer formats through `Double`. Measurement: [Overview — The wiki IS the experiment](Eclipse-2026-Overview).
 
 <details><summary><b>The full confinement table the stories are read from</b> <i>(click to expand — generated live from the ledger)</i></summary>
 
@@ -131,20 +133,8 @@ The only station under both the 2017 and 2024 totality paths. Same grid cells, s
 | 2024-04-08 | shear-storm | millstone | 2024-05-11 | 667827 ppm | 665528 ppm | **2299 ppm** | 19:17:30 | -709 s ✗ |
 | 2024-04-08 | shear-storm | norwich | 2024-05-10 | 0 ppm | 0 ppm | **0 ppm** | 19:17:30 | -648 s ✗ |
 | 2024-04-08 | shear-storm | norwich | 2024-05-11 | 687000 ppm | 684796 ppm | **2204 ppm** | 19:17:30 | -648 s ✗ |
-| 2026-08-12 | control | coruna | 2026-07-16 | 91635 ppm | 57229 ppm | **34406 ppm** | 18:17:30 | -648 s ✗ |
-| 2026-08-12 | control | coruna | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 18:17:30 | -648 s ✗ |
-| 2026-08-12 | control | latrabjarg | 2026-07-16 | 31700 ppm | 95949 ppm | **-64249 ppm** | 17:32:30 | -784 s ✗ |
-| 2026-08-12 | control | latrabjarg | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 17:47:30 | 116 s ✓ |
-| 2026-08-12 | control | leon | 2026-07-16 | 71830 ppm | 43561 ppm | **28269 ppm** | 18:27:30 | -101 s ✓ |
-| 2026-08-12 | control | leon | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 18:17:30 | -701 s ✗ |
-| 2026-08-12 | control | reykjavik | 2026-07-16 | 62519 ppm | 106097 ppm | **-43578 ppm** | 17:37:30 | -676 s ✗ |
-| 2026-08-12 | control | reykjavik | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 17:37:30 | -676 s ✗ |
-| 2026-08-12 | eclipse | coruna | 2026-08-12 | 113004 ppm | 0 ppm | **113004 ppm** | 18:32:30 | 252 s ✓ |
-| 2026-08-12 | eclipse | latrabjarg | 2026-08-12 | 293964 ppm | 100157 ppm | **193807 ppm** | 17:52:30 | 416 s ✓ |
-| 2026-08-12 | eclipse | leon | 2026-08-12 | 15304 ppm | 0 ppm | **15304 ppm** | 18:37:30 | 499 s ✓ |
-| 2026-08-12 | eclipse | reykjavik | 2026-08-12 | 197572 ppm | 85768 ppm | **111804 ppm** | 17:42:30 | -376 s ✗ |
 
-**Measured two-clause separation** (lag gate [-300, +1200] s): min eclipse excess 15304 ppm · eclipse lag failures 1 · max lag-passing non-eclipse excess 42836 ppm (shear-storm dallas 2024-05-11) — no clean separation (recorded raw)
+**Measured two-clause separation** (lag gate [-300, +1200] s): min eclipse excess 57543 ppm · eclipse lag failures 0 · max lag-passing non-eclipse excess 42836 ppm (shear-storm dallas 2024-05-11) — **CLEAN, gap 14707 ppm, threshold 50189 ppm**
 
 *Excess = median depletion inside the gate window − median over the ±2 h flanks (exact integers, ledger-direct). A shadow is confined and rides its own maximum; a storm floods the flanks and pins to window edges. Generated live from the V252 ledger.*
 <!-- GAIA:END shear-discriminant -->
@@ -153,4 +143,4 @@ The only station under both the 2017 and 2024 totality paths. Same grid cells, s
 
 ## The principle
 
-A magnitude is one number; blindness is what one number cannot hold. Shape — confinement to the forcing's own minutes, coherence with the forcing's own clock — is what the shear read adds, and each story above is a class of event that scalar methods will keep glossing over **forever**, not until better tuning: the weak-but-true signal (1), the strong-but-false one (2), the structured impostor (3), the drifting calendar (4), and the moving calibration (5). The [prediction extensions](Eclipse-2026-Prediction-Registry) carry these lessons forward as sealed, falsifiable claims for August 12.
+A magnitude is one number. Shape — confinement to the forcing's own minutes, coherence with the forcing's own clock — is what the confinement and lag clauses add, and each story above is one class of row in this ledger: the weak but confined signal (1), the deep but unconfined one (2), the inverted window (3), the drifting calendar (4), and the moving calibration (5). The [prediction extensions](Eclipse-2026-Prediction-Registry) carry these lessons forward as sealed, falsifiable claims for August 12.

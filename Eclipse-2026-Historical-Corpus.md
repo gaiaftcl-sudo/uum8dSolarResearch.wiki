@@ -14,6 +14,8 @@ The full historical picture: every relevant historical eclipse ingested raw, qua
 
 ## Per-eclipse geometry (substrate-computed, ledger-stored)
 
+**CORRECTED 2026-10-07 — the `GAIA` tables on this page are the historical output of `EclipseWikiRenderCommand.swift`, which exists only on branch `eclipse-2026` (not an ancestor of HEAD); nothing on HEAD regenerates them.** The integer columns are the law values; the parenthesised percentages and the Kp decimals are display text that renderer formats through `Double`. Measurement: [Overview — The wiki IS the experiment](Eclipse-2026-Overview).
+
 ### 2017-08-21 (total, SC24 declining)
 
 <!-- GAIA:BEGIN geometry-2017-08-21 -->
@@ -192,18 +194,6 @@ Calculator trust: the geometry core reproduces independently published city circ
 | 2024-04-08 | shear-negative | shear-2024-04-08-millstone-storm2024-05-11 | FALSE POSITIVE ‼︎ | 19:17:05 UT | 671980 ppm (67.2%) | 801464 ppm |
 | 2024-04-08 | shear-negative | shear-2024-04-08-norwich-storm2024-05-10 | dead cat ✓ | — | — | — |
 | 2024-04-08 | shear-negative | shear-2024-04-08-norwich-storm2024-05-11 | FALSE POSITIVE ‼︎ | 19:17:06 UT | 694994 ppm (69.5%) | 801484 ppm |
-| 2026-08-12 | positive | 2026-08-12-coruna-eclipse | no projection ‼︎ | — | — | — |
-| 2026-08-12 | positive | 2026-08-12-latrabjarg-eclipse | PROJECTED ✓ | 17:40:00 UT | 293964 ppm (29.4%) | 915557 ppm |
-| 2026-08-12 | positive | 2026-08-12-leon-eclipse | no projection ‼︎ | — | — | — |
-| 2026-08-12 | positive | 2026-08-12-reykjavik-eclipse | no projection ‼︎ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-coruna-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-coruna-ctrl2026-08-05 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-latrabjarg-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-latrabjarg-ctrl2026-08-05 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-leon-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-leon-ctrl2026-08-05 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-reykjavik-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-reykjavik-ctrl2026-08-05 | dead cat ✓ | — | — | — |
 
 *ONE frozen law — gate 800000 ppm, coupling 3/10 — applied to every pair. Generated live from `eclipse-fossils.jsonl` through `EclipseProjectionRunner`.*
 <!-- GAIA:END crucible-historical -->
@@ -234,7 +224,6 @@ For every projected positive, the measured coupling (depletion as parts-per-thou
 | 2024-04-08 | mazatlan | 18:05:00 UT | 970682 | 323319 | 333 | 3.3 |
 | 2024-04-08 | millstone | 19:17:05 UT | 801464 | 419091 | 522 | 3.3 |
 | 2024-04-08 | norwich | 19:17:06 UT | 801484 | 426439 | 532 | 3.3 |
-| 2026-08-12 | latrabjarg | 17:40:00 UT | 915557 | 293964 | 321 | 2.7 |
 
 *Coupling = depletion·1000 ÷ obscuration at the projected second (exact integer). The 2026 expectation inherits this measured range: at totality (obs = 10⁶ ppm) expect depletion between the table's min and max coupling ‰ of baseline; the frozen law audits at ≥ 3·obs/10.*
 <!-- GAIA:END empirical-coupling -->
@@ -243,30 +232,29 @@ For every projected positive, the measured coupling (depletion as parts-per-thou
 
 ## The ingest ledger behind all of it
 
+**CORRECTED 2026-10-07 — the scan digests below are printed in full (64 hex), replacing the 12-hex prefixes the renderer wrote.** Each full value was read from the ledger with `sqlite3 -readonly substrate.sqlite "SELECT day_iso, content_sha256, sum(row_count) FROM helio_ingest_provenance WHERE source='madrigal' GROUP BY day_iso"`; every one begins with the prefix it replaces, each UT day in the table carries exactly one digest, and each day's `sum(row_count)` equals the vTEC-bin count in its row. The `GAIA` block is otherwise the historical renderer output described on the [Overview](Eclipse-2026-Overview).
+
 <!-- GAIA:BEGIN ingest-ledger -->
-| UT day | Stations sliced | vTEC bins | Scan SHA-256 (12) | Max Kp | Class |
+| UT day | Stations sliced | vTEC bins | Scan SHA-256 | Max Kp (exact; the index steps in thirds) | Class |
 |---|---|---|---|---|---|
-| 2003-10-29 | 7 | 1860 | `145dc2eaf8ca` | 9.0 | DISTURBED |
-| 2003-10-30 | 7 | 1816 | `abaf5f22591e` | 9.0 | DISTURBED |
-| 2017-07-25 | 5 | 1440 | `1a8590fab838` | 3.0 | quiet |
-| 2017-08-14 | 5 | 1440 | `1cc6b02e6c84` | 2.0 | quiet |
-| 2017-08-21 | 5 | 1440 | `1d94e38b4b4d` | 3.0 | quiet |
-| 2017-08-28 | 5 | 1440 | `7c195648907e` | 0.7 | quiet |
-| 2023-09-17 | 4 | 1152 | `37f0b808236e` | 3.3 | quiet |
-| 2023-09-30 | 4 | 1152 | `86df55f9289f` | 2.3 | quiet |
-| 2023-10-02 | 4 | 1152 | `aa254ad157b2` | 3.0 | quiet |
-| 2023-10-07 | 4 | 1152 | `11079644ae38` | 1.7 | quiet |
-| 2023-10-14 | 4 | 1152 | `a5cc83d231c8` | 3.0 | quiet |
-| 2023-10-21 | 4 | 1152 | `9cd98d7d699c` | 5.0 | DISTURBED |
-| 2024-03-12 | 7 | 2016 | `881948be8b56` | 2.3 | quiet |
-| 2024-04-01 | 7 | 2016 | `3c4eb2649f94` | 3.7 | quiet |
-| 2024-04-08 | 7 | 2014 | `7f36c28f7ab6` | 3.3 | quiet |
-| 2024-04-15 | 7 | 2016 | `d09d2dcafe16` | 2.7 | quiet |
-| 2024-05-10 | 7 | 2013 | `eb16ca1b2801` | 8.7 | DISTURBED |
-| 2024-05-11 | 7 | 2012 | `dc0c9c4b4a4c` | 9.0 | DISTURBED |
-| 2026-07-16 | 7 | 1885 | `2b1f97c7d9ad` | 3.3 | quiet |
-| 2026-08-05 | 7 | 1911 | `d7d94604ffda` | 1.7 | quiet |
-| 2026-08-12 | 5 | 1304 | `9b89a22f14b4` | 2.7 | quiet |
+| 2003-10-29 | 7 | 1860 | `145dc2eaf8ca504256ce624ef5af145e3e591b8085f525af70c12b157ed20ff0` | 9 | DISTURBED |
+| 2003-10-30 | 7 | 1816 | `abaf5f22591e0aa06c22fd31c6741c1b7786dd2c75208471f3a704afbd2299ed` | 9 | DISTURBED |
+| 2017-07-25 | 5 | 1440 | `1a8590fab838aa6bf08d4c7a81a15cbc230aba7c75e728d1314b0beedfbab1a9` | 3 | quiet |
+| 2017-08-14 | 5 | 1440 | `1cc6b02e6c84f621d37d7d29a5d791ccf1683861508c7885222717a9607c22e6` | 2 | quiet |
+| 2017-08-21 | 5 | 1440 | `1d94e38b4b4d0254c7fdc5660a3600a7a6ec1b9539a998b26081705eabd643d0` | 3 | quiet |
+| 2017-08-28 | 5 | 1440 | `7c195648907e24aaf939ee77d9004d1e8103a4150ac91bea650e498219fab46e` | 2/3 | quiet |
+| 2023-09-17 | 4 | 1152 | `37f0b808236e58f4c9f766dc544497918439831d7a94c29b6f99e1b29a11a45d` | 10/3 | quiet |
+| 2023-09-30 | 4 | 1152 | `86df55f9289f4edb27f53d20bf9bffd46653acdbb7942d520e3e2a6b5ebea9fc` | 7/3 | quiet |
+| 2023-10-02 | 4 | 1152 | `aa254ad157b2df2c806bf5ac596cd3e061f9d4d93334d6b4e5433ed4984161fe` | 3 | quiet |
+| 2023-10-07 | 4 | 1152 | `11079644ae38db21ef5bef50664db90937d7c18c814cc9ade747be5a6bc8ada4` | 5/3 | quiet |
+| 2023-10-14 | 4 | 1152 | `a5cc83d231c87fd747ff4be301eb565be937720206cce1a5e9414a400283c9f7` | 3 | quiet |
+| 2023-10-21 | 4 | 1152 | `9cd98d7d699c7e4efdab4a5200aff88926d345b81cf8452f487c3462d6a618b1` | 5 | DISTURBED |
+| 2024-03-12 | 7 | 2016 | `881948be8b5619e19c8859946fc1b927c335262dfa044603161131dcdff760e0` | 7/3 | quiet |
+| 2024-04-01 | 7 | 2016 | `3c4eb2649f94ee4d7bc58662fbca63250400e72a7eebb126e7c8cc49a23a8c78` | 11/3 | quiet |
+| 2024-04-08 | 7 | 2014 | `7f36c28f7ab61ec3fa509309ec13b6aeb2af79962b10dfa71339bf41dcb3740c` | 10/3 | quiet |
+| 2024-04-15 | 7 | 2016 | `d09d2dcafe16ac2d8943508d1822bfdf2d28a78270461a646a540e955924b7e4` | 8/3 | quiet |
+| 2024-05-10 | 7 | 2013 | `eb16ca1b2801e0a95f5b5b95c0c2cbc20cb12886ea27e18597cdc901b2fc88ee` | 26/3 | DISTURBED |
+| 2024-05-11 | 7 | 2012 | `dc0c9c4b4a4ce32f71ed330f96cb343a6535c0c922c3f3629c93401e1a9c83eb` | 9 | DISTURBED |
 
 *One Madrigal world-file scan per day, sliced per station locally; SHA-256 over the raw fetched bytes. Generated from `helio_ingest_provenance` + ledger Kp.*
 <!-- GAIA:END ingest-ledger -->

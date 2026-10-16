@@ -2,7 +2,7 @@
 
 ## The born pair
 
-**(shadow geometry, ionospheric response).** The parent owns exactly ONE binding shape Σ_P — the genes-only parent disk shared byte-identically by every invariant class the substrate seals. The two sides of the pair:
+**(shadow geometry, ionospheric response).** The parent owns exactly ONE binding shape Σ_P — the genes-only parent disk shared byte-identically by all three games. The two sides of the pair:
 
 - **Target descriptor (H1 — geometry ONLY):** the quantized obscuration timeline — NASA Besselian element polynomials + station coordinates, computed by the Explanatory-Supplement local-circumstance algorithm, quantized ONCE (obscuration in ppm on a 10-s lattice, contacts in whole seconds UT), stored, fingerprinted. The measured data never touches this side.
 - **Measured side (the box contents):** the station-day's vertical-TEC series, quantized ONCE to milliTECU integers, binned per 300 s (Madrigal's native cadence), with a baseline vector built by the pre-registered rule: element-wise **lower median** over named quiet control days (max Kp ≤ 4) — an order statistic, never an average, so the arithmetic is integer-exact on every machine.
@@ -24,7 +24,7 @@ The obscuration timeline is **unimodal**: one shadow cone → one contiguous gat
 
 - patch ∩ gate window = ∅ → **the whole patch is a proven void** — every leaf's C⁴ face is not-whole, its clasp lifts clear of z=0, lk = 0 — ARC frees it in O(1), never split;
 - straddling wide patch → subdivide (8-way octant work decomposition);
-- width-1 leaf → the audited pair law, then `DeadCatRemoval.isEntangled` on the leaf's M⁸ face — the same uniform verdict every substrate invariant class routes through.
+- width-1 leaf → the audited pair law, then `DeadCatRemoval.isEntangled` on the leaf's M⁸ face — the same uniform verdict Games 1 and 2 route through.
 
 Measured behavior: a negative station-day dies in ~1,400–1,900 wholesale voids with **zero leaves sealed**; a positive seals exactly **one** leaf — the whole child that threads Σ_P. No number-mixing process exposes such an exclusion from a boundary — the wholesale void is a gift of real three-dimensional geometry: one cone, one contiguous window. This is the substrate's first `shadow-projection`-class invariant.
 
@@ -44,9 +44,9 @@ One lane, `laneExtentBits: [17]` — 2¹⁷ = 131,072 ≥ 86,400 UT seconds of d
 | 2024 benchmark | projection | shadow-projection | 7/7 | CALORIE | `89afd825011f060e` | 2026-07-16T16:01:47Z |
 | 2026 prediction | prediction-2026-08-12 | shadow-projection | PREREGISTERED | CALORIE | `c3e6841a206b8058` | 2026-07-16T16:02:00Z |
 | 2026 prediction extensions | prediction-extensions-2026-08-12 | shadow-projection | PREREGISTERED | CALORIE | `b106d2926b1bf2cf` | 2026-07-16T18:54:39Z |
-| historical universality | historical-universality | shadow-projection | 16/20 | CURE | `cdf43e80f06f10a3` | 2026-08-18T16:42:21Z |
+| historical universality | historical-universality | shadow-projection | 15/16 | CURE | `6fe49bee70289fee` | 2026-07-16T18:14:09Z |
 
-*Loaded and fingerprint-checked from a local operator path at render time.*
+*Loaded and fingerprint-checked from `~/.gaiaftcl/franklin/invariants/` at render time.*
 <!-- GAIA:END forms-registry -->
 
 Three Forms, three scopes, one law:
@@ -54,29 +54,29 @@ Three Forms, three scopes, one law:
 | Form | Corpus scope | Re-verify re-runs |
 |---|---|---|
 | `projection` (2024 benchmark) | 2024 eclipse-day + quiet controls ONLY (fp-stable as the corpus grows) | the full crucible over that scope |
-| `prediction-2026-08-12` | none yet — geometry + constants pinned | byte-exact re-derivation of the pinned text from the elements |
+| `prediction-2026-08-12` | geometry + constants pinned | byte-exact re-derivation of the pinned text from the elements |
 | `historical-universality` | EVERYTHING — all eclipses + shear negatives | the grouped multi-eclipse crucible |
 
 Every Form carries the Wittgenstein C⁴ tuple `{1/1|1/1|1/1|256/256|c1Reconvergence}`, class `shadow-projection`, and a content fingerprint over every semantics-bearing field. Live surfaces (`eclipse-watch`) re-prove the benchmark Form **every pass** and refuse on drift (LAW 3).
 
-## Component map
+## File map
 
-The substrate source is private, so this lists what each piece does rather than where it lives.
+| Piece | Path |
+|---|---|
+| Besselian elements (4 eclipses, embedded verbatim) | `Sources/HeliosphereIngest/BesselianElements.swift` |
+| Circumstance calculator + quantized timeline | `Sources/HeliosphereIngest/EclipseCircumstanceCalculator.swift` |
+| Published-circumstance fixtures (trust gate) | `Sources/HeliosphereIngest/EclipseGeometryFixtures.swift` |
+| Madrigal / GFZ / USGS / SWPC clients | `Sources/HeliosphereIngest/MadrigalClient.swift`, `GeomagIndicesClient.swift` |
+| The single float→int crossing | `Sources/HeliosphereIngest/IngestQuantizer.swift` |
+| Ledger store (V252 tables) | `Sources/HeliosphereIngest/HeliosphereStore.swift`, `Sources/GaiaFTCLCore/HeliosphereSchemaV252.swift` |
+| Fossil corpus (multi-eclipse + shear) | `Sources/HeliosphereIngest/EclipseFossilCorpus.swift` |
+| The predicate (RegionInvariant) | `Sources/InvariantCompiler/EclipseCollapsePredicate.swift` |
+| The projection runner | `Sources/InvariantCompiler/EclipseProjectionRunner.swift` |
+| CLI verbs | `Sources/GaiaFTCLCLI/Commands/HelioIngestCommand.swift`, `EclipseGeometryCommand.swift`, `EclipseInvariantCommand.swift`, `EclipseWatchCommand.swift`, `EclipseWikiRenderCommand.swift` |
+| Verify/boot seam | `Sources/GaiaFTCLCLI/Commands/InvariantVerifyCommand.swift` (`--game eclipse`) |
+| Live-loop plist (staged) | `cells/launchd/com.gaiaftcl.franklin.eclipse-watch.plist` |
 
-| Piece |
-|---|
-| Besselian elements (4 eclipses, embedded verbatim) |
-| Circumstance calculator + quantized timeline |
-| Published-circumstance fixtures (trust gate) |
-| Madrigal / GFZ / USGS / SWPC clients |
-| The single float→int crossing |
-| Ledger store (V252 tables) |
-| Fossil corpus (multi-eclipse + shear) |
-| The predicate (RegionInvariant) |
-| The projection runner |
-| CLI verbs |
-| Verify/boot seam |
-| Live-loop plist (staged) | a staged launch agent |
+**CORRECTED 2026-10-07 — the code in this map lives on branch `eclipse-2026`.** Measured with `git cat-file -e` against HEAD and against branch `eclipse-2026` (tip `3caa644dd`, 2026-08-13; `git merge-base --is-ancestor` reports it outside HEAD's ancestry): 16 of the 17 Swift paths above and the plist exist only on that branch. The 17th, `InvariantVerifyCommand.swift`, exists on HEAD and names no eclipse game. The Form ledger table above and the `GAIA` tables on the Eclipse pages are that code's historical output, dated 2026-07-16 to 2026-08-13; nothing on HEAD runs or regenerates them ([Overview — The wiki IS the experiment](Eclipse-2026-Overview)).
 
 ## Constraint compliance
 

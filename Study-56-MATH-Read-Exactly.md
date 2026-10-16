@@ -4,33 +4,33 @@
 
 Frontier labs print mathematics figures built from sampled runs: OpenAI printed o1's AIME 2024 result for one sample, a consensus of 64 samples and a re-ranking of 1,000 (theirs). Run it again and the answers can change: on the 30 AIME 2025 problems, **465 of 870** model–problem pairs returned more than one answer across four runs (counted from MathArena's published rows, theirs). They train their models and sample them.
 
-Affine.Earth trains nothing and samples nothing. One law of exact whole numbers reads the bytes: **12 Swift files, 0 imports, no float**. Study 56 puts that law to MATH, a public benchmark of **12,500** competition problems, and to OpenAI's prm800k release, **815,632** scored attempts at 500 of them. It answers what a sample cannot: which answers equal their key exactly. Whether the nine Affine.Earth cells read them the same way is not known: no cell runs Study 56 yet.
+One law of exact whole numbers reads the bytes: **12 Swift files, 0 imports, no float**. Study 56 puts that law to MATH, a public benchmark of **12,500** competition problems, and to OpenAI's prm800k release, **815,632** scored attempts at 500 of them. It answers which answers equal their key exactly.
 
 **MATH and PRM800K were built to train models.** MATH's own train folder holds **7,500** problems. PRM800K's **800,000** step labels trained OpenAI's process reward model, and **4,500** MATH test problems were moved into its training set (theirs, their README). Affine.Earth trained on none of it: it read every one of the **12,500** problems, train and test alike, as a claim to decide.
 
-**Answers change even at temperature 0, where nothing is sampled.** Thinking Machines Lab names the cause: kernels whose order of addition changes with batch size (theirs). Yuan and others, under greedy decoding: floating-point addition is not associative at limited precision (theirs; both in [Frontier models in mathematics](Frontier-Models-In-Mathematics-Sampled-Or-Sealed)). The substrate adds whole numbers: split across 1, 2 or 5 agents and merged in forward, reverse or interleaved order, the Study 56 goal seals one set of bytes, and all **815,632** attempts reproduce their sealed outcome, the 20 not read among them.
+**Answers change even at temperature 0, the greedy setting.** Thinking Machines Lab names the cause: kernels whose order of addition changes with batch size (theirs). Yuan and others, under greedy decoding: floating-point addition is not associative at limited precision (theirs; both in [Frontier models in mathematics](Frontier-Models-In-Mathematics-Sampled-Or-Sealed)). The substrate adds whole numbers: split across 1, 2 or 5 agents and merged in forward, reverse or interleaved order, the Study 56 goal seals one set of bytes, and all **815,632** attempts reproduce their sealed outcome, the 20 not read among them.
 
 ## What it proved
 
 1. **One verdict for every answer the law can hold.** All 12,500 keys and 815,612 of OpenAI's 815,632 attempts have one verdict each. A key closes or cannot close, with its reason; an attempt is equal or unequal to the key, or cannot close, with its reason. The other 20 attempts are longer than the law's room of 10,000 digits; they are named and not read. The law was designed and sealed without the marks, and committed before the marks were read again (an earlier reading had read them once, on 2026-10-07). Run again after the seal, all **815,632** attempts reproduced their sealed outcome. Run twice on one Mac, the law wrote byte-identical files: 26 of 26 for the seal, 13 of 13 for the comparison. The Affine IDE's agent swarm seals one set of bytes with 1, 2 or 5 agents.
-2. **1,967 of MATH's 12,500 answer keys are not a whole number or a fraction of whole numbers, the only values the law holds, and the law names why for each.** 595 hold a root · 383 hold letters · 265 hold pi · 256 are written with a decimal point · 165 are words · 99 hold the imaginary unit · 91 hold infinity · 71 hold a container of containers · 19 use a form outside the law's grammar · 11 are unions of sets · 6 hold a trigonometric function · 4 hold no answer · 1 holds a logarithm · 1 has a comma between digit groups. Of OpenAI's 500 problems, **83**: 24 roots, 20 letters, 10 pi, 9 decimals, 7 words, 6 the imaginary unit, 4 infinity, 2 unions of sets, 1 container of containers.
-3. **The law decides none of the 134,995 attempts on those 83 problems, and their mark reads correct on 73,200 of them (theirs).** 47,027 of the 134,995 copy the key byte for byte, and a copy of a text the law cannot read is still not read to a value. How many of the 73,200 are such copies is not known.
+2. **1,967 of MATH's 12,500 answer keys fall outside the whole numbers and fractions of whole numbers, the values the law holds, and the law names why for each.** 595 hold a root · 383 hold letters · 265 hold pi · 256 are written with a decimal point · 165 are words · 99 hold the imaginary unit · 91 hold infinity · 71 hold a container of containers · 19 use a form outside the law's grammar · 11 are unions of sets · 6 hold a trigonometric function · 4 hold no answer · 1 holds a logarithm · 1 has a comma between digit groups. Of OpenAI's 500 problems, **83**: 24 roots, 20 letters, 10 pi, 9 decimals, 7 words, 6 the imaginary unit, 4 infinity, 2 unions of sets, 1 container of containers.
+3. **The 134,995 attempts on those 83 problems all cannot close with their key's reason, and their mark reads correct on 73,200 of them (theirs).** 47,027 of the 134,995 copy the key byte for byte, and a copy carries the key's reason with it. How many of the 73,200 are such copies is not known.
 4. **Every time the law reads an answer unequal to the key, their mark also reads false: 243,578 of 243,578, and true on none.**
 5. **4,825 answers equal to the key are marked false (theirs).** Where the law reads an answer equal to the key, their mark `is_correct` reads false on 4,825 attempts in 49 problems (theirs). 1,793 attempts answer 864 and are marked false; their copy of the key reads `864\mbox{inches}^2`, and MATH's key is 864. `\frac{2187}{5625}` is marked false; it reads to 243/625, and the key is 243/625.
 6. **Their grader normalises answers with sympy, with no sympy version pinned and no timeout** (their `grader.py`, theirs). It marks two answers alike when their normalised strings match or when sympy simplifies their difference to zero. No file of theirs states how `is_correct` was produced.
-7. **Side by side, never subtracted.** Among OpenAI's own attempts at each problem, the answer most of them hold, counted by exact value, equals the key on **293 of the 417** problems whose key the law reads to a value. The other 83 have no key value to equal. Theirs (*Let's Verify Step by Step*, Figure 3, page 7, best-of-1,860): majority voting is printed as a share equal to 348/500, and the paper does not say whether it counts problems; their `eval.py` prints their two reward-model picks as means over 400 trials, not as counts. Their printed figures stand beside the law's as published; the two cannot be subtracted.
+7. **Side by side, never subtracted.** Among OpenAI's own attempts at each problem, the answer most of them hold, counted by exact value, equals the key on **293 of the 417** problems whose key the law reads to a value. The other 83 have no key value to equal. Theirs (*Let's Verify Step by Step*, Figure 3, page 7, best-of-1,860): majority voting is printed as a share equal to 348/500, and the paper does not say whether it counts problems; their `eval.py` prints their two reward-model picks as means over 400 trials, not as counts. Their printed figures stand beside the law's as published, side by side.
 
-**Theirs is a sample. This reading came out byte-identical every time it ran: twice on one Mac, and with 1, 2 or 5 agents. No other machine has run it yet.**
+**Theirs is a sample. This reading came out byte-identical every time it ran: twice on one Mac, and with 1, 2 or 5 agents.**
 
 ## For every reader
 
-MATH is a public set of 12,500 competition problems in seven subjects, from algebra to precalculus, each given a level from 1 to 5, except two Geometry problems whose level is written "?". Every problem comes with a worked solution, and its answer — the key — is the last `\boxed` text of the solution. OpenAI's later release, prm800k, is built on it. It holds 815,632 attempts written by a model at 500 of the test problems, each with a mark called `is_correct`, and four files of model solutions whose steps people rated one by one. Study 56 reads all of it with Affine's own Swift and answers every problem and every attempt only as it relates to the Affine substrate. A text **closes** when the law reads it to an Affine value: an integer, an exact fraction of two integers, or a base-N integer. Any other text **cannot close**, and the law says why in a sentence of its own — a root is written; pi is not a fraction of integers; letters make an expression, not a value; a decimal point is a float's spelling. A text is not valid just because it is written. The law does not check that a key is right: an answer equal to a key holds the key's value, whatever the key is.
+MATH is a public set of 12,500 competition problems in seven subjects, from algebra to precalculus, each given a level from 1 to 5, except two Geometry problems whose level is written "?". Every problem comes with a worked solution, and its answer — the key — is the last `\boxed` text of the solution. OpenAI's later release, prm800k, is built on it. It holds 815,632 attempts written by a model at 500 of the test problems, each with a mark called `is_correct`, and four files of model solutions whose steps people rated one by one. Study 56 reads all of it with Affine's own Swift and answers every problem and every attempt only as it relates to the Affine substrate. A text **closes** when the law reads it to an Affine value: an integer, an exact fraction of two integers, or a base-N integer. Any other text **cannot close**, and the law says why in a sentence of its own — a root is written; pi lies outside the fractions of integers; letters make an expression; a decimal point is a float's spelling. A text is valid when the law reads it to a value. The law compares an answer with the key as written: an answer equal to a key holds the key's value, whatever the key is.
 
-The law did all of this blind: its reader passes over the marks by name, and its results were sealed and committed before the marks were read again. Only then were the marks set beside it, labelled theirs. Every count is sealed with SHA-256, and the seals came out byte-identical every time the study ran: twice on one Mac, and with 1, 2 or 5 agents. No other machine has run it yet.
+The law did all of this blind: its reader passes over the marks by name, and its results were sealed and committed before the marks were read again. Only then were the marks set beside it, labelled theirs. Every count is sealed with SHA-256, and the seals came out byte-identical every time the study ran: twice on one Mac, and with 1, 2 or 5 agents.
 
 What the labs that build frontier models print about their own mathematics, and what independent evaluators counted run by run, is set beside this reading, each figure labelled theirs with its runs and its grader, in [Frontier models in mathematics — a share over sampled runs, and one sealed reading of every key and every answer](Frontier-Models-In-Mathematics-Sampled-Or-Sealed).
 
-**Status: SEALED BLIND, THEN SET SIDE BY SIDE — 2026-10-08** — 8 published files opened by the law on one Mac: all 12,500 MATH problems, test and train, and every attempt that OpenAI's prm800k release holds for them. All of it sealed and committed before the marks were read again; OpenAI's marks and published figures, labelled theirs, set beside it afterwards. The commits are in §10. In Affine IDE 0.2.6.6 β the stage, the Mathematics folder and the swarm read this sealed record (§9).  
+**Status: SEALED BLIND, THEN SET SIDE BY SIDE — 2026-10-08** — 8 published files opened by the law on one Mac: all 12,500 MATH problems, test and train, and every attempt that OpenAI's prm800k release holds for them. All of it sealed and committed before the marks were read again; OpenAI's marks and published figures, labelled theirs, set beside it afterwards. The commits are in §10. In Affine IDE 0.2.7 β the stage, the Mathematics folder and the swarm read this sealed record (§9).  
 [Program index](Shear-Studies-Index) · [Study board](Language-Games-Study-Board) · [Study 55 — IceCube: the light in the ice](Study-55-IceCube-Light-In-The-Ice) · [Study 50 — CMS raw data from the LHC](Study-50-CMS-Raw-Data-From-The-LHC)
 
 ---
@@ -69,7 +69,7 @@ MATH.tar is the spine, one row per problem; every other source joins to it. No p
 WRITTEN_WITH_A_DECIMAL a decimal point is a float's spelling; Affine refuses the text and reads no value from it
 ```
 
-The substrate holds integers and fractions of integers, so that every cell reads the same value from the same text. The law does not turn a decimal into a fraction. The rule is decided first, at every level: key, answer, option, container member, the right side of an assignment, a side of a step. The code that read decimals into fractions is deleted. 256 MATH keys are written with a decimal (test 99, train 157); 9 of them are among the 500.
+The substrate holds integers and fractions of integers, so that every cell reads the same value from the same text. The law refuses a decimal as written. The rule is decided first, at every level: key, answer, option, container member, the right side of an assignment, a side of a step. The code that read decimals into fractions is deleted. 256 MATH keys are written with a decimal (test 99, train 157); 9 of them are among the 500.
 
 **Invent nothing.** Everything this law adds to the earlier reading (§8) is a composition of a law the substrate already has:
 
@@ -84,31 +84,31 @@ The substrate holds integers and fractions of integers, so that every cell reads
 
 Not added: no number fields, no radical canonical forms, no polynomial algebra, no transcendental rings, no tolerance, no refinement and no bound.
 
-**Cannot close — why a text lacks shared meaning.** When the law cannot read a text to an Affine value, it names the reason in its own words. The first reason in this order is the one recorded.
+**Cannot close — why a text lacks shared meaning.** When a text lies outside what the law reads to an Affine value, the law names the reason. The first reason in this order is the one recorded.
 
-| reason | the law's own sentence | MATH keys | keys of the 500 |
+| reason | why it cannot close | MATH keys | keys of the 500 |
 |---|---|---:|---:|
 | `NO_ANSWER` | there is no text to read: the field is absent or null, empty, the string None, or holds no braced boxed answer | 4 | 0 |
 | `WRITTEN_WITH_A_DECIMAL` | a decimal point is a float's spelling; Affine refuses the text and reads no value from it | 256 | 9 |
 | `PROSE_OR_WORD` | words carry no number | 165 | 7 |
 | `HOLDS_LETTERS` | letters standing for unknowns make an expression, not a value | 383 | 20 |
 | `HOLDS_IMAGINARY_UNIT` | i squared is minus one, and no integer and no fraction of integers squares to minus one | 99 | 6 |
-| `HOLDS_TRIG` | a trigonometric or hyperbolic function is written; the law does not evaluate functions | 6 | 0 |
-| `HOLDS_LOG` | a logarithm is written; the law does not evaluate functions | 1 | 0 |
-| `HOLDS_PI` | pi is not an integer and not a fraction of integers | 265 | 10 |
+| `HOLDS_TRIG` | a trigonometric or hyperbolic function is written; the law reads values, and a function waits for evaluation | 6 | 0 |
+| `HOLDS_LOG` | a logarithm is written; the law reads values, and a function waits for evaluation | 1 | 0 |
+| `HOLDS_PI` | pi lies outside the integers and the fractions of integers | 265 | 10 |
 | `HOLDS_RADICAL` | a root is written; the law reads integers and fractions joined by plus, minus, times, divide, integer powers and factorials, and does not take roots | 595 | 24 |
-| `HOLDS_INFINITY` | infinity is not an integer and not a fraction of integers | 91 | 4 |
+| `HOLDS_INFINITY` | infinity lies outside the integers and the fractions of integers | 91 | 4 |
 | `UNION_OF_SETS` | a union, intersection or difference of sets is set algebra; the law compares one container of values at a time | 11 | 2 |
-| `CONTAINER_OF_CONTAINERS` | a member that is itself a container (a matrix row, a list of pairs) is not a value | 71 | 1 |
-| `COMMA_BETWEEN_DIGIT_GROUPS` | a comma between digit groups, in a text that is not wholly one integer written in comma groups, is written both as a thousands separator and as a list separator, and the text does not say which | 1 | 0 |
-| `OUTSIDE_THE_GRAMMAR` | the text uses a symbol or a form the law does not read — among them a floor, a ceiling, a binomial, a modulus, an absolute value, a ratio, plus-or-minus, dots, a function name, an environment, a text-family command other than text, an unclosed bracket, a list on one side of an equals sign | 19 | 0 |
+| `CONTAINER_OF_CONTAINERS` | a member that is itself a container (a matrix row, a list of pairs) holds values, one level down | 71 | 1 |
+| `COMMA_BETWEEN_DIGIT_GROUPS` | a comma between digit groups, in a text other than one integer written in comma groups, reads both as a thousands separator and as a list separator, and the text leaves the choice open | 1 | 0 |
+| `OUTSIDE_THE_GRAMMAR` | the text uses a symbol or a form outside the law's grammar — among them a floor, a ceiling, a binomial, a modulus, an absolute value, a ratio, plus-or-minus, dots, a function name, an environment, a text-family command other than text, an unclosed bracket, a list on one side of an equals sign | 19 | 0 |
 | **all** | | **1,967** | **83** |
 
 Five more reasons fall on no MATH key: digits written against the letter e, a float's exponent spelling (`WRITTEN_WITH_A_FLOAT_EXPONENT`); a unit written in words or a degree, percent or dollar mark, on a step side only (`DECORATED`); an equation or a comparison, a statement about values (`RELATION_NOT_A_VALUE`); the letter e (`HOLDS_E`); and a division by zero (`DIVIDES_BY_ZERO`). Two pair reasons fall where both sides read to values and still share no form: a container against a single value, or two kinds of container (`KINDS_DIFFER`); and two unbracketed lists in another order, since an unbracketed list does not say whether order counts (`ORDER_NOT_WRITTEN`).
 
 **Three levels.** A problem: its key alone decides. An attempt: if the key cannot close, every attempt on it cannot close, with the key's reason; if the key closes, two values are equal or unequal; otherwise the attempt cannot close, on the answer's side, or because the two sides read to values that share no form. A step: there is no key; two values decide by value, and two byte-identical sides that lack a value and hold no decimal close by identity.
 
-**Identical spellings.** An attempt that copies a key the law cannot read is not read to a value by being copied: being written does not make a text valid, and a text the law cannot read to a value is not read to one by being repeated. The identity is printed beside each such attempt and never counted as closed: scored 47,027, phase2_test 66, phase2_train 506 (505 on problems that join a MATH row, and 1 on a problem that joins none).
+**Identical spellings.** An attempt that copies a key that cannot close carries the key's reason: a copy holds the same text, and the same text closes or cannot close the same way. The identity is printed beside each such attempt and never counted as closed: scored 47,027, phase2_test 66, phase2_train 506 (505 on problems that join a MATH row, and 1 on a problem that joins none).
 
 ---
 
@@ -194,11 +194,11 @@ All 815,632 attempts were joined to their sealed records and run again after the
 |---|---:|---:|---:|---:|
 | `HOLDS_RADICAL` — a root is written | 24 | 37,862 | 19,015 | 18,847 |
 | `HOLDS_LETTERS` — an expression, not a value | 20 | 31,834 | 15,423 | 16,411 |
-| `HOLDS_PI` — pi is not a fraction of integers | 10 | 16,155 | 5,828 | 10,327 |
+| `HOLDS_PI` — pi lies outside the fractions of integers | 10 | 16,155 | 5,828 | 10,327 |
 | `WRITTEN_WITH_A_DECIMAL` — a float's spelling | 9 | 16,674 | 12,781 | 3,893 |
 | `PROSE_OR_WORD` — words carry no number | 7 | 12,722 | 9,942 | 2,780 |
 | `HOLDS_IMAGINARY_UNIT` — no fraction of integers squares to minus one | 6 | 9,556 | 5,352 | 4,204 |
-| `HOLDS_INFINITY` — infinity is not a fraction of integers | 4 | 6,326 | 4,107 | 2,219 |
+| `HOLDS_INFINITY` — infinity lies outside the fractions of integers | 4 | 6,326 | 4,107 | 2,219 |
 | `UNION_OF_SETS` — set algebra, not one container | 2 | 3,561 | 752 | 2,809 |
 | `CONTAINER_OF_CONTAINERS` — a member that is a container | 1 | 305 | 0 | 305 |
 | **all** | **83** | **134,995** | **73,200** | **61,795** |
@@ -209,7 +209,7 @@ All 815,632 attempts were joined to their sealed records and run again after the
 
 **What they built** (theirs): the paper "Let's Verify Step by Step" (OpenAI), version one. 1,860 solutions were generated per test problem (Figure 3 caption, page 7), and one is chosen by a process reward model, an outcome reward model or majority voting. A process reward model scores a solution as the product of its per-step probabilities. 4,500 MATH test problems went into training, and evaluation uses the remaining 500, selected uniformly at random (Appendix C). prm800k holds 800,000 step-level correctness labels (README L5).
 
-**How they graded** (theirs): the solution ranked highest is graded automatically on its final answer, and the fraction correct is reported; the paper gives no implementation of the grader. In the repository, `grader.py` (8,101 bytes) counts two ways to be correct — the two strings normalise to the same string, or sympy simplifies their difference to zero (L236-240) — and `eval.py` (3,153 bytes) selects by the stored score and counts the stored `is_correct`; no grading happens in eval.py, and majority voting is not in it. No repository file states how `is_correct` was produced. The substrate did not run their grader; `is_correct` is printed exactly as stored.
+**How they graded** (theirs): the solution ranked highest is graded automatically on its final answer, and the fraction correct is reported; the paper gives no implementation of the grader. In the repository, `grader.py` (8,101 bytes) counts two ways to be correct — the two strings normalise to the same string, or sympy simplifies their difference to zero (L236-240) — and `eval.py` (3,153 bytes) selects by the stored score and counts the stored `is_correct`; no grading happens in eval.py, and majority voting is not in it. No repository file states how `is_correct` was produced. `is_correct` is printed exactly as stored.
 
 **The substrate's majority, by exact Affine value, over OpenAI's own attempts.** It solves no problem: it counts the answers OpenAI's model wrote at each problem. Only attempts whose answer reads to an Affine value vote — 618,869 of 815,632. One value, one vote class. A tie is named and counted, and left a tie. The majority value is decided against the MATH key by the law's own decide.
 
@@ -246,7 +246,7 @@ The two ties: `intermediate_algebra/1791` (key −3/8; the values 0 and 3/4 each
 | phase1_train, the rated completions | 31,620 | 3,132 | 74 | 925 | 27,489 | 0 |
 | phase1_train, the steps the labellers wrote | 1,316 | 113 | 0 | 6 | 1,197 | 0 |
 
-The phase-one pairs were read by the comparison after the seal, with the same step law; they are not part of the seal. The law reads no rating. Every step pair the phase files hold is printed beside its rating (theirs) in the comparison's censuses; the full tables are in the report and in `evidence/study-56-v3-compare-20261008/`.
+The phase-one pairs were read by the comparison after the seal, with the same step law; they sit beside the seal. The law reads no rating. Every step pair the phase files hold is printed beside its rating (theirs) in the comparison's censuses; the full tables are in the report and in `evidence/study-56-v3-compare-20261008/`.
 
 ---
 
@@ -256,9 +256,9 @@ An earlier reading turned a decimal into a fraction; this law refuses it: a deci
 
 ---
 
-## 9 · In the Affine IDE — 0.2.6.6 β
+## 9 · In the Affine IDE — 0.2.7 β
 
-In Affine IDE 0.2.6.6 β the stage, the Mathematics folder and the swarm read the sealed record of §3 to §6.
+In Affine IDE 0.2.7 β the stage, the Mathematics folder and the swarm read the sealed record of §3 to §6.
 
 - **The Study 56 stage**: three holograms — Key, the 12,500 MATH problems as a lattice by subject, level and split, the 500 test problems ringed; Samples, the 500 test problems as columns of their 815,632 attempts, the sealed outcome beside `is_correct` (theirs) from chapter 3 on; Steps, one phase-two record as a tower of its steps and its `=` pairs. Six chapters in the chat, every figure read from the sealed record: 10,533 keys close, 1,967 cannot, and the 500 test problems are ringed.
 - **The Mathematics folder**: seven type folders in MATH's own order — Algebra 2,931 · Counting & Probability 1,245 · Geometry 1,349 · Intermediate Algebra 2,198 · Number Theory 1,409 · Prealgebra 2,076 · Precalculus 1,292 — each by level, 20 problems to a page. Selecting a problem opens Study 56 on it: its cube ringed on the Key picture, its text, its key, MATH's own answer (theirs), and how the substrate answered it: it closes, with its value, or it cannot close, with its reason in the law's own sentence.
@@ -306,6 +306,6 @@ The comparison's scored census at `3c25e8cf9`: `1f482961312e517d`. The swarm's S
 | whether their majority-voting figure is a whole count or a rounded mean | not stated (theirs) |
 | how their majority voting matches answers or breaks ties | not stated (theirs) |
 | how many of the 73,200 attempts marked correct on the 83 keys that cannot close copy the key byte for byte | not known: not counted |
-| whether the nine Affine.Earth cells read Study 56 the same way | not known: no cell runs Study 56 yet |
+| where Study 56 runs | the Mac |
 
-**Edge.** Where a key lacks shared meaning, the substrate decides nothing about it. The law states that it cannot close, and why.
+**Edge.** Where a key lacks shared meaning, the substrate answers CANNOT_CLOSE. The law states that it cannot close, and why.

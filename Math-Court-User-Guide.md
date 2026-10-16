@@ -9,9 +9,11 @@ The court lives on affine.earth. This git is the bind. You POST decimal strings.
 
 Full walk with source: [Example app user guide](Math-Court-Example-App) · marketing: [Math Court on Glama](Affine-Math-Court-Glama) · [algorithm inventory](Quantum-Algorithms-Inventory)
 
+> **Before you build a call from a `may_ingest` list:** the grader is keyed by DOMAIN while `may_ingest` is published per ROLE, so sixteen of the ninety-three roles publish a field set their own grader refuses — post exactly what `health.trialist` advertises and you are refused for `mass_milli`. The affected roles and the workaround are in [MCP court validation, 2026-09-02](MCP-Court-Validation-2026-09-02#4-present-at-head--a-roles-published-contract-its-own-grader-refuses).
+
 ---
 
-## 1. Bind in Cursor, Claude, or VS Code
+## 1. Bind in your MCP host (Cursor, VS Code, Zed)
 
 Copy [`clients/math-court-mcp/configs/cursor.mcp.json`](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/blob/main/clients/math-court-mcp/configs/cursor.mcp.json):
 
@@ -95,7 +97,7 @@ Locked: `AFFINE_JZ_SHEAR_ZERO`.
 
 ## 6. What LIVE and LEARN mean
 
-The example app prints **LIVE** when the cell accepted the string and returned a court status that is not `REFUSED_*`. **LEARN** means the payload or the transport missed. Eclipse and EHT can return `MISS` and still be LIVE — the appointment was graded; it was not met.
+The example app prints **LIVE** when the cell accepted the string and returned a court status outside `REFUSED_*`. **LEARN** means the payload or the transport missed. Eclipse and EHT can return `MISS` and still be LIVE — the appointment was graded, and missed.
 
 ## 6b. The Coding Court is on the same endpoint
 
@@ -116,4 +118,4 @@ Live proof (lists tools, invokes Studies 11–13 + 22–25 fixtures, fails on dr
 bash clients/math-court-mcp/prove-live-court.sh
 ```
 
-Python / JS / LangChain / LlamaIndex / CrewAI / AutoGen / OpenAI tools stay in [`clients/math-court-mcp/`](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp). They POST. They do not evaluate a lattice. If a wrapper grows a second law, delete it.
+Python / JS / LangChain / LlamaIndex / CrewAI / AutoGen / OpenAI tools stay in [`clients/math-court-mcp/`](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp). They POST; the court evaluates. If a wrapper grows a second law, delete it.

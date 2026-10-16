@@ -1,16 +1,16 @@
-# Study 21 — Stellar dynamo shear (integer step court)
+# Study 21 — Stellar dynamo (integer step court)
 
 **Status: LAW FROZEN + LIVE CLAIM — 2026-08-25 · integer step court, not a Kepler/TESS observation**  
-**Lead corpus (read first):** [Impact study — the stellar dynamo kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot)  
-**Program:** [Language-games study board](Language-Games-Study-Board) · [Death of continuous shear](Death-of-Continuous-Shear) · [Fourier Phantom](Impact-Study-Fourier-Phantom)
+**Impact page:** [Impact study — stellar dynamo](Impact-Study-Stellar-Dynamo-Kill-Shot)  
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Integer courts across domains](Death-of-Continuous-Shear) · [Impact study — Studies 11, 12, 13](Impact-Study-Fourier-Phantom)
 
-This study is the kill shot against the continuum. Astrophysicists have been wrestling with this exact anomaly—which they term “weakened magnetic braking”—for years. They built gyrochronology on a continuous curve that assumes stellar rotation slows down indefinitely. When asteroseismology revealed that older stars rotate much faster than these continuous models predict, the community was forced to invent a “critical Rossby number” to explain a sudden collapse of the global dynamo. They are patching a broken continuous PDE with synthetic variables.
+The `dynamo` court reads four integers — a linking position \(L(w)=(q,r)\in\mathbb{Z}^2\) and a rational step \(n/d\) with \(d>0\) — and answers WIN when they are exact `Int64` values (and, when a `cited_id` is presented, equal to the cited fixture). It reads no light curve and no field strength, and it computes no stellar quantity.
 
-The architecture proof is on the [kill-shot page](Impact-Study-Stellar-Dynamo-Kill-Shot). This charter names the old equations, the new law, the IDE hash, and the honest court grade.
+CORRECTED 2026-10-07 — this page called the study a kill shot against the continuum, named gyrochronology and continuous MHD as dead equations, and stated that a middle-aged star's magnetic transition is a deterministic integer step function. No substrate computation produced those statements: the court checks the shape of four integers and nothing stellar. They are removed.
 
 | Surface | URL / key | Grade |
 |---|---|---|
-| Kill-shot narrative | [Impact-Study-Stellar-Dynamo-Kill-Shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · [affine story](https://affine.earth/language-game/#story/Impact-Study-Stellar-Dynamo-Kill-Shot) | lead corpus |
+| Impact page | [Impact study — stellar dynamo](Impact-Study-Stellar-Dynamo-Kill-Shot) · [affine story](https://affine.earth/language-game/#story/Impact-Study-Stellar-Dynamo-Kill-Shot) | context |
 | Claim UI | https://affine.earth/language-game/study-21-dynamo.html | POST `dynamo` ingest |
 | IDE | https://affine.earth/language-game/ide.html#stellar-dynamo | integer `q`,`r`,`n`,`d` |
 | Look | https://affine.earth/language-game/#researcher | GET only |
@@ -18,52 +18,36 @@ The architecture proof is on the [kill-shot page](Impact-Study-Stellar-Dynamo-Ki
 | Affine story | https://affine.earth/language-game/#story/Study-21-Stellar-Dynamo-Shear | this charter |
 | GitHub | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/Study-21-Stellar-Dynamo-Shear | door |
 
-Walk: tap **Z2_a2b (0,1) + 1/2** → WIN; **Refuse example** → `k=0.15` `REFUSED_FLOAT` — [Low-friction user flows](Low-Friction-User-Flows.md#stellar-dynamo--integer-step).
+Walk: tap **Z2_a2b (0,1) + 1/2** → WIN; **Refuse example** → `k=0.15` `REFUSED_FLOAT` — [Low-friction user flows](Low-Friction-User-Flows#stellar-dynamo--integer-step).
 
 This study has a court. It is **not OPEN**. OPEN stays 03 / 05 / 08.
 
-**Affine does not write a sealed Kepler / TESS observation.** Affine does not invent a star’s measured \(B\). File-only HTML is not the court. Apex POST this hour: HTTP 200 WIN `STUDY21_DYNAMO_INTEGER_STEP` linking `(0,1)` spin `1/2`. `k=0.15` → HTTP 400 `REFUSED_FLOAT`.
+**Affine grades the integer link and the rational step.** The court is the live route. Apex POST: HTTP 200 WIN `STUDY21_DYNAMO_INTEGER_STEP` linking `(0,1)` spin `1/2`; `math_court` `dynamo` with the fixture answered the same structuredContent on 27/27 calls across the nine cells (measured 2026-10-07). `k=0.15` → HTTP 400 `REFUSED_FLOAT`.
 
 ---
 
-## Cited old court (fetched 2026-08-25)
+## Cited literature (theirs)
 
-| Paper | DOI | What they said |
+| Paper | DOI | What they publish |
 |---|---|---|
-| van Saders et al., Nature **529**, 181 (2016) | [10.1038/nature16168](https://doi.org/10.1038/nature16168) | Gyrochronology fails for old asteroseismic field stars. They postulate angular-momentum loss ceases above \(Ro_{\mathrm{crit}}=2.16\pm 0.09\). |
-| Metcalfe, Egeland & van Saders, ApJL **826**, L2 (2016) | [10.3847/2041-8205/826/1/L2](https://doi.org/10.3847/2041-8205/826/1/L2) | Same transition at \(Ro\sim 2\). Sun may be in a dynamo transition. |
+| van Saders et al., *Weakened magnetic braking as the origin of anomalously rapid rotation in old field stars*, Nature **529**, 181 (2016) | [10.1038/nature16168](https://doi.org/10.1038/nature16168) | Asteroseismic ages and rotation periods of old field stars; they postulate that angular-momentum loss ceases above \(Ro_{\mathrm{crit}}=216/100\pm 9/100\). |
+| Metcalfe, Egeland & van Saders, *Stellar Evidence that the Solar Dynamo May Be in Transition*, ApJL **826**, L2 (2016) | [10.3847/2041-8205/826/1/L2](https://doi.org/10.3847/2041-8205/826/1/L2) | A transition at \(Ro\sim 2\); the Sun may be in a transitional phase. |
 
-Those numbers are **theirs**. They are not Affine CALORIE keys.
+Those numbers are **theirs**. They are cited as theirs. Provenance gap: the papers were cited by DOI on 2026-08-25; no fetched bytes or sha256 are recorded. Two fetches of each DOI landing page on 2026-10-08 returned different bytes (nature.com 364,733 and 364,731 B; iopscience.iop.org 173,686 B both times with two different sha256), so neither landing page can be pinned by digest.
 
 ---
 
-## 1.5 Stellar Magnetism & Dynamo Evolution — dead as a continuous decay curve
-
-**Old (continuum court):**
+## What the court reads
 
 \[
-\frac{\mathrm{d}\omega}{\mathrm{d}t} = -k\,\omega^{a},\qquad
-\frac{\partial B}{\partial t}=\nabla\times(u\times B)+\eta\nabla^{2}B
+L(w)=(q,r)\in\mathbb{Z}^{2},\qquad \text{spin step } \frac{n}{d}\in\mathbb{Q},\ d>0
 \]
 
-Gyrochronology and continuous MHD. Spin decay and dynamo braking as continuous DEs in IEEE-754.
+- **Linking position:** the fixture's \((q,r)=(0,1)\) is computed by the Study 13 law — `ConnesPresentation.cyclicZ2.relatorReduced(a·a·b).linkingPosition()` — the same law the algebra court grades `Z2_a2b` with ([Study 13](Study-13-Connes-Rigidity-Shear)).
+- **Rational step:** \(n/d\) is reduced by \(\gcd(|n|, d)\) and returned as `spin_reduced`; the fixture's \(1/2\) is a chosen step, not a measured spin.
+- **Checks on WIN:** `q,r,n,d exact Int64` · `d > 0` · `n/d reduced by gcd` · the cited-integer equality when a `cited_id` is presented. The answer's `check` field lists them.
 
-**Why inaccurate (The Shear):**
-
-\(B\) treated as a \(C^{\infty}\) vector field in a fluid. When a middle-aged star crosses a discrete topological threshold, spin leaves the fitted float curve (\(e^{-kt}\) / power law). Continuous astro labels this “broken spin-down” / “dynamo collapse” / “weakened magnetic braking.” The collapse is debris of a shearing float PDE that cannot step discretely.
-
-**New (lattice court):**
-
-\[
-\text{Magnetic State}=L(w)=(q,r)\in\mathbb{Z}^{2},\qquad W_{n}=\Bigl(\frac{n}{d}\Bigr)^{n}\in\mathbb{Q}
-\]
-
-- **Topological invariant:** stellar magnetic topology is an exact integer linking class on the orientable 8D flat torus. Dipole→multipole is a discrete Jordan swap, not continuous field attenuation.
-- **Discrete braking:** angular momentum steps in exact rationals \(n/d\), unbounded string/limb so register-width does not shear.
-- **Polytope plasma volume:** convective zone mass and flux linkage as Ehrhart \(\Delta^{8}h(0)/8!\) — [Study 11](Study-11-Ehrhart-Volume-Shear). Cross-see [Study 12](Study-12-Quantum-Parallel-Repetition-Shear) for \(W_n\) and [Study 13](Study-13-Connes-Rigidity-Shear) for \(L(w)=(q,r)\).
-
-**Proves:** Middle-aged stellar magnetic transition is a deterministic integer step function.  
-**Solves:** The “solar midlife crisis” phantom and artificial dynamo breakdown terms — as a court.
+Cross-see [Study 12](Study-12-Quantum-Parallel-Repetition-Shear) for exact rational rates and [Study 11](Study-11-Ehrhart-Volume-Shear) for Ehrhart counts.
 
 ---
 
@@ -79,7 +63,7 @@ Gyrochronology and continuous MHD. Spin decay and dynamo braking as continuous D
 | `source` + `role` | required | empty source → HTTP 400 `REFUSED_UNATTRIBUTED` |
 
 IEEE payload (`k=0.15`, `omega=1.2`, `eta=0.01`) → HTTP 400 `REFUSED_FLOAT`.  
-Dead-equation keys `k` / `omega` / `eta` / `rossby` even as integers → `REFUSED_NO_STD`.
+Keys outside the court's reading — `k` / `omega` / `eta` / `rossby` and the rest of `StellarDynamoCourt.mhdKeys` — answer `REFUSED_NO_STD` even as integers.
 
 ---
 
@@ -87,7 +71,7 @@ Dead-equation keys `k` / `omega` / `eta` / `rossby` even as integers → `REFUSE
 
 | cited_id | Integers | Source |
 |---|---|---|
-| `z2-a2b-half-step` | \((q,r)=(0,1)\) · \(n/d=1/2\) | [Study 13](Study-13-Connes-Rigidity-Shear) word `Z2_a2b` linking `(0,1)` plus a well-formed rational half-step |
+| `z2-a2b-half-step` | \((q,r)=(0,1)\) · \(n/d=1/2\) | [Study 13](Study-13-Connes-Rigidity-Shear) word `Z2_a2b` linking `(0,1)`, computed by the Study 13 law, plus a chosen rational half-step |
 
 No Kepler / TESS \(B\) is invented. Study 09 convective is LIVE and is a **different** court — [Study 09](Study-09-Global-Convective-Bond).
 
@@ -115,23 +99,9 @@ No Kepler / TESS \(B\) is invented. Study 09 convective is LIVE and is a **diffe
 
 ---
 
-## Section 6 row
+## What this page does
 
-| Domain | Equation that is no longer a court | Why | New equation / law | What it solves |
-|---|---|---|---|---|
-| Astrophysics (Dynamo) · Study 21 | Continuous MHD & Gyrochronology (\(\mathrm{d}\omega/\mathrm{d}t=-k\omega^{a}\)) | Float curve fits miss discrete topological phase steps | \(L(w)=(q,r)\in\mathbb{Z}^{2}\) + rational spin steps · this charter | Dynamo “collapse” / solar anomaly phantoms |
+- Grades the integer linking \((q,r)\) and the rational spin step \(n/d\)
+- Keeps Study 09 convective containment on its own court and OPEN on 03 / 05 / 08
 
-Landed also on [Impact-Study-Death-of-Continuous-Shear §6](Impact-Study-Death-of-Continuous-Shear.md#6-one-table--old-equation-why-dead-what-replaces-it) and the [kill-shot page](Impact-Study-Stellar-Dynamo-Kill-Shot.md#section-6-row).
-
----
-
-## What this page does not do
-
-- Does not invent Rife-style efficacy (that is Study 20)
-- Does not invent a Kepler / TESS light-curve CALORIE
-- Does not invent a star’s measured \(B\)
-- Does not conflate MHD with Study 09 convective containment
-- Does not fill OPEN 03 / 05 / 08
-- Does not host occupancy / docking
-
-Swift: the shipped substrate · domain `dynamo`.
+Swift: `cells/xcode/Sources/InvariantCompiler/StellarDynamoCourt.swift` · domain `dynamo` in `LatticeDomainIntegration.swift`.

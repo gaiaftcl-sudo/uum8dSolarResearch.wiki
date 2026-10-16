@@ -46,7 +46,7 @@ This page is the research foundation of the experiment: what the 2026 eclipse is
 
 **Norwich, Connecticut** — the home station — sees a shallow **~13.2% partial** with the Sun ~60° high at maximum 17:55:20 UT (1:55 PM EDT). That is a fundamentally different physical regime from totality: far too weak for a detectable local TEC signature, so Norwich (and Millstone Hill, 15.9%) are the **declared below-threshold control channel** of the 2026 prediction — a falsifiable claim in its own right. The science payload comes from the totality path: Iceland and Spain.
 
-**Path geometry caveat:** 2026 is a high-latitude, low-Sun (+25.8°), near-sunset-over-Europe event; the 2017/2024 references are mid-latitude, high-Sun US events. Quantitative transfer of depletion magnitudes is approximate — which is exactly why the pre-registered law audits a *relation* (depletion commensurate with obscuration), not an absolute number.
+**Path geometry:** 2026 is a high-latitude, low-Sun (+25.8°), near-sunset-over-Europe event; the 2017/2024 references are mid-latitude, high-Sun US events. Quantitative transfer of depletion magnitudes is approximate — which is exactly why the pre-registered law audits a *relation* (depletion commensurate with obscuration), not an absolute number.
 
 ## 2. What a total eclipse measurably does to the ionosphere
 
@@ -86,21 +86,20 @@ The corpus below is the substrate's own end-to-end measurement — public raw ar
 | 2024-04-08 | mazatlan | 18:05:00 UT | 970682 | 323319 | 333 | 3.3 |
 | 2024-04-08 | millstone | 19:17:05 UT | 801464 | 419091 | 522 | 3.3 |
 | 2024-04-08 | norwich | 19:17:06 UT | 801484 | 426439 | 532 | 3.3 |
-| 2026-08-12 | latrabjarg | 17:40:00 UT | 915557 | 293964 | 321 | 2.7 |
 
 *Coupling = depletion·1000 ÷ obscuration at the projected second (exact integer). The 2026 expectation inherits this measured range: at totality (obs = 10⁶ ppm) expect depletion between the table's min and max coupling ‰ of baseline; the frozen law audits at ≥ 3·obs/10.*
 <!-- GAIA:END empirical-coupling -->
 
 See [Historical corpus](Eclipse-2026-Historical-Corpus) for the full per-eclipse picture and [Benchmark results](Eclipse-2026-Benchmark-Results) for the sealed 2024 verdict.
 
-## 4. The reference storms (the data that shears naive models)
+## 4. The reference storms (storm days paired with eclipse geometry)
 
-A geomagnetic storm moves TEC as violently as an eclipse — without a shadow. Any model that detects eclipses by "TEC dropped" false-positives on storm days. The two canonical references:
+A geomagnetic storm moves TEC as much as an eclipse — without a shadow. On the 2024-05-11 storm day the frozen law's magnitude clause fired at all seven stations ([Storm days](Eclipse-2026-Model-Shear)). The two reference storms:
 
 - **May 10–11, 2024 "Gannon" superstorm:** minimum **Dst −412 nT** — the most intense G5 storm since March 1989; Kp reached 9 twice and stayed ≥8 for 24 hours; daily Ap 273; magnetosphere compressed to ~5 R_E; aurora to Texas, Florida, Spain, Italy. Driven by successive CMEs from AR13664 (incl. an X5.8 flare). Magnitude a 1-in-12.5-year event, duration 1-in-41-year (Elvidge & Themens 2025).
 - **October–November 2003 "Halloween" storms:** Dst −383 nT (Oct 30) and −422 nT (Nov 20); dayside TEC **increases of ~40% (Oct 29) and ~250% (Oct 30)** within hours via prompt-penetration electric fields — the "daytime super-fountain" (~900% electron-content increase above CHAMP altitude); the Oct 28 X17 flare alone stepped TEC ~30% (~25 TECU) in ~15 min.
 
-Both storms' TEC days are ingested into the ledger; the Gannon days form the **shear-negative fossils** — see [Model shear](Eclipse-2026-Model-Shear). The 2026 operational rule is pre-registered: **max Kp > 4 disqualifies a day from any baseline**, and eclipse-day est-Kp ≥ 5 flags the storm pivot (the path-station resolution still runs; the interpretation gains a storm annotation and the storm archives become the science channel).
+Both storms' TEC days are ingested into the ledger; the Gannon days form the **shear-negative fossils** — see [Storm days](Eclipse-2026-Model-Shear). The 2026 operational rule is pre-registered: **max Kp > 4 disqualifies a day from any baseline**, and eclipse-day est-Kp ≥ 5 flags the storm pivot (the path-station resolution still runs; the interpretation gains a storm annotation and the storm archives become the science channel).
 
 ## 5. Solar-cycle context — why history spans three regimes
 
@@ -109,14 +108,14 @@ Both storms' TEC days are ingested into the ledger; the Gannon days form the **s
 - **2024-04-08** sat near **SC25 maximum**.
 - **2026-08-12** sits **near/just past SC25 maximum**: per NOAA SWPC (Jan 30, 2026), SC25 likely reached the highest sunspot number in over 20 years — WDC-SILSO's initial daily estimate for Aug 8 was **299** (SWPC non-official estimate 337, a value unseen since March 2001). SC25 ran ~31% above SC24 at the equivalent point.
 
-Consequences: 2026 background TEC and day-to-day variability resemble 2024, not 2017 — the noise floor is high, storm probability was elevated (August 12 itself resolved geomagnetically quiet), and the cross-cycle corpus (same law, three regimes) is precisely what bounds how much of the eclipse signature survives regime change.
+Consequences: 2026 background TEC and day-to-day variability will resemble 2024, not 2017 — the noise floor is high, storm probability is elevated, and the cross-cycle corpus (same law, three regimes) is precisely what bounds how much of the eclipse signature survives regime change.
 
 ## 6. Live context
 
 <!-- GAIA:BEGIN live-status -->
-- Latest SWPC estimated Kp in ledger: 1.33 at 2026-08-18 11:36:00 UT
-- Latest GFZ definitive/nowcast Kp day in ledger: 2026-08-12
-- Latest magnetometer capture: BOU H at 2026-08-18 11:36:00 UT
+- Latest SWPC estimated Kp in ledger: 0.33 at 2026-07-17 10:38:00 UT
+- Latest GFZ definitive/nowcast Kp day in ledger: 2024-05-11
+- Latest magnetometer capture: BOU H at 2026-07-17 10:39:00 UT
 
 *Ledger-borne (renders identically until the next ingest).*
 <!-- GAIA:END live-status -->

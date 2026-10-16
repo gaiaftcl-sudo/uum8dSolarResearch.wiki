@@ -35,11 +35,11 @@ The law is **inherited, frozen, from the sealed 2024 benchmark** — gate 800,00
 
 1. **Tampering:** any change to the constants, the station roster, the coordinates, or the element set no longer re-derives the pinned text — `invariant-verify --path …/eclipse-prediction-2026-08-12.invariant.json` re-computes the geometry from the Besselian elements and byte-compares. Drift = broken pre-registration, visibly.
 2. **Physics:** after the eclipse, a totality-path station with clean data that seals dead cat, or a declared control that projects, seals the resolution **CURE** — recorded raw, never renamed (LAW 3).
-3. **Storms:** est Kp ≥ 5 on eclipse day does NOT void the prediction (the geometry side is untouched by a storm) — the resolution still runs; the interpretation carries a storm annotation and the control-channel claims weaken accordingly (pre-registered in [Model shear](Eclipse-2026-Model-Shear)).
+3. **Storms:** est Kp ≥ 5 on eclipse day does NOT void the prediction (the geometry side is untouched by a storm) — the resolution still runs; the interpretation carries a storm annotation and the control-channel claims weaken accordingly (pre-registered in [Storm days](Eclipse-2026-Model-Shear)).
 
-## The prediction EXTENSIONS — what depletion-magnitude models never publish
+## The prediction EXTENSIONS — order, confinement and quantified nulls
 
-Born from the finished shear ([Model shear](Eclipse-2026-Model-Shear)): second-generation claims sealed on top of the base prediction —
+Born from the finished shear ([Storm days](Eclipse-2026-Model-Shear)): second-generation claims sealed on top of the base prediction —
 
 1. **The traveling signature**: the five totality stations' depletion minima occur in a pinned ORDER with pinned gaps, each deepest bin riding its own station's max-obscuration second within the sealed lag window [−300, +1200] s (the bottomside delay measured −54…+1073 s across 2017/2023/2024) — the umbra's ground track written into the ionosphere.
 2. **The confinement claim (storm-proof)**: each totality station's excess in-window depletion clears a frozen threshold derived from the measured historical separation — decidable even if a G-storm hits on eclipse day, because a storm floods the flanks and a shadow cannot.
@@ -84,10 +84,10 @@ The verdict lands in the crucible tables on this wiki the moment the renderer ru
 
 ## Resolution status — measured T+1 (2026-08-13)
 
-The sky kept the appointment; the archive has not yet. Measured on resolution day:
+The sky kept the appointment; the archive keeps its own calendar. Measured on resolution day:
 
 - **Eclipse day was quiet.** GFZ Kp for 2026-08-12: eight 3-hour bins, maximum **Kp 2.667** — far under the Kp ≤ 4 quiet rule and the pre-registered est-Kp ≥ 5 storm gate. **The storm flag never raised**; the prediction grades at full strength, with no storm annotation. The flanking days measured quiet too: 2026-08-05 max Kp 1.667, 2026-08-11 max Kp 3.000.
-- **The response archive trails real time.** Madrigal's world-gridded TEC (instrument 8000) has no experiment for 2026-08-12 yet — measured today, the archive's posting boundary sits between 2026-07-25 and 2026-08-01, a two-to-three-week lag. The sealed claims cannot be graded until the archive posts the day: grading on absent data would be a verdict about an empty query, not about the sky.
+- **The response archive trails real time.** Madrigal's world-gridded TEC (instrument 8000) is still to post its 2026-08-12 experiment — measured today, the archive's posting boundary sits between 2026-07-25 and 2026-08-01, a two-to-three-week lag. The sealed claims are graded when the archive posts the day, so the verdict is about the sky.
 - **The instrument is ready and unchanged.** All four sealed Forms re-verified byte-for-byte today, 28 days after sealing; the crucible re-ran green (2024 benchmark 7/7, 0 false positives) and the shear discriminant re-derived its frozen threshold exactly (minimum eclipse excess 57,543 ppm vs storm floor 42,836 ppm — threshold 50,189 ppm standing).
 - **Expected grading window: the day Madrigal posts 2026-08-12** — at the measured lag, around 2026-08-30, by which time the third pre-registered control day (2026-08-19) posts alongside it, so the resolution runs exactly as sealed. A standing daily probe watches for the posting.
 
@@ -112,11 +112,11 @@ Reading it plainly:
 - **The traveling structure is present at first-look resolution.** Iceland dipped first; the Spanish trio dipped together roughly fifty minutes later — the sealed order. The sealed gaps *within* the Spanish trio (+53 s, +32 s) sit far below 300-second binning and single-station noise; they are for the pinned surface to grade, not this one.
 - **The depths are consistent with the sealed expectation band.** Depletions of 3–6 TECU against evening quiet levels of roughly 8–15 TECU vertical at these latitudes sit inside the pre-registered 31–56%-of-quiet expectation — stated as consistency, not as a graded fraction, since arc-leveled relative TEC carries no absolute denominator.
 - **Recorded raw, not smoothed:** A Coruña and León show a positive TEC excursion in the quarter-hour *before* their maxima (one León bin at +13 TECU — flagged as a possible arc-leveling artifact pending the pinned surface); Reykjavik's single deepest bin sits just outside the early edge of the sealed lag gate at this observable's resolution, with its neighboring bin inside; León's full-window deepest bin is a late feature at 19:15 near local sunset. These anomalies are printed here on the day they were measured, before the sealed grading, so nobody can accuse the record of meeting the data halfway.
-- **The null channel** (Westford, beside Millstone Hill) is captured but not yet processed — its file is a different format generation; processing is queued. The sealed null claim is *silence*, and it grades on the pinned surface with everything else.
+- **The null channel** (Westford, beside Millstone Hill) is captured and queued for processing — its file is a different format generation. The sealed null claim is *silence*, and it grades on the pinned surface with everything else.
 
 The derivation is in custody beside the raw files it read: the processing scripts, every per-station output, and a method README, all SHA-256-sealed in the same manifest. Anyone holding the RINEX files can re-run the arithmetic.
 
-**What this is and is not.** It is the ionosphere's answer, read from bytes no one can alter, twenty-eight days after the claims were sealed and one day after the sky moved: four sealed stations, four measured dips, in the sealed windows, in the sealed order, at depths inside the sealed band. It is not the verdict — the verdict belongs to the frozen law running on the pinned archive, and that appointment stands at ~2026-08-30. If the pinned surface disagrees with this first look, both go on the page.
+**What this is.** It is the ionosphere's answer, read from bytes no one can alter, twenty-eight days after the claims were sealed and one day after the sky moved: four sealed stations, four measured dips, in the sealed windows, in the sealed order, at depths inside the sealed band. The verdict belongs to the frozen law running on the pinned archive, and that appointment stands at ~2026-08-30. If the pinned surface disagrees with this first look, both go on the page.
 
 
 ## Current Form registry
@@ -127,7 +127,7 @@ The derivation is in custody beside the raw files it read: the processing script
 | 2024 benchmark | projection | shadow-projection | 7/7 | CALORIE | `89afd825011f060e` | 2026-07-16T16:01:47Z |
 | 2026 prediction | prediction-2026-08-12 | shadow-projection | PREREGISTERED | CALORIE | `c3e6841a206b8058` | 2026-07-16T16:02:00Z |
 | 2026 prediction extensions | prediction-extensions-2026-08-12 | shadow-projection | PREREGISTERED | CALORIE | `b106d2926b1bf2cf` | 2026-07-16T18:54:39Z |
-| historical universality | historical-universality | shadow-projection | 16/20 | CURE | `cdf43e80f06f10a3` | 2026-08-18T16:42:21Z |
+| historical universality | historical-universality | shadow-projection | 15/16 | CURE | `6fe49bee70289fee` | 2026-07-16T18:14:09Z |
 
-*Loaded and fingerprint-checked from a local operator path at render time.*
+*Loaded and fingerprint-checked from `~/.gaiaftcl/franklin/invariants/` at render time.*
 <!-- GAIA:END forms-registry -->

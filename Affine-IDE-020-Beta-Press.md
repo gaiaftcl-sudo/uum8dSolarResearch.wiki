@@ -1,0 +1,70 @@
+# Affine IDE — release notes · 0.2.7 β
+
+**Public beta. Apple silicon. Same apex the browser already uses — now as a native Mac client.**
+
+RENAMED 2026-10-14 — this page was titled "Affine IDE 0.2.6.6 β — the substrate on your Mac". It is Affine IDE — release notes; the heading carries the release it describes. The address keeps its old spelling so every link to it still lands.
+
+![Affine IDE 0.2.7 beta — live ADS-B scope beside FAA airport-surface camera, with chat narration on every turn](../images/affine-ide-020-beta-atc.png)
+
+---
+
+## The beta unlocks the game you already play — on the desk where you work
+
+Affine IDE is how UUM-8D language games land on a Mac: domain stages that look like the tools experts already trust, live data on the wire, and a chat that narrates every present and fold in plain language. The court you know — seated next to you.
+
+### What 0.2.7 β brings (2026-10-15)
+
+- **The coding agent, and you approve every command** — one agent for Affine IDE for Mac, Affine IDE in the browser and Zed. A proposer suggests an edit and `CodeEditLaw` decides, so a file changes only after the law has applied the edit. Before the agent runs a command, the chat shows it exactly as proposed with the project folder, and **Run** and **Don't Run**; only Run runs it. `/code <task>` in the chat opens the agent on the Mac and in the browser alike, and every edit the agent applies reaches the open tab as one step that Undo gives back.
+- **Zed's command ships in the app** — `affine-acp` is inside the signed Affine IDE, signed on its own and run once at packaging.
+- **New releases announce themselves** — 20 seconds after launch, every 6 hours and on wake, Affine IDE reads the release manifest; a new version shows a banner, and Download and check verifies the size, the SHA-256 and Apple's notarization before Open.
+- **What you type stays yours** — inline predictions, text completion, Writing Tools and math completion are off on every field and editor in the app.
+- **Composite, the first Craft workspace** — a canvas drawn from the comp's own frame, its layers on a timeline with keyframes, and the Project, Info, Preview, Effects & Presets and Properties panels. Each workspace has its own menu bar, zoom runs from 1/64 to 64/1 in exact steps, and Rotate View lands on the exact quarter turn.
+- **Affine IDE in the browser runs the same laws** — the browser build is the same Swift compiled to wasm32: 89 studies and 404 Composite rows answer the same bytes as the Mac, and every court the court client opened now opens in the IDE, its study's stage, ▶ Play and `/tools` in the chat.
+- **The craft court's laws** — 38 exact operations: blend modes, Porter–Duff composites and gradients; tone curves, colour spaces, ICC profiles and scopes; resampling and JPEG; selections and the Pencil; particles and the blur family; coverage, paths, shapes, booleans, the Pathfinder and the fit; and `doc.apply`, the Composite workspace's edit list. Each answers the same bytes on arm64 and wasm32.
+- **affine.earth, one page bar** — every page carries the same bar (Start here · Courts · Studies · Tools · Read · Watch · Affine IDE, then More), each study page takes its title from the catalog, and the site states what Affine.Earth does on every page.
+- **Graded before it ships** — the release regression opens each workspace, fires its rows, runs the agent's two arms and records their digests before Franklin signs off.
+
+### What 0.2.6.6 β brought (2026-10-10)
+
+- **Study 56 — MATH, read exactly** — all 12,500 MATH problems read by the substrate's own law: 10,533 answer keys close to a whole number or a fraction of whole numbers and 1,967 cannot, each with the law's reason; sealed blind, then set beside what OpenAI published, theirs labelled. In 0.2.7 the IDE's Study 56 stage reads the sealed record. [Read Study 56](Study-56-MATH-Read-Exactly)
+- **Every MATH problem in the sidebar** — Mathematics → MATH's seven types → their levels → all 12,500 problems; select one and Study 56 opens on it with its text, its key, MATH's own answer (theirs), and how the substrate answered it: it closes, with its value, or it cannot close, with its reason in the law's own sentence.
+- **Each of the 25 quantum courts draws its own court** — nine family pictures, every value from the court's own call.
+- **A swarm of Affine IDE agents** — deterministic workers, never a language model, each in its own sandbox, sized from what the Mac reads about itself; the same sealed bytes with one agent or many.
+- **Live ADS-B language games** — real tracks on an ATC / OpenScope stage, with failover that stays honest when a feed drops.
+- **Immersive airport-surface camera** — photographic stills on the runway pane when a public cam exists; mismatch labeled when tracks and surface disagree (no fake KJFK runway JPEG).
+- **Domain stages that feel native** — Mol*-class protein cartoons, ATC scope, CARTA-class sky, TDWR / weather panes — Orbit, Pan, Zoom, residue controls where the study asks for them.
+- **Chat narration every turn** — what the stage is showing, in words a human can follow, under the stage where the work happens.
+- **Live chrome translate (since 0.2.1)** — status-bar language control; same MCP `affine_translate_text` path as the home language pills — not a baked dictionary.
+- **Mac-native Swift** — Apple silicon, Developer ID signed, one DMG, same `affine.earth` membrane the browser opens.
+
+![Protein folding stage — dual pane, residue controls, coding agent under the stage](../images/affine-ide-020-beta-protein.png)
+
+---
+
+## Why this matters
+
+The browser already proved the courts. The beta puts the **same language games** in a Mac window built for long sessions: studies on the left, living stage in the center, agent under it, domain chrome that stays out of the way until you need it. Open ATC airspace and you see live traffic *and* a surface cam. Open protein folding and you get cartoon geometry with residue focus. Every move writes a story line you can read back.
+
+This is Affine.Earth for people who live in domains — ATC, structural biology, materials, shear studies — and want the substrate without leaving the Mac.
+
+---
+
+## Get it
+
+| | |
+|---|---|
+| **Download** | [https://affine.earth/download/](https://affine.earth/download/) |
+| **DMG** | [AffineIDE-0.2.7.dmg](https://affine.earth/download/AffineIDE-0.2.7.dmg) |
+| **Install notes** | [Affine IDE — beta wiki](Affine-IDE-Beta) |
+| **Language board** | [Language-games study board](Language-Games-Study-Board) |
+
+1. Download the DMG · verify sha256 on the [download page](https://affine.earth/download/).
+2. Drag **Affine IDE** to Applications · eject.
+3. Open **Affine IDE** from Applications.
+4. Open Study → **Mathematics → Study 56**, **ATC airspace** or **Protein folding**.
+
+---
+
+## Footnote — signing and notarization
+
+**Developer ID signed, notarized and stapled by Apple.** Double-click to open. The download page states whether the image it serves carries a stapled ticket, measured on the image itself with `xcrun stapler validate`.

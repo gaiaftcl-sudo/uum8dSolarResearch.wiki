@@ -1,8 +1,8 @@
 # Build a study on Affine.Earth — Falcon walkthrough
 
-**Status: teaching surface — claim page and IDE template are live.** **DATA this morning:** Falcon 9 Starlink Group 10-49 lifted **2026-08-25T09:33:38Z** from SLC-40. One tap: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) · [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) · charter [Study 02](Study-02-Launch-Ionospheric-Holes) · [regulatory alarm](Study-02-Regulatory-Alarm) (package ready, no receipt id). Float heatmap is the old court. 900 km is **cited / not measured**. IGR waits **~2026-08-26T17:00Z**.
+**Status: teaching surface — claim page and IDE template are live.** **DATA this morning:** Falcon 9 Starlink Group 10-49 lifted **2026-08-25T09:33:38Z** from SLC-40. One tap: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) · [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) · charter [Study 02](Study-02-Launch-Ionospheric-Holes) · [regulatory alarm](Study-02-Regulatory-Alarm) (package ready, no receipt id). Float heatmap is the old court. 900 km is **cited**. IGR waits **~2026-08-26T17:00Z**.
 
-**This page teaches. The prove plan tests.** The test contract is [Researcher IDE + court loop — test plan](Researcher-IDE-Test-Plan). Claim UI: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html). IDE template: [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage). This page does not fork a second UI. Every other shear study is graded on the [language-games study board](Language-Games-Study-Board) — live vs DARK, measured receipt, developer value.
+**This page teaches. The prove plan tests.** The test contract is [Researcher IDE + court loop — test plan](Researcher-IDE-Test-Plan). Claim UI: [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html). IDE template: [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage). This page links the one UI. Every other shear study is graded on the [language-games study board](Language-Games-Study-Board) — live vs DARK, measured receipt, developer value.
 
 Registry: `earth.affine/math-court` `2026.8.24`. Public clients: [uum8dSolarResearch](https://github.com/gaiaftcl-sudo/uum8dSolarResearch).
 
@@ -10,14 +10,14 @@ Registry: `earth.affine/math-court` `2026.8.24`. Public clients: [uum8dSolarRese
 
 ## Two Falcon things. Do not mix them.
 
-| Surface | What it is | What it is not |
+| Surface | What it is | Its court |
 |---|---|---|
-| **Study 02 charter** | The sealed shear: Falcon 9 F-region hole, Vandenberg 2023-07-19 founding event, corridor + clock + 1–3 h recovery. Adversaries: Gannon, Hunga Tonga, Falcon deorbit burns. | Not an ozone court. Not a crop court. Not a phytoplankton court. |
-| **Damage app (graphic example)** | Three panels that *read sealed integers* the live courts already accept — then *cite* ozone / UV-B, jet-stream / crops, and phytoplankton as literature the per-launch TEC ledger must inform. | Not a second law. Not a health-court ozone grade. Not invented floats. |
+| **Study 02 charter** | The sealed shear: Falcon 9 F-region hole, Vandenberg 2023-07-19 founding event, corridor + clock + 1–3 h recovery. Adversaries: Gannon, Hunga Tonga, Falcon deorbit burns. | The F-region TEC hole, graded on physics. |
+| **Damage app (graphic example)** | Three panels that *read sealed integers* the live courts already accept — then *cite* ozone / UV-B, jet-stream / crops, and phytoplankton as literature the per-launch TEC ledger must inform. | The same law; health grades PK dose; every value an integer. |
 
 The charter is [Study 02 — Launch ionospheric holes](Study-02-Launch-Ionospheric-Holes). Open it first. The graphic app is [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) — three cited panels that POST the integers below. Researchers generate the same files in the IDE template `falcon-damage`.
 
-The `health` court PK is `mass_milli` / `vol_milli`. That is dose concentration. It is not ozone DU, not UV-B, not crops, not phytoplankton. A panel that paints those words must say **cited** next to the integer it actually sealed.
+The `health` court PK is `mass_milli` / `vol_milli`. That is dose concentration. A panel that paints those words must say **cited** next to the integer it actually sealed.
 
 ---
 
@@ -29,7 +29,7 @@ Look is anonymous. Claim, build, and share name a `source`. Generation is a clai
 |---|---|---|---|
 | 1 | **LOOK** | Read the OS and the live catalog. No identity. | [https://affine.earth/language-game/#researcher](https://affine.earth/language-game/#researcher) |
 | 2 | **CLAIM** | POST integers with `source` + `role`. | [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) · `POST /language-invariant/game/{domain}/ingest` |
-| 3 | **BUILD** | Compile and seal in the IDE that already exists. | [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) · [`#gym`](https://affine.earth/language-game/ide.html#gym) |
+| 3 | **BUILD** | Open the study in the IDE: its workspace files and its court, which posts only when ▶ Play is pressed; a Swift build is a Mac step (Affine IDE for Mac) since 2026-10-14. | [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) |
 | 4 | **SHARE** | Grant `audience=public`. Hand someone a GET. | `GET /language-invariant/work/fetch?work_id=` |
 
 Courts that Falcon actually binds — use these names, no others:
@@ -50,10 +50,10 @@ What you see:
 
 - What Affine.Earth is, and the UUM-8D entities that actually move in the twin.
 - Nine lattice courts, live. Roles and ΔD_H from the cell, not a brochure.
-- The 15 tools, live. Names below. Nothing else.
+- The tools, live. Names below. Nothing else. **48 as of 2026-08-30** (measured per-cell on all nine A records); this page was written when the surface served 15.
 - Walks that are already GET views: OpenUSD, projection-room, twin, lattice, GOP meta.
 
-Court POSTs are a different, explicit act. They do not live on this tab.
+Court POSTs are a different, explicit act, on the claim tab.
 
 Fifteen tools, and only these:
 
@@ -102,14 +102,14 @@ The claim page POSTs these same integers: [study-02-falcon.html](https://affine.
 Open the IDE that already exists:
 
 - [https://affine.earth/language-game/ide.html](https://affine.earth/language-game/ide.html)
-- Gym deep-link: [https://affine.earth/language-game/ide.html#gym](https://affine.earth/language-game/ide.html#gym)
+- The IDE: [https://affine.earth/language-game/ide.html](https://affine.earth/language-game/ide.html) (an old `#gym` link lands there)
 
-Open [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage). The template writes the Swift appointment structs and the same court POST bodies the claim page uses. Same IDE. Same compile. Same seal. No second surface.
+Open [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage): the address is an alias of Study 02, and its workspace holds the Swift appointment structs and the same court POST bodies the claim page uses. Same IDE, no second surface. Compile and seal left the browser IDE on 2026-10-14 — no cell carries a Swift toolchain — so a build is a Mac step.
 
 | Button | id | What it does | Identity |
 |---|---|---|---|
 | Compile WASM | `#btn-compile` | `POST /ide-compile-wasm` `{code}`. Real artifact or honest fail. | None. Compile is session-local. |
-| Rebuild Mesh (C-1) | `#btn-rebuild` | `POST /ide-rebuild-mesh`. **403 on every apex cell.** Founder C-1 only. | Researchers observe. They do not rebuild the mesh. |
+| Rebuild Mesh (C-1) | `#btn-rebuild` | `POST /ide-rebuild-mesh`. **403 on every apex cell.** C-1 only. | Researchers observe the mesh. |
 | Seal to mesh | `#btn-seal-work` / `#btn-seal-confirm` | Writes a work row. Needs a compile artifact **and** `IdentitySpine.resolve()`. | `user_vqbit_hash` required. Missing identity → local refuse, nothing sent. |
 | Download .wasm / project | `#btn-download-wasm` / `#btn-download-project` | Browser-local bytes. | None. |
 | Franklin | `#btn-send-ai` | `POST /language-invariant/franklin-speak`. Not code-gen. | Query only. |
@@ -118,11 +118,11 @@ Open [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon
 
 `ide_rebuild_mesh` on the 9-cell apex returns `BLOCKED`. That is the contract.
 
-Marketplace “Swift 6.4 code generation” is labeled **PREVIEW — SIMULATED**. It is not a listing and not a live tool.
+Marketplace “Swift 6.4 code generation” is labeled **PREVIEW — SIMULATED**. It is a preview.
 
 ### The example damage app — three panels
 
-The claim page draws this. This page names what the researcher must see, so the charter and the graphic cannot be mistaken for each other.
+The claim page draws this. This page names what the researcher must see, so the charter and the graphic each read as themselves.
 
 Each panel **reads** a sealed integer from a court that exists, then **cites** the atmospheric-shear story the founder wants the public to understand. The citation is not the seal.
 
@@ -141,7 +141,7 @@ Project through surfaces that already exist. Do not add a route. Do not touch ho
 | Route | What it is |
 |---|---|
 | [https://affine.earth/language-game/](https://affine.earth/language-game/) | Landing. Wait for the `AFFINE · I64` chip. |
-| [`ide.html#gym`](https://affine.earth/language-game/ide.html#gym) | Gym IDE + hologram rail. |
+| [`ide.html`](https://affine.earth/language-game/ide.html) | Affine IDE in the browser, its Studies rail first (`#gym` lands here). |
 | `/language-game/#capture` | Stage capture from `#btn-gym-stage-capture`. |
 | [`/language-game/openusd/`](https://affine.earth/language-game/openusd/) | 3D twin. |
 | [`/language-game/projection-room.html`](https://affine.earth/language-game/projection-room.html) | Substrate & proofs. |
@@ -150,12 +150,12 @@ Project through surfaces that already exist. Do not add a route. Do not touch ho
 
 ## Act 4 — SHARE
 
-A report is a public GET whose receipt names `source`. It is not a Gamma deck.
+A report is a public GET whose receipt names `source`.
 
 1. Seal the compile (`#btn-seal-work`) with `user_vqbit_hash` present.
 2. Grant `audience=public` on that `work_id`.
 3. Hand over `https://affine.earth/language-invariant/work/fetch?work_id=w…`
-4. The other person GETs with credentials omitted. They see bytes + `creator_vqbit_hash` + `content_fnv`. They do not see a private key, a cookie, or a look-tab identity.
+4. The other person GETs with credentials omitted. They see bytes + `creator_vqbit_hash` + `content_fnv`, and only those.
 5. Paste the court receipt JSON beside it. The receipt already echoes `source`.
 
 Ungranted work returns the same body as “no such work.” There is no preview token.
@@ -192,7 +192,7 @@ That is the example. Falcon is first. Study 09 convective, Study 03 flare SIDs, 
 | `ide_rebuild_mesh` on the 9 apex cells | founder decision | Apex = `BLOCKED` / 403. C-1 only. |
 | Invented hologram API | never | Existing routes only. |
 | `health` court as ozone / UV-B / phytoplankton | a court that actually has those keys | PK is `mass_milli` / `vol_milli`. |
-| `health` court as a binding pocket / O(1) dock | an occupancy key that does not exist | Study 14 / 15 stay DARK. Pocket Claim is not a dose POST. |
+| `health` court as a binding pocket / O(1) dock | an occupancy key that does not exist | Study 14 / 15 stay DARK. Pocket Claim and dose POST are separate courts. |
 
 ---
 
@@ -227,7 +227,7 @@ Look never writes `localStorage`. Seal lives in `affine.identity.v1` as a hash, 
 |---|---|---|
 | **This page** — Build a study on Affine.Earth — Falcon walkthrough | Teaching surface. Four acts. Charter vs damage app. Dark box. | **LIVE as teaching.** Prove `VERDICT.json` is still the test contract. |
 | **Claim / damage app** | Three cited panels + court POSTs + report download. | [study-02-falcon.html](https://affine.earth/language-game/study-02-falcon.html) |
-| **IDE template** | Researcher file surface. | [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) |
+| **IDE workspace** | Researcher file surface (the study's address). | [ide.html#falcon-damage](https://affine.earth/language-game/ide.html#falcon-damage) |
 
 ### Inbound links this pass
 
@@ -239,7 +239,7 @@ Look never writes `localStorage`. Seal lives in `affine.identity.v1` as a hash, 
 
 | Live now | Still dark |
 |---|---|
-| Claim page, IDE `falcon-damage` template, look path, 15 MCP tools | Public codegen MCP tool, Gamma, Glama “tested”, apex `ide_rebuild_mesh` |
+| Claim page, IDE `falcon-damage` template, look path, the MCP tools in `mcp-tools.json` (53 on 2026-10-08; this cell read 15) | Public codegen MCP tool, Gamma, Glama “tested”, apex `ide_rebuild_mesh` |
 | Three-panel GET that names `source` after a seal | Health-as-ozone (never) |
 
 ---
@@ -249,7 +249,7 @@ Look never writes `localStorage`. Seal lives in `affine.identity.v1` as a hash, 
 1. **Title + status** — teaching surface; Falcon is the example; prove plan is the test contract; siblings named.
 2. **Two Falcon things** — charter vs damage app. Health PK named. Citations stay citations.
 3. **Four acts table** — Look / Claim / Build / Share with the real URLs.
-4. **LOOK** — `#researcher`, zero visitor data, 15 tools listed.
+4. **LOOK** — `#researcher`, zero visitor data, the live tool list (48 as of 2026-08-30).
 5. **CLAIM** — `source` + `role`, refusals, six live binds, no invented keys.
 6. **BUILD** — IDE buttons, identity rule, three panels, existing hologram routes.
 7. **SHARE** — public GET, receipt names `source`, two-researcher paths.
@@ -268,9 +268,9 @@ A new researcher opens this page, walks Look → Claim → Build → Share witho
 - I looked at nine courts and fifteen tools without giving a name.
 - I posted integers the courts already accept, under my `source`.
 - I compiled and sealed in the existing IDE. Rebuild on the apex refused, as it should.
-- I know the three-panel app reads those integers and cites ozone / jet / phytoplankton — it does not pretend the health court graded them.
+- I know the three-panel app reads those integers and cites ozone / jet / phytoplankton as literature beside the health court's PK grade.
 - I shared a GET. The receipt names me. The view sent no credentials.
 
 The prove plan then measures that walk. This page taught it.
 
-**Status: teaching page live. Claim UI and IDE template are on the membrane. Prove sealed `evidence/researcher-ide-falcon-loop-20260824T121306Z/VERDICT.json` (`RESEARCHER_IDE_FALCON_LOOP`). Codegen stays dark. Nothing here claims a court key the membrane does not have.**
+**Status: teaching page live. Claim UI and IDE template are on the membrane. Prove sealed `evidence/researcher-ide-falcon-loop-20260824T121306Z/VERDICT.json` (`RESEARCHER_IDE_FALCON_LOOP`). Codegen stays dark. Every court key here is one the membrane serves.**

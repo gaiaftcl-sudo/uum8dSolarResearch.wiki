@@ -8,8 +8,7 @@ lattice, and grades a player's claim there — the same answer on every machine,
 **Status.** Four claims adjudicate on the live public court today (reach, stand, fit, move-within).
 Four more — survive a fall, knockback, place a block, and **line of sight** — are proven in the court's
 own 67-arm selftest and are on the fleet's source (`77c7f78a4`); they reach the public court on the next
-cell-binary roll. Until then the live court answers those four with `REFUSED_UNKNOWN_CLAIM`, which is
-the honest answer for a claim it has not been taught.
+cell-binary roll. Until then the live court answers those four with `REFUSED_UNKNOWN_CLAIM`, the answer for a claim still to be taught.
 
 ---
 
@@ -32,7 +31,7 @@ The full playable board — every claim, both directions, on this page's own ori
 
 ## The eight claims
 
-1. **Reach** — *can I reach that?* The target is within reach, boundary included, or it is not.
+1. **Reach** — *can I reach that?* The target is within reach, boundary included, or out of reach.
 2. **Stand on a block** — *am I standing on that?* Feet on the face, not sunk a lattice unit into it.
 3. **Fit through a gap** — *do I fit through there?* The player box against the opening, exactly.
 4. **Move within a tick** — *did I move that far?* Displacement against the per-tick budget.
@@ -42,7 +41,7 @@ The full playable board — every claim, both directions, on this page's own ori
 8. **Line of sight** — *can the mob see me?* Below.
 
 Each is one case in one law: the claim is projected once onto the lattice and decided by integer
-comparison. The court also carries the moves that are not claims — ingest a position (*where does the
+comparison. The court also carries moves beside the claims — ingest a position (*where does the
 float world land?*), the arrow that cannot tunnel (a swept segment, never sampled), co-play on the
 shared world, and a selftest in which the court proves its own law.
 

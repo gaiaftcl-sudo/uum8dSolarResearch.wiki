@@ -2,13 +2,13 @@
 
 **Page class: CHARTER + RESULTS (Act 1).** Law frozen 2026-09-01 before grading. Corpus: `corpus/study-32/`, exact integer minutes, CC BY 4.0, provenance and digests pinned. Producing programs: `reproduce/taxiout-extract.swift`, `reproduce/taxiout-floor-court.swift`. Grades per [the ontology](Ontology).
 
-**Status: SEALED on the open 2022 corpus (525,541 flights). This study files no competition submission: the challenge's registration-gated 2026 archive was measured (403 on every anonymous probe) and not used, and the challenge scores a forecast, which this court does not make. The open data carries the method.**
+**Status: SEALED on the open 2022 corpus (525,541 flights). This study files no competition submission: the challenge's registration-gated 2026 archive was measured (403 on every anonymous probe), and the challenge scores a forecast while this court measures. The open data carries the method.**
 
 ---
 
 ## What the challenge asks, and what this court does instead
 
-The [PRC Data Challenge 2026](https://ansperformance.eu/study/data-challenge/dc2026/data.html) asks the industry to **predict** taxi-out time — to minimise the RMSE of a forecast of operational overhead. This court does not forecast the number; it **measures the excess exactly**, against a floor frozen before grading.
+The [PRC Data Challenge 2026](https://ansperformance.eu/study/data-challenge/dc2026/data.html) asks the industry to **predict** taxi-out time — to minimise the RMSE of a forecast of operational overhead. This court **measures the excess exactly**, against a floor frozen before grading.
 
 > **The frozen law:** `floor(airport)` = the 5th percentile of that airport's own taxi-out record, in integer minutes — the exact-arithmetic form of EUROCONTROL's own *unimpeded taxi time* concept. `excess(flight)` = `taxi − floor(airport)`. Airports admitted at ≥ 5,000 flights. No prediction, no model, no float.
 
@@ -30,7 +30,7 @@ The [PRC Data Challenge 2026](https://ansperformance.eu/study/data-challenge/dc2
 - **Discrimination:** 10 distinct airport floors (one shared floor would mean a broken instrument).
 - **Known case:** the largest excess-per-flight must land on a slot-constrained hub — it lands on **Heathrow: 186,285 minutes above its floor over 20,983 departures, the largest per departure of the 20. HOLDS.**
 - **A control premise failed, and is recorded rather than deleted:** the first known-case arm asserted *a hub's floor must exceed a small field's* — and FAILED, correctly, because the premise did not hold: **a p05 floor measures taxiway geometry, not traffic.** Istanbul's enormous new field floors at 16 minutes and Bergen at 15 against Heathrow's 10, and that is geography. The hub effect lives in the *excess*, where the corrected control finds it.
-- **A charter expectation was refuted by the data, and kept:** the charter expected quiet-hour excess ≈ pure coordination overhead (mutex idle → queueing ≈ 0). At **6 of 20 airports the quiet-hour excess is *higher*** — the quietest hours are night hours, and night is not daytime-minus-queueing (deicing, remote stands, single-runway ops). **The decomposition of the excess into queueing physics versus coordination overhead is therefore NOT_KNOWN from this corpus alone, and this court does not assert it.** The excess ledger itself stands.
+- **A charter expectation was refuted by the data, and kept:** the charter expected quiet-hour excess ≈ pure coordination overhead (mutex idle → queueing ≈ 0). At **6 of 20 airports the quiet-hour excess is *higher*** — the quietest hours are night hours, and night is not daytime-minus-queueing (deicing, remote stands, single-runway ops). **The decomposition of the excess into queueing physics versus coordination overhead is therefore NOT_KNOWN from this corpus alone.** The excess ledger itself stands.
 
 ## What this court refuses to carry
 
@@ -43,12 +43,12 @@ A proposal for this study circulated claiming that a discrete state representati
 ## How this study loses
 
 - **LOSS (i):** the excess ledger is dominated by a data artifact (e.g. block-time conventions differing by airline). Testable by per-airline stratification when Act 2's richer fields arrive.
-- **LOSS (ii):** the floors are unstable year-over-year — then p05 is not a floor and the law is re-frozen *as a correction, dated*.
+- **LOSS (ii):** the floors are unstable year-over-year — then p05 fails as a floor and the law is re-frozen *as a correction, dated*.
 - **LOSS (iii):** an exact-scheduling literature value already accounts for the full excess as irreducible queueing. Then the coordination claim is withdrawn and the page says so.
 
-## Why this study does not enter the competition
+## How this study answers the competition
 
-Entering would mean submitting a forecast scored by its RMSE, and this court makes no forecast. So: no registration, no submission, no leaderboard. The 2026 archive is recorded as measured and gated; the open CC-BY corpus is sufficient to seal the law; and the study's answer to the challenge's own question stands on this page instead of on a leaderboard: **here is the exact excess, its floor, and its refusals.** Anyone holding the 2026 movement files can replay the frozen law against them unchanged; the court does not need to be in the room.
+The competition scores a forecast by its RMSE; this court measures the excess. The 2026 archive is recorded as measured and gated; the open CC-BY corpus is sufficient to seal the law; and the study's answer to the challenge's own question stands on this page instead of on a leaderboard: **here is the exact excess, its floor, and its refusals.** Anyone holding the 2026 movement files can replay the frozen law against them unchanged.
 
 ---
 

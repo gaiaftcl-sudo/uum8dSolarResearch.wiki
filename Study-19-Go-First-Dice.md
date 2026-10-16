@@ -12,25 +12,13 @@
 | Affine story | https://affine.earth/language-game/#story/Study-19-Go-First-Dice | this charter |
 | GitHub | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/Study-19-Go-First-Dice | door |
 
-Isolate a minimal-face integer set for N=5 dice such that all 5! (120) outcome permutations hold uniform probability, with zero collision states (ties). Exact discrete optimization over integer partition space.
+The court **verifies** a presented N=5 face tuple against the cited published fixture: five dice of 60 strictly increasing integer faces, equal face for face to the Meyer 2023 lists, no face value shared between two dice (300 distinct integers). When `perm_num` / `perm_den` are presented it checks that ratio equals `1/120` by cross-multiplication (`a·d < c·b` false both ways) — the same law as `GaiaFTCLCore.Rational` and GET `/language-invariant/rational/boundary`. It verifies the presented tuple in one pass (LAW 4 / LAW 9).
 
-**Conventional failure:** CPLEX/Gurobi-class solvers use floating-point simplex relaxations. Pruning depends on libm epsilon. Float drift forks cells; pruned branches uncertifiable; consensus on the search tree breaks.
+Seal path: event-sourced — the seal refuses what the constructor refuses, and a decode on any peer runs the same predicate. GET `/language-invariant/eisenstein/seal` is the decode-path sibling.
 
-**Affine path (UUM 8D Math Court):** exact checkable integer proof, not heuristic convergence.
+**Integration payload:** the published N=5 face configuration as a checkable integer tuple. A presented uniformity is exact `1/120` (`perm_num=1`, `perm_den=120`); a decimal such as `0.008333` is refused as `REFUSED_FLOAT`.
 
-1. **Exact Rational Boundary Mapping** — 120 orderings as exact irreducible rationals. The court reuses `GaiaFTCLCore.Rational` (cross-multiply `a·d < c·b`), the same law GET `/language-invariant/rational/boundary` and `/language-invariant/rational/arena` already serve. Stein binary GCD lives on that path. `REFUSED_FLOAT`.
-2. **Discrete Shear for Traversal** — prune by raw limb cross-multiply. The branch that dies on one cell dies on all. Pruning is an arithmetic artifact, not a tolerance.
-3. **Event-Sourced Verification** — seal refuses what the constructor refuses. GET `/language-invariant/eisenstein/seal` is the decode-path sibling. Decode on any peer runs the same predicate.
-
-**Integration payload:** the published N=5 face configuration as a checkable integer proof. Uniformity is exact `1/120` (`perm_num=1`, `perm_den=120`). Never `0.008333`. This IS an optimal-control case for the shear studies.
-
-**Shear mapping**
-
-- Boundary saturation: 1/120 cross-multiply of *accumulated* products blows 64-bit; wrap = logic shear
-- String-backed / limb isolation: `/language-invariant/rational/boundary` expands exact rational state, no truncation
-- Substrate consensus: localized int shear = silent fork; strings/limbs over bounded int/uint
-
-The court **verifies** a presented integer face tuple. It does not search for faces. Deriving an unknown configuration by iteration is the 2D fallacy (LAW 4 / LAW 9).
+CORRECTED 2026-10-07 — this page said the court maps 120 orderings as exact rationals, prunes a traversal and runs an exact discrete optimisation, and that every WIN checks `1/120`. The court does none of the first three. At HEAD 845c3dde2 every WIN carried `uniformity` `1/120` and named the `1/120` check even when no `perm_num` / `perm_den` was presented (measured on hel-00 and nbg-03); the ratio is checked only when presented. A paragraph about other solvers is removed.
 
 ---
 
@@ -51,11 +39,11 @@ IEEE payload (`0.008333`, `1.5`) → HTTP 400 `REFUSED_FLOAT`.
 
 ## Cited published fixture (not invented)
 
-**Paul Meyer (2023)** — permutation-fair five 60-sided dice. Faces transcribed 2026-08-24 from [Wikipedia: Go First Dice](https://en.wikipedia.org/wiki/Go_First_Dice).
+**Paul Meyer (2023)** — permutation-fair five 60-sided dice. Faces transcribed 2026-08-24 from [Wikipedia: Go First Dice](https://en.wikipedia.org/wiki/Go_First_Dice). Source pin (`GoFirstDiceCourt.sourcePin`, fetched 2026-10-07): raw wikitext of revision oldid 1314124259, `https://en.wikipedia.org/w/index.php?title=Go_First_Dice&oldid=1314124259&action=raw`, 8,212 B, sha256 `1e6bb9ab28ed3a83cf559711fe070fdd66451a40f16c8977bcd7846418d6791c`; its "Numbers on each 60-sided die" table equals the five lists below face for face.
 
-Problem paper (does not invent the Meyer faces; states the N=5 question and two other constructions): Ford, Grime, Harshbarger, Pollock, *Go First Dice for Five Players and Beyond*, Recreational Mathematics Magazine 10(17) 2023, [DOI 10.2478/rmm-2023-0004](https://doi.org/10.2478/rmm-2023-0004). Harshbarger’s mixed d20+d36+2×d48+d54 construction is cited there and on [ericharshbarger.org/dice/go_first_dice.html](http://www.ericharshbarger.org/dice/go_first_dice.html). This court seals the **complete public integer lists** (Meyer 5×d60). It does not invent faces and does not scan for a smaller set.
+Problem paper (states the N=5 question and two other constructions): Ford, Grime, Harshbarger, Pollock, *Go First Dice for Five Players and Beyond*, Recreational Mathematics Magazine 10(17) 2023, [DOI 10.2478/rmm-2023-0004](https://doi.org/10.2478/rmm-2023-0004). Harshbarger’s mixed d20+d36+2×d48+d54 construction is cited there and on [ericharshbarger.org/dice/go_first_dice.html](http://www.ericharshbarger.org/dice/go_first_dice.html). This court seals the **complete public integer lists** (Meyer 5×d60).
 
-Five dice × 60 faces = 300 integers. Tiny. Not a generated-candidate dump.
+Five dice × 60 faces = 300 integers. Tiny.
 
 Die A: `1 10 19 20 21 22 39 40 41 42 51 60 61 62 71 80 81 90 99 100 109 118 119 120 121 122 123 132 133 150 151 168 169 178 179 180 181 182 183 192 201 202 211 220 221 230 239 240 241 250 259 260 261 262 279 280 281 282 291 300`
 
@@ -67,7 +55,7 @@ Die D: `4 7 11 18 26 27 34 35 43 50 54 57 63 70 74 77 84 87 93 96 103 106 110 11
 
 Die E: `5 6 14 15 23 30 31 38 46 47 55 56 66 67 75 76 82 89 91 98 104 105 113 114 124 131 136 139 144 147 154 157 162 165 170 177 186 189 193 200 206 207 215 216 222 229 233 236 242 249 253 256 265 268 273 276 285 288 292 299`
 
-Named check on WIN: cited-tuple match · face-count 60 · strictly increasing · structural no-tie (300 distinct) · `1/120` Rational. **5! is not enumerated.**
+Checks on WIN: cited-tuple match · face-count 60 · strictly increasing · no-tie (300 distinct) · the `1/120` rational only when `perm_num` / `perm_den` are presented. **5! is not enumerated.**
 
 ---
 
@@ -93,17 +81,14 @@ Named check on WIN: cited-tuple match · face-count 60 · strictly increasing ·
 
 **REFUSED_CITED_MISMATCH** — any face not on the Meyer 2023 lists.
 
-File-only HTML is not the court. **LIVE CLAIM** only if apex POST HTTP 200 WIN. If the membrane binary does not yet carry `gofirst`, the claim page says **unknown game_id / DARK**.
+File-only HTML is not the court. **LIVE CLAIM** only if apex POST HTTP 200 WIN. Until the membrane binary carries `gofirst`, the claim page says **unknown game_id / DARK**.
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not scan 5-dice face space or run CPLEX/Gurobi
-- Does not invent faces
-- Does not write `0.008333` as 1/120
-- Does not fill OPEN 03 / 05 / 08
-- Does not treat health as a pocket
-- Does not undo Studies 16–18
+- Verifies the presented Meyer faces
+- Writes the uniformity as the exact rational 1/120
+- Keeps OPEN 03 / 05 / 08 open and Studies 16–18 as they are
 
-Swift: the shipped substrate · domain `gofirst`.
+Swift: `cells/xcode/Sources/InvariantCompiler/GoFirstDiceCourt.swift` · domain `gofirst` in `LatticeDomainIntegration.swift`.

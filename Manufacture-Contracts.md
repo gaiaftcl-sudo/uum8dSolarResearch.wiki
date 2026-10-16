@@ -28,7 +28,7 @@ CLASS is one of: `recombinant` · `chemical` · `extracted` · `optical-test` ·
 | complex | `pdb_id=2HYY` `cid=5291` | CLASS_ABSENT | 4 | RCSB 2HYY |
 | rife | `hz=440` `cited_id=iso16-a440` | optical-test | 3 | Wikipedia A440 |
 
-sha256 values live on the GET JSON. This page does not repeat a recipe.
+sha256 values live on the GET JSON.
 
 ---
 
@@ -42,9 +42,6 @@ Titles counted, not copied. Two military-protection-titled files are **not liste
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not host synthesis steps, precursors, or yields
-- Does not copy steward-disk guide bodies
-- Does not write a treatment SOP
-- Does not brand a folder label
+- Lists the manufacture contracts and their sha256 values

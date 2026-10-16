@@ -19,19 +19,23 @@ LAW. For sealed product code P with frozen file inventory F on the non-normalize
   else MISS.
   VOID-by-inventory if F incomplete; VOID-by-pipeline if a required stratum absent;
   VOID-by-norm-mix if normalized and non-normalized rows are concatenated.
-  Adversary PNGs are never inputs to the LAW.
+  Image files are never inputs to the LAW.
 ```
 
 ## Historical resolution (2017 campaign)
 
 | Product | Surface | Verdict |
 |---|---|---|
-| 2022-D02-01 | `csv/` × 8 strata | **8/8 WIN** (see Results) |
-| 2022-D02-01 | `csv_norm/` × 8 strata | **8/8 MISS** (SHORT_FAIL — processing adversary) |
+| 2022-D02-01 | `csv/` × 8 strata | every stratum passes in the 2026-07-23 ledger — a ledger record, no substrate printer (see Results) |
+| 2022-D02-01 | `csv_norm/` × 8 strata | every stratum below the absolute short floor in the 2026-07-23 ledger (`SHORT_FAIL`; lightcurve-normalized tables) |
+
+**CORRECTED 2026-10-07** — the `csv_norm/` row read "**8/8 MISS** (SHORT_FAIL — processing adversary)". The integers are unchanged; the MISS verdict and the "adversary" label on another team's processed product are withdrawn, and the row states the law's own reason code. See [Results](Study-07-SgrA-Milky-Way-Results).
+
+CORRECTED 2026-10-08 — the two rows read "**8/8 WIN**" and "**8/8 below the absolute short floor**". Those counts are grades that no substrate program prints; they now read as the 2026-07-23 ledger's records, as on the [Results](Study-07-SgrA-Milky-Way-Results) page since its 2026-10-08 correction. The integers are unchanged.
 
 ## Pre-registered future products
 
-Each row freezes **before** that product's imaging press surface is scored. Portal: https://eventhorizontelescope.org/for-astronomers/data
+Each row freezes **before** that product is scored. Portal: https://eventhorizontelescope.org/for-astronomers/data
 
 | Product code | Target | Status | Notes |
 |---|---|---|---|
@@ -47,6 +51,6 @@ Each row freezes **before** that product's imaging press surface is scored. Port
 3. Emit one ledger row per stratum: WIN / MISS / VOID.
 4. Publish the row raw on the Results page. Do not retune thresholds.
 
-ALMA CMZ slim filaments (cited 2026-08-24 on the [charter](Study-07-SgrA-Milky-Way-Raw-Visibilities.md#cited-2026-08-24--alma-slim-filaments-in-the-cmz-not-a-court)) are **not** a pre-registered EHT product. They do not move these integers.
+ALMA CMZ slim filaments (cited 2026-08-24 on the [charter](Study-07-SgrA-Milky-Way-Raw-Visibilities#cited-2026-08-24--alma-slim-filaments-in-the-cmz-not-a-court)) are cited literature, and these integers stay as registered.
 
 Back to [Study 07 charter](Study-07-SgrA-Milky-Way-Raw-Visibilities) · [Corpus](Study-07-SgrA-Milky-Way-Corpus) · [Results](Study-07-SgrA-Milky-Way-Results)

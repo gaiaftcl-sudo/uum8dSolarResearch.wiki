@@ -1,9 +1,3 @@
 # Study 29 has moved
 
-This study is now **[Study 29 — The continuous-model shear](Study-29-Continuous-Model-Shear)**.
-
-The page was retitled when Study 29 and [Study 30 — The sovereign edge pod](Study-30-Sovereign-Edge-Pod)
-were split apart: Study 29 is the atmospheric model-disagreement court, Study 30 is the
-hardware and protocol charter. The filename lagged the title, so a sidebar entry reading
-"continuous-model shear" opened an address reading "sovereign substrate". This stub exists
-so older links still land.
+MOVED 2026-10-14 — this page is now [Study 29 — Continuous-model shear](Study-29-Continuous-Model-Shear). The old address keeps this one line because the wiki has no redirect.

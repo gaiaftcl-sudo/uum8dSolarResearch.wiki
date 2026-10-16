@@ -1,84 +1,53 @@
-# Study 12 — Results: Quantum parallel repetition without amplitudes
+# Study 12 — Results: quantum parallel repetition as exact rationals
 
-## For every reader
+**Status: LOCAL PROVER GRADE — not a published Raz corpus.**  
+Charter: [Study 12](Study-12-Quantum-Parallel-Repetition-Shear) · Alignment: [Conjecture map](Conjecture-Alignment-UUM8D) · Bundle: [Peer-review](Peer-Review-Conjecture-Bundle)
 
-1. **Alice and Bob play CHSH \(n\) times in parallel.** The classical winning fraction per copy is exactly \(3/4\). After \(n\) copies the discrete bound is \((3/4)^n\) — a product of integers, not a tensor of complex amplitudes.
-2. **The vQbit transition multiplies the same fraction.** Each round advances a unit-norm rational state by a Jordan swap: win numerator \(\times 3\), denominator \(\times 4\). The sealed rate equals the bound on every graded \(n\).
-3. **The float adversary shears.** A millisecond proxy \(751/1000\) never equals \((3/4)^n\). Continuous amplitudes are the wrong reader of the appointment.
-
-Charter: [Study 12](Study-12-Quantum-Parallel-Repetition-Shear) · Corpus: [Corpus](Study-12-Quantum-Parallel-Repetition-Corpus) · Ledger: `corpus/study-12/study12_ledger.json`
-
-**Live court (2026-08-23):** `POST https://affine.earth/language-invariant/game/chance/ingest` — explorer: [Lattice role endpoints](Affine-Earth-Lattice-Endpoints). Measured: `role=quantum_info` `rounds=1` → verdict **WIN**.
+This page was **missing from both wiki trees** (git history has no `Study-12-*-Results.md`). The press sidebar and [The lattice holds](The-Lattice-Holds) already linked it. The grade lives in Swift, not in a recovered markdown file.
 
 ---
 
-## Frozen law (sealed 2026-08-22T18:00:00Z)
+## Where the numbers come from
 
-| Symbol | Meaning | Sealed value |
-|---|---|---|
-| Game | CHSH | Win iff \(a\oplus b = x\land y\) |
-| Ceiling | Max classical win / round | **3/4** |
-| Bound | Parallel repetition | \((3/4)^n\) exact rational |
-| **WIN** | Discrete rate \(\le\) bound **and** float proxy \(\neq\) discrete | — |
-| **Adversary** | \(751/1000\) | Must **MISS** every \(n\) |
-
-No float crosses a seal. Probability is a rational `num/den`.
-
----
-
-## Primary grades — CHSH parallel copies
-
-**4 / 4 WIN**
-
-| \(n\) | Discrete rate | Classical bound | Float adversary | Adversary | Verdict |
-|---:|---|---|---|---|---|
-| 1 | 3/4 | 3/4 | 751/1000 | MISS | **WIN** |
-| 2 | 9/16 | 9/16 | 751/1000 | MISS | **WIN** |
-| 4 | 81/256 | 81/256 | 751/1000 | MISS | **WIN** |
-| 8 | 6561/65536 | 6561/65536 | 751/1000 | MISS | **WIN** |
-
-The discrete rate **equals** the bound. That is the appointment: the Jordan product is the classical parallel-repetition law, written as integers.
-
----
-
-## What this WIN means
-
-| Layer | Result |
+| Piece | Path |
 |---|---|
-| **Math** | Parallel-repetition decay is an exact rational product. The continuous \(\mathbb{C}^{d^n}\) tensor is not required to state the bound. |
-| **Science** | A nonlocal game’s classical ceiling is a finite strategy table (16 deterministic maps). Multiplying that ceiling \(n\) times is the discrete law. |
-| **Compute** | A unit-norm vQbit that swaps once per round carries the same fraction the table names. A float “probability” \(0.751\) shears every \(n\). |
+| Engine | `cells/xcode/Sources/InvariantCompiler/QuantumParallelRepetitionEngine.swift` |
+| Unified prove | `ConjectureWorkloadProver.proveLocal()` → `gradeRepetition(rounds: [1, 2, 4, 8])` |
+| CLI | `gaiaftcl prove conjecture-workload` |
+| Marker | `STUDY12_QPR_PROVEN` |
+| Enum charter field | still `"CHARTER_SEALED"` in `Study12FrozenThresholds` |
 
-Raz-style quantum parallel repetition, in the UUM-8D reading: **the bound is a discrete state transition on the affine manifold.** Continuous amplitudes are the named adversary that fail.
-
----
-
-## Falsifiers
-
-| Falsifier | Effect |
-|---|---|
-| Discrete rate \(>\) \((3/4)^n\) | Primary **MISS** — the transition left the classical ceiling |
-| Float proxy equals the sealed fraction at any graded \(n\) | Adversary no longer shears — law must be re-derived |
-| Any `Float`/`Double` on the seal path | Bundle invalid |
+Public court face: `math_court` domain `chance` (same integration as Study 11 geometry / Study 13 algebra). **No dedicated Glama tool named Shor/Grover/QFT.**
 
 ---
 
-**Status: LAW FROZEN — 4/4 primary WIN · 4/4 adversary MISS. Re-run: `python3 corpus/study-12/study12_grade.py`.**
+## Frozen fixture (what the engine grades)
+
+The per-round CHSH classical value is enumerated exactly over the 16 local deterministic strategy pairs (Alice's output a function of \(x\) alone, Bob's of \(y\) alone) and equals the charter \(3/4\). The `bound` column is the exact product of \(n\) single-round values, \((3/4)^n\); it is a product, not an enumeration of the \(n\)-fold repeated game. The discrete rate is the same product accumulated by `QPRRoundState.advance` (multiply wins×3, trials×4). WIN iff the per-round value equals \(3/4\) **and** the discrete rate is not above the bound.
+
+| \(n\) | Per-round value | Bound \((3/4)^n\) | Discrete rate | Verdict |
+|---:|---|---|---|---|
+| 1 | `3/4` | `3/4` | `3/4` | **WIN** |
+| 2 | `3/4` | `9/16` | `9/16` | **WIN** |
+| 4 | `3/4` | `81/256` | `81/256` | **WIN** |
+| 8 | `3/4` | `6561/65536` | `6561/65536` | **WIN** |
+
+**4 / 4 WIN** — each row is the line `n=…: WIN per_round=… bound=… discrete=…` printed by `gaiaftcl prove conjecture-workload`.
+
+CORRECTED 2026-10-07 — this table carried a "Float adversary (wired)" column of `751/1000` and the WIN rule required the discrete rate to differ from it. `751/1000` was a constant typed into the engine for every \(n\). The column and that half of the rule are removed.
 
 ---
 
-## Public flourishing, as an exact quantity
+## What this is
 
-This study's law is served as domain `chance` on the live catalogue, and that domain declares an
-entropy triple which satisfies an identity anyone can check:
+**This is:** a wired integer appointment. The discrete rate is an immutable rational string. Two cells that replay the engine get the same four rows.
 
-> **5/4 − 1/4 = 1/1**
+The engine grades CHSH classical products.
 
-The continuous form of this law carries **5/4** of structural entropy — more than one. Adopting
-the exact form removes exactly **1/4**. What remains is **unity: one answer, replayable on any
-machine, by anyone.** That is what the public gets: chance is Q; no float amplitude tax on consensus.
+**Tau is stubbed.** `QPRTau.stub` fills 64-byte dummy hashes in place of a live Bitcoin header.
 
-Verified by [`reproduce/flourishing-entropy-ledger.swift`](reproduce/flourishing-entropy-ledger.swift),
-which carries a control arm proving the identity can fail. Nine of the forty-eight served domains
-declare such a triple; the other thirty-nine do not, and are not counted.
+Re-run:
 
+```bash
+gaiaftcl prove conjecture-workload
+```

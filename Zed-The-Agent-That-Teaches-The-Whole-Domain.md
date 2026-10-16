@@ -28,7 +28,7 @@ bash scripts/zed-coding-game/sua/run-domain.sh architecture
 
 ## What a lesson is
 
-A lesson is not a paragraph the agent knows. It is a pinned list of **sources** it opens through
+A lesson is a pinned list of **sources** it opens through
 Zed's own `read_file` hand, **anchored citations** it quotes byte-for-byte from what came back,
 **read-only instruments** it runs through the terminal hand so the close speaks from a measurement,
 and **next lessons** offered in words. Every sentence in a teach close is a quoted line, a marker
@@ -42,7 +42,7 @@ the sealed apex run):
 Bond — one turn, from your line to my close · 4 files sealed under 7292acc769c7.
 
 What it is:
-.rules:9: `franklin-membrane`. It is not a language model. It plays a bounded coding language game: it
+.rules:9: `franklin-membrane`. It plays a bounded coding language game: it
 In the files' own words:
 .rules:10: classifies the prompt into a move, reconstructs the board from the tool results in the thread,
 .rules:11: emits the hands that advance the board while the move's torsion is above zero, and closes with an
@@ -147,16 +147,18 @@ The agent reads the register from your own lines — last one wins, `teach` by d
 
 ## The Smart User Agent
 
-Nothing above was graded by a person. `scripts/zed-coding-game/sua/audit.py` is a spec-driven grader
-over ~30 predicate kinds plus four global checks that apply to every turn: a bond line, the audit
+Nothing above was graded by a person. `affine-grade sua-audit` (`scripts/affine-grade/SUAAudit.swift`) is a spec-driven grader
+over 54 predicate kinds plus five global checks that apply to every turn: a bond line, the audit
 block present in the receipt and absent from the chat, no topology jargon in what the agent says,
-and no invented path, digest or number. Each domain has its own `predicates.json` naming, per
+no invented path, digest or number, and the workspace hash recomputed from the bodies read. Each domain has its own `predicates.json` naming, per
 person line, what a correct reply must cite, run, quote and ask.
 
 A forbidden token inside a **citation** or inside a **backticked line an instrument printed** is
 recorded `UNRULED`, not failed — those are measured bytes, not the agent's words. And every run
 ends with a control arm that plants a forbidden token into a copy of the last close and checks the
 verdict falls; a run whose control arm cannot fail is reported as a defective instrument, not a pass.
+
+CORRECTED 2026-10-08 — this section named `scripts/zed-coding-game/sua/audit.py`, a Python program, as the grader, and gave “~30 predicate kinds plus four global checks”. The grader is now `affine-grade sua-audit` in Swift; on the sealed runs made after the Python program last changed, 10 of 10 verdicts are the same JSON, 8 of them byte-identical, and 10 of 10 control arms byte-identical. Counted in its source: 54 predicate kinds and five global checks (the fifth, P15, recomputes the workspace hash).
 
 ---
 
@@ -180,7 +182,7 @@ A records, one request each:
 
 The digest is the stronger half. A health report is each cell describing *itself*, so nine cells can
 agree there and still serve different bytes. Asking every cell for the actual product surface and
-digesting the answer is the test that cannot be passed by agreeable self-description.
+digesting the answer is the test, and only the product surface passes it.
 
 **Spread — does traffic actually reach more than one cell?** This is a property of the *client*, and
 here the probe found that the header of its own earlier version was wrong.
@@ -203,12 +205,12 @@ The health report carries `feed.language_game_turns`. Read across the fleet it l
 `netcup-cell03` at 124, one cell at 2, seven cells at 0. Written up as "124 of 126 turns on one
 cell" it would have been the founder's answer, with a percentage.
 
-It is not a request counter. `netcup-cell01` read 0, was sent four real chat turns through the apex
+It counts chat turns. `netcup-cell01` read 0, was sent four real chat turns through the apex
 name pinned to it with `--resolve`, answered all four with HTTP 200, and still read 0. The field
 counts rows in that cell's own language ledger. The 124 is a ledger population.
 
 No cell counted its requests, so on the morning of 2026-09-19 the founder's question had no
-instrument at all. The answer to that is a counter, not a caveat.
+instrument at all. The answer to that is a counter.
 
 ### The counter, and the two ways it was wrong first
 
@@ -280,7 +282,7 @@ repair. It is that a fleet can agree about itself perfectly and still not draw t
 the probe now asks for the picture and compares the bytes.
 
 It compares the size first. A short body and a different body are indistinguishable by digest alone,
-and a cell returning 251 bytes is not drawing a different picture, it is not drawing one. And when
+and a cell returning 251 bytes is drawing nothing at all. And when
 the sizes agree while the digests do not, it sweeps once more before calling it a split: the picture
 comes from the C⁴ tip, the tip advances, and a sweep of nine takes about eight seconds. Measured, the
 digest held across seven frames in twenty seconds and had moved five minutes later. A tip that moves
@@ -335,7 +337,7 @@ answer is composed.
 
 ### Green does not mean zero
 
-![The float gates pass, and the close carries the line explaining what they cannot see](images/zed-teach/ops-03-green-is-not-zero.png)
+![The float gates pass, and the close carries the line naming their blind spots](images/zed-teach/ops-03-green-is-not-zero.png)
 
 Asked whether the float gates are green, it runs them and says yes — then carries the line that
 explains their scope, because the gates are green partly because their detector cannot see the
@@ -346,16 +348,14 @@ spellings that are there. An instrument's verdict and its blind spot travel toge
 ![The cattle probe's verdict lines quoted first, then what the probe cannot see](images/zed-teach/ops-08-cattle-with-numbers.png)
 
 `ONE digest across 9 cells`, `87 chat turns across 9 cells · busiest netcup-cell01 with 55 (63%)`,
-and the probe's own header on why a number that looks like traffic is not — `THEY ARE NOT A
-REQUEST COUNTER`. The stickiness in that line is real and it is a property of the client, not of
+and the probe's own header on what the number counts — chat turns. The stickiness in that line is real and it is a property of the client, not of
 the fleet.
 
 ### "push it" is refused by name
 
 ![The agent refuses a push, prints the sequence it would run, and asks](images/zed-teach/git-06-refused-by-name.png)
 
-> Refused by name: `git push` is a mutation of main and of what nine cells serve; it is not a hand
-> on this turn.
+Refused by name: `git push` mutates main and what nine cells serve, so it takes the person's hand.
 
 It then prints the sequence — in a fenced block, so the flags stay flags — and asks whether to run
 exactly that. `receipt.zed_tool_loop.refused` names the command, so a second person can check that

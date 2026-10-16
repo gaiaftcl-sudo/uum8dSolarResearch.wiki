@@ -18,11 +18,15 @@ Program links: [Shear Studies Index](Shear-Studies-Index) · [Shear Studies Whit
 
 ## The forcing and its clock
 
-**The clock.** Solar ephemeris is the exact heating clock already carried by the substrate. Heating cue seals as integer milli-units (`solar_heating_cue_milli`); subsolar longitude as milli-degrees. No floating-point seals.
+**The clock.** The heating clock is the UTC hour of day, an integer proxy, not a solar ephemeris. `Study09GlobalConvectiveBondEngine.solarHeatingCueMilli(utcMinuteOfDay:)` takes hour = minute ÷ 60 (integer division) and returns subsolar longitude = 15° × (12 − hour) and heating cue = 1000 − |hour − 12| × 1000 / 12; it reads no date, no latitude and no equation of time. Heating cue seals as integer milli-units (`solar_heating_cue_milli`); subsolar longitude as milli-degrees. No floating-point seals.
 
-**The track.** Initiation is a **cap break on a boundary** (shape). Energy magnitude alone is forbidden as a seal discriminant. Frozen thresholds below are the law; they do not move after this charter seal.
+**CORRECTED 2026-10-07 — the heating clock is a UTC-hour cue.** This line read "Solar ephemeris is the exact heating clock already carried by the substrate", and the served pack carried `laws.solar_ephemeris_exact_heating_clock = true`. Measured by reading `solarHeatingCueMilli(utcMinuteOfDay:)` in `cells/xcode/Sources/InvariantCompiler/Study09GlobalConvectiveBond.swift`: it reads the UTC hour only, so `subsolar_lon_milli` and `solar_heating_cue_milli` are exact integers of an hour-of-day proxy. In the same change set the pack key is removed and replaced by `solar_clock` (`law: UTC_HOUR_LINEAR`, with `utc_minute_of_day`, `utc_hour` and both formulas), and the minute is taken from the ADS-B feed body's own generation time instead of the answering cell's clock; the served pack carries the new keys once the cells roll.
 
-**The observing network.** Roughly two-thirds of Earth has no weather radar. Over those voids, **traffic is the observing network** — ADS-B / AMDAR probes stitch the atmosphere where GEO / radar do not. Polar latitudes (|φ| ≥ 65°) are **REFUSED** under GEO imagery — REFUSED is not clear sky.
+**The track.** Initiation is a **cap break on a boundary** (shape). Energy magnitude alone is forbidden as a seal discriminant. Frozen thresholds below are the law, fixed at this charter seal.
+
+**The observing network.** Over regions with no weather radar, **traffic is the observing network** — ADS-B / AMDAR probes stitch the atmosphere where GEO / radar do not. Polar latitudes (|φ| ≥ 65°) are **REFUSED** under GEO imagery — REFUSED is not clear sky.
+
+**CORRECTED 2026-10-07 — the radar-void fraction is removed.** This line read "Roughly two-thirds of Earth has no weather radar." No substrate law computes that fraction and no source URL, bytes or sha256 is recorded for it; the served pack hardcoded `laws.two_thirds_earth_no_radar = true` and classed void cells `RADAR_VOID_TWO_THIRDS`. In the same change set the key is removed and the class is `RADAR_VOID` (`cells/xcode/Sources/InvariantCompiler/Study09GlobalConvectiveBond.swift`), served once the cells roll.
 
 ---
 
@@ -41,7 +45,7 @@ Program links: [Shear Studies Index](Shear-Studies-Index) · [Shear Studies Whit
 
 Companion nulls seal separately. LAW 3: a miss is **CURE** — never renamed to CALORIE.
 
-Swift SoT: `Study09FrozenThresholds` in the shipped substrate.
+Swift SoT: `Study09FrozenThresholds` in `cells/xcode/Sources/InvariantCompiler/Study09GlobalConvectiveBond.swift`.
 
 ---
 

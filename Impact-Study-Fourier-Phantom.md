@@ -5,7 +5,7 @@
 **Door:** [Integer courts across domains](Death-of-Continuous-Shear) · long page: [Integer courts — long page](Impact-Study-Death-of-Continuous-Shear)  
 **Siblings:** [Study 15](Study-15-Skala-DFT-Shear) — Skala 1.1 published figures, **CITED**, kcal court **DARK** · [Study 21](Impact-Study-Stellar-Dynamo-Kill-Shot) — the integer step court, not a Kepler/TESS CALORIE.
 
-CORRECTED 2026-10-07 — this page mapped a published neural-operator DFT demonstration onto Studies 11–13 and judged it: "kills the wavefunction", "kills continuous electron density", "kills the Kohn–Sham potential", "phantom density", a closing verdict on the demonstration's authors, a "B300 ~1000W TDP" figure with no source, and an unmeasured "<5W" edge-pod figure. None of those statements or figures was computed by the substrate, and the demonstration was cited with no URL, bytes or sha256. They are removed; git keeps the 2026-08-25 text. The line "Float dilation `1.5` → HTTP 400 `REFUSED_FLOAT`" did not re-measure on the one court URL: `https://affine.earth/language-invariant/mcp` answers HTTP 200 with JSON-RPC `isError` true and `structuredContent.status` `REFUSED_FLOAT`, 641 B, identical on 9/9 cells (measured 2026-10-07); HTTP 400 is the REST ingest door's answer.
+CORRECTED 2026-10-07 — this page mapped a published neural-operator DFT demonstration onto Studies 11–13 and judged it: five judgement phrases, a closing verdict on the demonstration's authors, a "B300 ~1000W TDP" figure with no source, and a "<5W" edge-pod figure with no measurement. None of those statements or figures was computed by the substrate, and the demonstration was cited with no URL, bytes or sha256. They are removed; git keeps the 2026-08-25 text. The line "Float dilation `1.5` → HTTP 400 `REFUSED_FLOAT`" did not re-measure on the one court URL: `https://affine.earth/language-invariant/mcp` answers HTTP 200 with JSON-RPC `isError` true and `structuredContent.status` `REFUSED_FLOAT`, 641 B, identical on 9/9 cells (measured 2026-10-07); HTTP 400 is the REST ingest door's answer.
 
 ---
 
@@ -79,12 +79,9 @@ Look walk: [\#researcher](https://affine.earth/language-game/#researcher) · thi
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not grade any DFT, neural-operator or other method
-- Does not seal an electron density or a magnesium-dislocation CALORIE
-- Does not invent a new `game_id` or occupancy court
-- Does not state a wattage or chip figure
-- Does not move OPEN off 03 / 05 / 08
+- Shows the court examples in exact integers
+- Keeps OPEN on 03 / 05 / 08
 
 **Zero float on the court examples.** Winning integers: count **169**, vol `1/1`, rounds **3**, `27/64`, word `Z2_a2b`, linking `(0,1)`.

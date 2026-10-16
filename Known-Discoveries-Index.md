@@ -23,27 +23,27 @@ Hosted catalogs: `discoveries/catalog.json` (PDB holdings N=258616 — the playa
 | Family | N | Wiki | IDE | Grade |
 |---|---:|---|---|---|
 | 01 Eclipse 82-row | **82** | [Overview](Eclipse-2026-Overview) | [`#eclipse-corpus`](https://affine.earth/language-game/ide.html#eclipse-corpus) | **DATA SEALED** · court **DARK** |
-| 02 Falcon launch table + NOAA | **DATA** Starlink 10-49 `2026-08-25T09:33:38Z` · CORS 21 integer files · Madrigal TEC GAP | [02](Study-02-Launch-Ionospheric-Holes) · [alarm](Study-02-Regulatory-Alarm) · [walkthrough](Build-a-Study-Falcon-Walkthrough) | [`#falcon-damage`](https://affine.earth/language-game/ide.html#falcon-damage) | **LIVE CLAIM** · 900 km cited / not measured · IGR waits 26 Aug 17:00 UTC · alarm package ready, no receipt id |
+| 02 Falcon launch table + NOAA | **DATA** Starlink 10-49 `2026-08-25T09:33:38Z` · CORS 21 integer files · Madrigal TEC GAP | [02](Study-02-Launch-Ionospheric-Holes) · [alarm](Study-02-Regulatory-Alarm) · [walkthrough](Build-a-Study-Falcon-Walkthrough) | [`#falcon-damage`](https://affine.earth/language-game/ide.html#falcon-damage) | **LIVE CLAIM** · 900 km cited · IGR waits 26 Aug 17:00 UTC · alarm package ready, no receipt id |
 | 03 Flare SIDs | — | [03](Study-03-Solar-Flare-SIDs) | none | **OPEN** · no SID corpus |
-| 04 Tsunami vs surge | **4** events (2/2 tsunami WIN · Sandy WIN · Tonga VOID) | [04](Study-04-Tsunami-vs-Storm-Surge) · [Results](Study-04-Tsunami-vs-Storm-Surge-Results) | [`#tsunami-corpus`](https://affine.earth/language-game/ide.html#tsunami-corpus) | **PARTIAL_CORPUS_SEAL** · court **DARK** |
+| 04 Tsunami vs surge | **4** events (tsunami grades are ledger records with no substrate printer · Sandy not graded · Tonga VOID) | [04](Study-04-Tsunami-vs-Storm-Surge) · [Results](Study-04-Tsunami-vs-Storm-Surge-Results) | [`#tsunami-corpus`](https://affine.earth/language-game/ide.html#tsunami-corpus) | **PARTIAL_CORPUS_SEAL** · court **DARK** |
 | 05 Forbush / NMDB | — | [05](Study-05-Forbush-Decreases) | none | **OPEN** · no NMDB corpus |
-| 06 IC.MDJ | **9** (6/6 WIN · 3/3 reject) | [06](Study-06-Explosion-vs-Earthquake) | [`#seismic-icmdj`](https://affine.earth/language-game/ide.html#seismic-icmdj) | **LAW FROZEN** · court **DARK** |
-| 07 EHT `csv/` | **16** (8/8 WIN · 8/8 MISS) | [07](Study-07-SgrA-Milky-Way-Raw-Visibilities) | [`#eht-csv`](https://affine.earth/language-game/ide.html#eht-csv) | **LAW FROZEN** · court **DARK** |
+| 06 IC.MDJ | **9** (IC.MDJ grades are ledger records with no substrate printer · the detector does not fire on the three look-alikes) | [06](Study-06-Explosion-vs-Earthquake) | [`#seismic-icmdj`](https://affine.earth/language-game/ide.html#seismic-icmdj) | **LAW FROZEN** · court **DARK** |
+| 07 EHT `csv/` | **16** (primary `csv/` grades are ledger records with no substrate printer · every `csv_norm/` row below the absolute short floor, `SHORT_FAIL`, as the ledger records it) | [07](Study-07-SgrA-Milky-Way-Raw-Visibilities) | [`#eht-csv`](https://affine.earth/language-game/ide.html#eht-csv) | **LAW FROZEN** · court **DARK** |
 | 08 Gaia BH1 µas | — | [08](Study-08-Gaia-BH1-Astrometric-Shear) | none | **OPEN** · no µas ingest |
 | 09 Convective bond | live court | [09](Study-09-Global-Convective-Bond) | [`#convective-containment`](https://affine.earth/language-game/ide.html#convective-containment) | **LIVE CLAIM** |
 | 10 Fermi / HEASARC | named FITS + paper | [10](Study-10-Fermi-Gamma-Shear-Dark-Matter) | [`#fermi-archive`](https://affine.earth/language-game/ide.html#fermi-archive) | **CHARTER WITH ARCHIVE** · court **DARK** · edge *not known* |
-| 11 Ehrhart | **169** | [11](Study-11-Ehrhart-Volume-Shear) · [Fourier Phantom](Impact-Study-Fourier-Phantom) | [`#ehrhart-volume`](https://affine.earth/language-game/ide.html#ehrhart-volume) | **LAW FROZEN** + **LIVE CLAIM** |
-| 12 QPR | **3** rounds · `27/64` | [12](Study-12-Quantum-Parallel-Repetition-Shear) · [Fourier Phantom](Impact-Study-Fourier-Phantom) | [`#qpr`](https://affine.earth/language-game/ide.html#qpr) | **LIVE CLAIM** |
-| 13 Connes | word `Z2_a2b` · `(0,1)` | [13](Study-13-Connes-Rigidity-Shear) · [Fourier Phantom](Impact-Study-Fourier-Phantom) | [`#connes-rigidity`](https://affine.earth/language-game/ide.html#connes-rigidity) | **LIVE CLAIM** |
+| 11 Ehrhart | **169** | [11](Study-11-Ehrhart-Volume-Shear) · [what the three laws print](Impact-Study-Fourier-Phantom) | [`#ehrhart-volume`](https://affine.earth/language-game/ide.html#ehrhart-volume) | **LAW FROZEN** + **LIVE CLAIM** |
+| 12 QPR | **3** rounds · `27/64` | [12](Study-12-Quantum-Parallel-Repetition-Shear) · [what the three laws print](Impact-Study-Fourier-Phantom) | [`#qpr`](https://affine.earth/language-game/ide.html#qpr) | **LIVE CLAIM** |
+| 13 Connes | word `Z2_a2b` · `(0,1)` | [13](Study-13-Connes-Rigidity-Shear) · [what the three laws print](Impact-Study-Fourier-Phantom) | [`#connes-rigidity`](https://affine.earth/language-game/ide.html#connes-rigidity) | **LIVE CLAIM** |
 | 14 PDB holdings | **258616** | [14](Study-14-Protein-Lattice-Manifold) · [molecular ledger](Known-Molecular-Discoveries) | [`#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) | **LAW FROZEN** + **LIVE CLAIM** · `pdb_id` · occupancy DARK |
 | 15 Skala GMTKN55 | cited **2.72** / **2.8** | [15](Study-15-Skala-DFT-Shear) | [`#skala-cited`](https://affine.earth/language-game/ide.html#skala-cited) | **CITED** · court **DARK** |
 | 16 Disease ICD/DOID | **12** fixture rows | [16](Study-16-Disease-Type) | [`#disease-icd`](https://affine.earth/language-game/ide.html#disease-icd) | **LAW FROZEN** + **LIVE CLAIM** |
 | 17 Chemistry InChIKey | **6** fixture rows | [17](Study-17-Chemistry-InChIKey) | [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi) | **LAW FROZEN** + **LIVE CLAIM** |
 | 18 Material STD | **7** fixture rows | [18](Study-18-Material-STD) | [`#material-std`](https://affine.earth/language-game/ide.html#material-std) | **LAW FROZEN** + **LIVE CLAIM** |
 | 19 Go First Dice | **300** faces (5×60) | [19](Study-19-Go-First-Dice) | [`#gofirst-dice`](https://affine.earth/language-game/ide.html#gofirst-dice) | **LAW FROZEN** + **LIVE CLAIM** · Meyer 2023 cited |
-| Combinations (14+17) | **4** pairs | [Discoveries by user](Discoveries-By-User.md#combinations--small-molecule--protein) | [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) | **LIVE CLAIM** · two keys, not a dock |
+| Combinations (14+17) | **4** pairs | [Discoveries by user](Discoveries-By-User#combinations--small-molecule--protein) | [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) | **LIVE CLAIM** · two keys, not a dock |
 | 20 Rife Hz/nm | **3** cited integers | [20](Study-20-Rife-Frequency) | [`#rife-frequency`](https://affine.earth/language-game/ide.html#rife-frequency) | **LAW FROZEN** + **LIVE CLAIM** · test claim, not efficacy |
-| 21 Stellar dynamo | **1** cited fixture `(0,1)`+`1/2` | [21](Study-21-Stellar-Dynamo-Shear) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) | [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) | **LAW FROZEN** + **LIVE CLAIM** · not a Kepler/TESS B |
+| 21 Stellar dynamo | **1** cited fixture `(0,1)`+`1/2` | [21](Study-21-Stellar-Dynamo-Shear) · [impact page](Impact-Study-Stellar-Dynamo-Kill-Shot) | [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) | **LAW FROZEN** + **LIVE CLAIM** · not a Kepler/TESS B |
 | Manufacture contracts | **6** families | [Manufacture contracts](Manufacture-Contracts) | [`#manufacture-look`](https://affine.earth/language-game/ide.html#manufacture-look) | **LOOK** · CLASS + sha256 · zero steps |
 | QCD freedom | `q_bin=1` `dilation_t=2` | [QCD](https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/QCD-Asymptotic-Freedom-Shear) | [`#qcd-freedom`](https://affine.earth/language-game/ide.html#qcd-freedom) | **LIVE CLAIM** |
 | NOAA SWPC feed | **7/7** on Study 02 prove | [02](Study-02-Launch-Ionospheric-Holes) | [`#falcon-damage`](https://affine.earth/language-game/ide.html#falcon-damage) | **LIVE CLAIM** (feed, not a SID court) |
@@ -51,9 +51,11 @@ Hosted catalogs: `discoveries/catalog.json` (PDB holdings N=258616 — the playa
 
 **OPEN (no data) — only 03, 05, 08.** Those rows have no IDE hash because there is nothing to GET.
 
-**DARK court, data present — 01, 04, 06, 07, 10, 15.** LOOK templates GET this ledger. They do not POST `eclipse` / `seismic` / `eht` / occupancy / kcal. **14 / 16 / 17 / 18 / 19 are LIVE CLAIM.**
+**DARK court, data present — 01, 04, 06, 07, 10, 15.** LOOK templates GET this ledger, GET-only. **14 / 16 / 17 / 18 / 19 are LIVE CLAIM.**
 
 Health court is PK dose (`mass_milli`/`vol_milli`), not a pocket, not ozone.
+
+CORRECTED 2026-10-08 — rows 06 and 07 read "(6/6 WIN · 3/3 reject)" and "(8/8 WIN · 8/8 MISS)". Those counts are grades that no substrate program prints (the Study 06 and Study 07 Results pages state the same since their 2026-10-08 corrections), and the `csv_norm/` MISS verdict was withdrawn on 2026-10-07. The rows now read as the ledgers' records; the N column (9, 16) is unchanged.
 
 ---
 
@@ -61,11 +63,11 @@ Health court is PK dose (`mass_milli`/`vol_milli`), not a pocket, not ozone.
 
 | Path | Hosted? | What it is |
 |---|---|---|
-| the shipped resource tree | **yes** · `/language-game/discoveries/catalog.json` | PDB holdings N=258616 + cited examples |
-| the shipped resource tree | **yes** · `/language-game/discoveries/protein-material-aggregates.json` | generated-candidate hashes + integer N · not playable without an industry key |
-| the shipped resource tree | **yes** · `/language-game/discoveries/families.json` | this family ledger |
-| the shipped resource tree | **yes** | wiki story index — not a discovery corpus |
-| the shipped resource tree | **yes** | 15 MCP tool names |
+| `cells/xcode/Resources/language-game/discoveries/catalog.json` | **yes** · `/language-game/discoveries/catalog.json` | PDB holdings N=258616 + cited examples |
+| `cells/xcode/Resources/language-game/discoveries/protein-material-aggregates.json` | **yes** · `/language-game/discoveries/protein-material-aggregates.json` | generated-candidate hashes + integer N · not playable without an industry key |
+| `cells/xcode/Resources/language-game/discoveries/families.json` | **yes** · `/language-game/discoveries/families.json` | this family ledger |
+| `cells/xcode/Resources/language-game/press/catalog.json` | **yes** | wiki story index — not a discovery corpus |
+| `cells/xcode/Resources/language-game/mcp-tools.json` | **yes** | 53 MCP tool names (`jq ".tools|length"`, 2026-10-08; this row read 15) |
 | `llm-llvm-benchmark-suite/**/CATALOG.json` | **no** | HLE exam receipts |
 | Public wiki `corpus/study-04|06|07|11|12|13/` | wiki git only | sealed ledgers; not a second apex catalog |
 | IDE `protein-materials` / `orbital-satellite` templates | IDE chrome | **not** discovery catalogs. Do not treat as holdings. |
@@ -80,18 +82,15 @@ No UniProt / Materials Project / COD / satellite TLE catalog is hosted.
 |---|---|
 | Fan, Shen, Liang et al., arXiv:2407.11737 / DOI 10.1103/lq5r-sjp7 | Study 10 |
 | Luise et al., arXiv:2506.14665 (2025) | Study 15 |
-| Anima AI, Linear-Scaling DFT with Neural Operators (Aug 2026) — **their** 82,500-atom Mg / B300 / FNO claim | [Fourier Phantom](Impact-Study-Fourier-Phantom) · Studies 11+12+13. Not an Affine 82500 CALORIE. |
+| Anima AI, Linear-Scaling DFT with Neural Operators (Aug 2026) — no URL, bytes or sha256 recorded | Not mapped to any study. CORRECTED 2026-10-08: this row cited their 82,500-atom Mg / B300 / FNO figure with no provenance and mapped it onto Studies 11+12+13; the figure and the mapping are removed, as they were from the impact page. |
 | EHT 2022-D02-01 CyVerse DOI 10.25739/m140-ct59 | Study 07 |
-| Yang, Lu, Zhang et al., A&A 694 A86 · doi:10.1051/0004-6361/202453191 · arXiv:2502.03913 | Study 07 cited CMZ slim filaments — not a Claim |
+| Yang, Lu, Zhang et al., A&A 694 A86 · doi:10.1051/0004-6361/202453191 · arXiv:2502.03913 | Study 07 cited CMZ slim filaments — cited |
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not invent occupancy / SID / NMDB / µas / keV / eclipse / seismic / eht courts
-- Does not write a synthesis cookbook
-- Does not call Skala useless or folding solved
-- Does not say dark matter is disproved
-- Does not invent MCP tool names
+- Indexes the discoveries the served courts read
+- Names only served MCP tools
 
 **OPEN stays only 03, 05, 08.**

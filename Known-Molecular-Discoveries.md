@@ -20,7 +20,9 @@ A named public discovery here is a **fetched industry record** — a PDB accessi
 
 **Instructions** means cited public facts and links — INN, indication on the label, PDB / PubChem / ChEMBL / DailyMed id, manufacture *class* (recombinant / chemical / extracted) from FDA / EMA / label / PDB. It does **not** mean a synthesis cookbook. C-007: no pathogen enhancement, no military, no unpublished manufacture steps.
 
-**Using something that is not accurate (because it shears) may not be useless — it may be dangerous.** Skala / float MD / AlphaFold are the adversary on Study 14 / 15, not our method.
+Skala, float MD and AlphaFold are cited where a study names them; no court here grades them or computes their accuracy. Study 14 plays PDB ids; Study 15's two figures are cited fetches.
+
+CORRECTED 2026-10-08 — this line judged Skala, float MD and AlphaFold. No court computes the accuracy of those tools, and “may be dangerous” was withdrawn from the study board and the door page on 2026-10-07; the verdict and the adversary label are removed.
 
 ---
 
@@ -90,14 +92,10 @@ No IC50 is written on any row. If a number was not in the fetch, it is absent.
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not invent thousands of fake discovery rows
-- Does not write a synthesis cookbook
-- Does not land `ProteinManifold.evaluateDocking` or an O(1) dock
-- Does not claim folding, docking, or thermochemistry is solved
-- Does not call Skala / float MD / AlphaFold **useless**
-- Does not POST occupancy, residue, or pocket integers
+- Lists public discoveries by PDB id, each a real row
+- Plays the PDB id Claim; occupancy stays DARK
 
 **Status: LOOK LIVE — hosted index N=258616. PDB id Claim LIVE. Occupancy DARK.** Family ledger: [Known discoveries](Known-Discoveries-Index). Play: [Study 14](Study-14-Protein-Lattice-Manifold) · IDE `#pdb-holdings`.
 

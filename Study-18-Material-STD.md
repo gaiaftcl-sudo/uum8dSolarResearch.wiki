@@ -12,11 +12,11 @@
 | Affine story | https://affine.earth/language-game/#story/Study-18-Material-STD | this charter |
 | GitHub | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki/Study-18-Material-STD | door |
 
-The win is the **verified bond** to a public crystal STD. Generated material nicknames do not WIN. No minted `mp-` ids. No 46622-row catalog.
+The win is the **verified bond** to a public crystal STD. A key outside the authored fixture's COD numbers, `mp-` ids and space-group + Pearson pairs answers `REFUSED_NO_STD`. No minted `mp-` ids. No 46622-row catalog.
 
-Water / desalination: [Discoveries by user — desalination](Discoveries-By-User.md#water--desalination-materials). Steward-disk desalinate/RO/membrane titles this hour: **0**. Four COD water keys cited 2026-08-25 (graphite 9008569 · NaCl 1000041 · natrolite 1011255 · quartz 1011097). No minted `mp-` ids. No membrane synthesis steps.
+Walk: tap **Diamond — COD 9008564** or **Graphite — COD 9008569** — [Low-friction user flows](Low-Friction-User-Flows#materials--claim).
 
-**Using something that is not accurate (because it shears) may not be useless — it may be dangerous.**
+Water / desalination: [Discoveries by user — desalination](Discoveries-By-User#water--desalination-materials). Steward-disk desalinate/RO/membrane titles this hour: **0**. Four COD water keys cited 2026-08-25 (graphite 9008569 · NaCl 1000041 · natrolite 1011255 · quartz 1011097). No minted `mp-` ids. No membrane synthesis steps.
 
 ---
 
@@ -37,7 +37,9 @@ Name a crystal the way COD / Materials Project / IUCr already name it: **COD** n
 | `num_atoms` | Int64 | optional; `> 0` |
 | `source` + `role` | required | empty source → `REFUSED_UNATTRIBUTED` |
 
-Float density / GPa / mS/cm → HTTP 400 `REFUSED_FLOAT`.
+Float density / GPa / mS/cm → HTTP 400 `REFUSED_FLOAT` on the ingest path (`POST /language-invariant/game/material/ingest`).
+
+CORRECTED 2026-10-07 — this line did not name the door. On the MCP door, `math_court` copies only its listed argument keys into the court; `density` is not one of them, so `cod` 1011097 with a decimal `density` (as a number or a string) answered CALORIE WIN on 18/18 calls across the nine cells. The refusal above holds on the ingest path only. That measurement is of the binary served on 2026-10-07. A pending change hands `math_court` the whole arguments object as the court body, so `density` reaches the float refusal on the MCP door as well; it reaches the cells with the next roll and is re-measured there.
 
 ---
 
@@ -56,6 +58,8 @@ Diamond / silicon / Si-IV from 2026-08-24. Water keys fetched COD `result.php?fo
 | COD **1011097** | space_group **152** | Quartz low | CIF `_chemical_name_mineral Quartz low` · HTML 200 |
 
 No invented catalog. No minted mp- ids.
+
+Provenance: the 2026-08-25 COD `result.php` / CIF / HTML response bytes were not kept. Six rows cite `crystallography.net/cod/<n>.html`; the mp-149 row cites `next.materialsproject.org/materials/mp-149`. Each row now carries a data pin — the COD CIF URL, its byte count and its sha256, from two identical fetches on 2026-10-07 — or an `unpinned` reason where no stable bytes exist, beside the row in `IndustryStandardCourts.swift` (`materialFixture`); a WIN returns it under `cited_source_*`.
 
 ---
 
@@ -87,13 +91,10 @@ No invented catalog. No minted mp- ids.
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not mint Materials Project ids
-- Does not dump generated-candidate materials CSVs
-- Does not host SOP / transmutation / warfare guides
-- Does not invent occupancy / docking
+- Grades the crystal STD keys in the authored fixture
 
-Swift: the shipped substrate · domain `material`.
+Swift: `IndustryStandardCourts.swift` · domain `material`.
 
 C-007 arms (warfare / transmutation / gene-vector): **ABSENT FROM APEX**. File count on steward disk: **7**. No game.

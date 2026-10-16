@@ -28,23 +28,25 @@ gaiaftcl eclipse-watch --once            # single governed pass (smoke test)
 gaiaftcl eclipse-watch --poll-seconds 60 # the 24×7 loop
 ```
 
+**CORRECTED 2026-10-07 — the commands on this page live on branch `eclipse-2026`.** Measured with `git ls-tree eclipse-2026` and `git grep` over `*.swift` at HEAD: `eclipse-watch`, `eclipse-invariant` and `eclipse-wiki-render` live in `EclipseWatchCommand.swift`, `EclipseInvariantCommand.swift` and `EclipseWikiRenderCommand.swift` on branch `eclipse-2026` only, outside HEAD's ancestry; HEAD's Swift names none of them. The `GAIA` block below is that renderer's historical output; its Kp decimal is display text formatted through `Double`.
+
 Current ledger-borne state:
 
 <!-- GAIA:BEGIN live-status -->
-- Latest SWPC estimated Kp in ledger: 1.33 at 2026-08-18 11:36:00 UT
-- Latest GFZ definitive/nowcast Kp day in ledger: 2026-08-12
-- Latest magnetometer capture: BOU H at 2026-08-18 11:36:00 UT
+- Latest SWPC estimated Kp in ledger: 0.33 at 2026-07-17 10:38:00 UT
+- Latest GFZ definitive/nowcast Kp day in ledger: 2024-05-11
+- Latest magnetometer capture: BOU H at 2026-07-17 10:39:00 UT
 
 *Ledger-borne (renders identically until the next ingest).*
 <!-- GAIA:END live-status -->
 
-**What the live loop is and is not:** it is the eclipse-day capture and the storm gate. It is **not** the verdict — Madrigal's definitive gridded TEC posts on a measured two-to-three-week lag (resolution status below), and the resolution crucible is the judgment. Real-time TEC (NTRIP/GNSS streams) is Stage-4 territory with its own registrations.
+**What the live loop is:** the eclipse-day capture and the storm gate. The verdict comes from Madrigal's definitive gridded TEC and the resolution crucible. Real-time TEC (NTRIP/GNSS streams) is Stage-4 territory with its own registrations.
 
-## The resolution — runs the day the archive posts (~2026-08-30)
+## T+1 — the resolution
 
 The exact command chain lives in the [prediction registry](Eclipse-2026-Prediction-Registry). Sequence: ingest eclipse day + the three pre-registered control days (2026-08-05, 2026-08-19, 2026-07-16 — each must pass Kp ≤ 4 live or is excluded and reported) → build the 2026 fossils → `eclipse-invariant --historical --seal --save` → `eclipse-wiki-render`. The wiki's crucible tables become the public readout of whether the sealed claim held.
 
-## Standing maintenance (now → the grading window)
+## Standing maintenance (now → eclipse week)
 
 - `eclipse-wiki-render --check` after any ingest: exit 1 = the wiki drifted from the ledger → run the renderer.
 - `invariant-verify --game eclipse` and `--path …/eclipse-prediction-2026-08-12.invariant.json` at will — both must exit 0; any drift is a stop-everything signal.
@@ -52,10 +54,6 @@ The exact command chain lives in the [prediction registry](Eclipse-2026-Predicti
 
 ## Handoffs (outside the eclipse lane — stated, not performed)
 
-1. **Daemonizing the live loop:** the plist is staged at a staged launch agent; bootstrapping it requires deploying the shared CLI binary to the fleet path — a separate deployment stream. Until then the loop runs manually from the repo build binary.
-2. **Publishing this wiki:** a shipped script pushes to the public GitHub wiki remote — founder's action.
+1. **Daemonizing the live loop:** the plist is staged at `cells/launchd/com.gaiaftcl.franklin.eclipse-watch.plist`; bootstrapping it requires deploying the shared CLI binary to the fleet path — Games-1/2-stream territory. Until then the loop runs manually from the repo build binary.
+2. **Publishing this wiki:** the GitHub wiki is written in a checkout of its own repository and kept level with this one (`cells/xcode/scripts/ci/wikis-are-one.sh`); `scripts/publish_wiki.sh` is retired as a source (2026-10-14) and refuses.
 3. **Stage-4 registrations** (Earthdata/CDDIS 1 Hz RINEX, ESA EO/Swarm, SuperMAG, GAGE NTRIP) — founder account signups; none block current operations.
-
-## Resolution status — measured T+1 (2026-08-13)
-
-The sky kept the appointment; the archive has not yet: eclipse day measured quiet (max Kp 2.667, storm flag never raised), Madrigal posts on a measured two-to-three-week lag, and the grading window opens around 2026-08-30. The full dated status lives on the [prediction registry](Eclipse-2026-Prediction-Registry); the operational account is in [the first 27 days review](Eclipse-2026-First-27-Days-Review).

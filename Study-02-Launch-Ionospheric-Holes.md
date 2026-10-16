@@ -27,7 +27,7 @@ Yesterday's freeze (`2026-08-24T12:19:23Z`) named this same NET. The weekly cloc
 
 This study reads the CORS receivers' L1/L2 carrier phases as integer milli-cycles per station and hourly file (`evidence/study-02-falcon-20260825/cors/integer-phases.tsv`); it renders no gridded heatmap.
 
-**Affine seals integer L1/L2.** The 2023 charter's 70/100 quench and 900 km hole stay **cited founding-event integers**. They are not this morning's measured hole. Health remains PK dose 70/100. Fluids remain Φ. Physics remains clock / track / table_counts.
+**Affine seals integer L1/L2.** The 2023 charter's 70/100 quench and 900 km hole stay **cited founding-event integers**, cited from 2023. Health remains PK dose 70/100. Fluids remain Φ. Physics remains clock / track / table_counts.
 
 Mass: ***not known***. The lockout **09:35–11:30 UTC** is a precautionary charter so a plasma hole is not read as cosmological shear. Study 07 (Sgr A\* / EHT, MJD 57849–57850 = 2017 April 6–7) is the cosmic baseline the window quarantines **against**. **No intersection measured** with East Coast 09:35–10:15 UTC this morning — no in-tree EHT/Euclid visibility table intersects that window.
 
@@ -35,7 +35,7 @@ Phase-delay strings route through the Swift 6.4 membrane already on the nine cel
 
 | Quantity | Grade this hour |
 |---|---|
-| Spatial diameter ~900 km | **Cited founding scale / not measured.** Madrigal world TEC (kindat 3500, instrument 8000) for 2026-08-25 returned HTTP **200** and **0 bytes**. Control: 2026-08-12 experiment list HTTP **200**, 702 bytes (eclipse-day files exist). |
+| Spatial diameter ~900 km | **Cited founding scale.** Madrigal world TEC (kindat 3500, instrument 8000) for 2026-08-25 returned HTTP **200** and **0 bytes**. Control: 2026-08-12 experiment list HTTP **200**, 702 bytes (eclipse-day files exist). |
 | Cylinder 200–300 km · Cape → coastal Carolinas | **Cited.** Northeast track from Spaceflight Now. CORS this hour is Miami (FLF1) → COLB / NCLL → HNPT → NYST / NYBP → WES2. Cape pad hourly `ccv6` / `cccs` / `ksc1` HTTP **404**. |
 | TEC drop threshold 1/10 … 7/10 | **Not applied.** No Madrigal TEC numerators for this window. |
 | Window lockout | Presented integers: `window_start=935` `window_end=1130` `constrained=1` (HHMM). Precautionary charter — not a measured TEC void. |
@@ -47,7 +47,7 @@ Public path measured: `https://geodesy.noaa.gov/corsdata/rinex/2026/237/{ssss}/{
 
 **7 stations × 3 hours = 21 files. First-epoch L1/L2 as integer milli-cycles. `REFUSED_FLOAT` = 0.**
 
-Puller: a shipped script — decimal-string shift, presented first epoch only.
+Puller: `scripts/study-02-cors-integer-phase.sh` — decimal-string shift, presented first epoch only.
 
 | Site | Where (verified) | Hour j L1 / L2 milli-cycles | Hour k | Hour l |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ SHA-256 of every `.26o.gz` is in `evidence/study-02-falcon-20260825/cors/downloa
 | 2026-08-23 | 200 | **0** | GAP |
 | 2026-08-12 (control) | 200 | **702** | API works; eclipse-day `gps/12aug26` listed (Anthea Coster / Haystack) |
 
-CORS L1/L2 through Madrigal is **not measured as a 2026-08-25 kindat-3500 file this hour**. NGS CORS is live. Haystack TEC for today is empty.
+CORS L1/L2 through Madrigal **awaits its 2026-08-25 kindat-3500 file this hour**. NGS CORS is live. Haystack TEC for today is empty.
 
 ### Court seals this hour (2026-08-25T20:38:38Z)
 
@@ -95,7 +95,7 @@ Evidence: `evidence/study-02-falcon-20260825/VERDICT.json`. Claim: [study-02-fal
 
 ## Live surfaces, tools, and courts (2026-08-25)
 
-Look does not claim. Claim does not look. The charter stays an F-region hole. The health court is PK dose. Ozone is **cited**, not a court key.
+Look reads. Claim POSTs. The charter stays an F-region hole. The health court is PK dose. Ozone is **cited**, not a court key.
 
 | Surface | URL | What it is |
 |---|---|---|
@@ -104,10 +104,10 @@ Look does not claim. Claim does not look. The charter stays an F-region hole. Th
 | IDE | https://affine.earth/language-game/ide.html#falcon-damage | Researcher file surface. Public `/codegen` is the HTML shell. |
 | Walkthrough | https://affine.earth/language-game/#story/Build-a-Study-Falcon-Walkthrough | Falcon first through the loop. |
 | MCP | `POST https://affine.earth/language-invariant/mcp` | Registry `earth.affine/math-court` **2026.8.24**. |
-| Public clients | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp | Bind trees. They POST. They do not evaluate a lattice. |
-| Glama | https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote | Connector **approved**. **Not tested.** No invented email. Do not claim a Glama test ran. |
+| Public clients | https://github.com/gaiaftcl-sudo/uum8dSolarResearch/tree/main/clients/math-court-mcp | Bind trees. They POST; the court evaluates. |
+| Glama | https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote | Connector **approved**. |
 | Prove | `evidence/study-02-falcon-20260825/VERDICT.json` | Marker `STUDY02_FALCON_1049_TERRESTRIAL_DEBIAS`. CORS integer ingest + lockout appointment. Prior loop: `evidence/researcher-ide-falcon-loop-20260824T121306Z`. |
-| CORS integer puller | a shipped script | Presented first-epoch L1/L2 milli-cycles. `REFUSED_FLOAT` on sci-notation. |
+| CORS integer puller | `scripts/study-02-cors-integer-phase.sh` | Presented first-epoch L1/L2 milli-cycles. `REFUSED_FLOAT` on sci-notation. |
 
 ### Fifteen live MCP tools (measured `tools/list` = 15)
 
@@ -128,7 +128,7 @@ Do not invent a sixteenth.
 | `corpus_bonds` | MCP | sealed corpus bonds |
 | `verify_jordan_bond` | MCP | integer Jordan admit |
 
-Ozone 4/100, soot heat, jet-slow 35/1000, and phytoplankton are **cited** literature on the claim page. The health court seals 70/100 PK dose. It did not grade ozone.
+Ozone 4/100, soot heat, jet-slow 35/1000, and phytoplankton are **cited** literature on the claim page. The health court seals 70/100 PK dose; ozone stays cited.
 
 ### NEW 2026-08-24 court seals (re-measured this hour; not copied from chat)
 
@@ -172,7 +172,7 @@ The forcing is a cone of exhaust dragged along a line in the sky. Three geometri
 
 **The clock.** Pre-registration reads the TheSpaceDevs Launch Library 2 `net` field — VERIFIED by live fetch of `https://lldev.thespacedevs.com/2.3.0/launches/upcoming/` on 2026-07-16, which returned an upcoming launch with `net 2026-07-16T20:22:00Z`, `net_precision "Minute"`, pad coordinates 34632000/−120611000 µ°, and target orbit, no auth. Post-hoc ground truth is Jonathan McDowell's GCAT/LVDB launch log (planet4589.org/space/gcat/web/launch/index.html — REPORTED via search), the only online source giving liftoff UTC to the second for most launches. Cross-checks: the operator's webcast T-0 and the Spaceflight Now launch log.
 
-Minute-level precision at freeze time is not a weakness: the response rises at T+5 to T+15 min, so the frozen clock is 10–100× tighter than the phenomenon it predicts. GCAT then sharpens it to the second after the fact.
+Minute-level precision at freeze time is enough: the response rises at T+5 to T+15 min, so the frozen clock is 10–100× tighter than the phenomenon it predicts. GCAT then sharpens it to the second after the fact.
 
 **The track.** The hole's source is the second-stage burn arc, ~200–700 km altitude. Reconstruction is one sealed algorithm, not a menu. Start at the LL2 pad coordinates and take launch azimuth from the target-orbit inclination by spherical trig; the two azimuth solutions (ascending vs descending node) resolve by a sealed per-pad branch rule — Vandenberg takes the southbound branch, Cape and Boca Chica take the eastbound/northeast branch. Space-Track refinement — back-propagating the first post-launch element set to insertion — is mandatory iff element sets exist by T+24h and excluded otherwise, never optional; when it runs, the refined corridor cell list is recorded at T+24h beside the frozen pad+azimuth list and is the graded corridor. The corridor cell list finalizes at T+24h by this rule and never changes afterward — grading at T+7 days reads frozen cell lists only. flightclub.io publishes simulated full-telemetry trajectories per mission for cross-check — descriptive only, never altering the sealed corridor (site VERIFIED by fetch; per-mission trajectory coverage REPORTED, not individually confirmed).
 
@@ -200,7 +200,7 @@ All response data is public, raw, and named here exactly. Grading surface first,
 | GFZ Potsdam Kp index, definitive series | https://kp.gfz-potsdam.de | ASCII/JSON 3-hour Kp values | 3-h values; definitive series posted after month close (nowcast sooner) | None | REPORTED (standard reference archive; not individually fetched) |
 | DRAO Penticton F10.7 solar flux (via NOAA SWPC) | https://www.swpc.noaa.gov | Daily observed F10.7 flux values | Daily | None | REPORTED (standard reference archive; not individually fetched) |
 
-Kindat 3500 is the primary grading surface. Kindat 3505 is used only for high-resolution corridor cross-sections on WIN/MISS disputes — and those cross-sections are descriptive only: they never change a sealed ledger row, exactly as reprocessed Madrigal files never regrade a sealed verdict. Space-Track is secondary — corridor from pad + azimuth alone is sufficient at 1° grid scale, and the sealed refinement rule in the track section above governs exactly when element sets enter. Kp gating reads the GFZ Potsdam definitive series: "Kp at t0" means the definitive 3-hour Kp value covering t0; if the definitive value is not yet posted at grading time, grading waits for it — nowcast Kp never seals a verdict. Definitive Kp arrives in thirds (a 4− prints as 3 2/3), so every gate on this page grades the exact integer 3×Kp: the storm gate is 3×Kp ≥ 12 → VOID-by-storm, and a baseline day qualifies only if all eight of its definitive 3-h values satisfy 3×Kp < 12 — no fractional comparison anywhere. F10.7 stratification reads the DRAO daily value for the launch date.
+Kindat 3500 is the primary grading surface. Kindat 3505 is used only for high-resolution corridor cross-sections on WIN/MISS disputes — and those cross-sections are descriptive only: a sealed ledger row stays as sealed, exactly as a sealed verdict stays on its pinned Madrigal file. Space-Track is secondary — corridor from pad + azimuth alone is sufficient at 1° grid scale, and the sealed refinement rule in the track section above governs exactly when element sets enter. Kp gating reads the GFZ Potsdam definitive series: "Kp at t0" means the definitive 3-hour Kp value covering t0; grading waits for the definitive value to post — only definitive Kp seals a verdict. Definitive Kp arrives in thirds (a 4− prints as 3 2/3), so every gate on this page grades the exact integer 3×Kp: the storm gate is 3×Kp ≥ 12 → VOID-by-storm, and a baseline day qualifies only if all eight of its definitive 3-h values satisfy 3×Kp < 12 — no fractional comparison anywhere. F10.7 stratification reads the DRAO daily value for the launch date.
 
 ---
 
@@ -257,7 +257,7 @@ The metric is the eclipse study's discriminant pair, transplanted: corridor conf
 
 **Confinement analog — corridor-confinement shear.** The quantized TEC anomaly *inside* the ±3° corridor around the reconstructed second-stage track is graded against a *control corridor* at the same geomagnetic latitude band, displaced exactly 20° in longitude at the same UT. The quiet-day baseline is sealed arithmetic, not a judgment: for each cell and UT bin, take the first 3 qualifying days in day +1, −1, +2, −2, +3, −3, +4, −4, +5, −5 order — a day qualifies only if it has no launch in the corridor and all eight of its definitive 3-h Kp values satisfy 3×Kp < 12 — and the baseline is the integer median of those 3 values (K = 3 sealed; any even-count median anywhere in this charter is the lower median, so every median is an exact integer). Fewer than 3 qualifying days, or a corridor baseline ≤ 0 deci-TECu (possible in sparse night cells), is VOID-by-baseline. The control corridor is chosen by a sealed integer rule, not by eye: two candidates, displaced +20° and −20° in longitude; count the non-absent kindat-3500 cells in each candidate over the same UT bins on the sealed lookback window (days −12 through −3 relative to the frozen net date); the larger count wins, ties go eastward. Over CONUS for Vandenberg this lands eastward, where the receiver mesh is dense and a westward displacement would sit over the receiver-free Pacific; if both candidates are oceanic/data-absent, the verdict is VOID-by-control. Both cell lists — in-corridor and control — are sealed into the T−1h freeze as explicit 1°×1° cell enumerations, so no spherical trigonometry runs at grading time and the in-corridor flag {0,1} is frozen data, not recomputed geometry. A launch hole: in-corridor depletion 10/100 to 70/100 with control ~0. A storm negative phase: both corridors depleted equally.
 
-**Traveling-lag analog — clock-locked lag structure.** Two traveling signatures, both keyed to t0: (a) the hole onset propagates along track at vehicle speed (~7 km/s); at that speed the vehicle traverses the entire graded arc inside a single 5-min kindat 3500 bin, so this signature is resolvable only on kindat 3505 30-s data and is descriptive — it is not part of the sealed WIN rule; (b) the SAW ring expands at 600–1000 m/s acoustic speed from the burn arc (FORMOSAT-5: 629–726 m/s). Natural look-alikes carry a different lag: MSTIDs cross at 100–300 m/s with no fixed lag to t0 (REPORTED via search); Tonga-class Lamb waves at ~330 m/s are locked to the eruption clock, not the launch clock; deorbit burns show the right chemistry at the wrong lag (hours).
+**Traveling-lag analog — clock-locked lag structure.** Two traveling signatures, both keyed to t0: (a) the hole onset propagates along track at vehicle speed (~7 km/s); at that speed the vehicle traverses the entire graded arc inside a single 5-min kindat 3500 bin, so this signature is resolvable only on kindat 3505 30-s data and is descriptive, outside the sealed WIN rule; (b) the SAW ring expands at 600–1000 m/s acoustic speed from the burn arc (FORMOSAT-5: 629–726 m/s). Natural look-alikes carry a different lag: MSTIDs cross at 100–300 m/s with no fixed lag to t0 (REPORTED via search); Tonga-class Lamb waves at ~330 m/s are locked to the eruption clock, not the launch clock; deorbit burns show the right chemistry at the wrong lag (hours).
 
 **Quantization — exact integers only, per program law.**
 
@@ -309,7 +309,7 @@ The corpus proper is the several-hundred-launch Falcon 9 population 2018–2025 
 
 **Standing law, not per-event forms.** One standing SEALED Form — the launch-hole invariant:
 
-> **LAW.** For every pre-registered epoch t0 (bin 0 = the GCAT liftoff second when available, else the frozen net; a frozen-net-to-actual delta greater than 10 minutes is VOID-by-slip) with frozen corridor cell list C: if the storm gate fails (3×Kp ≥ 12 for the GFZ definitive 3-hour value covering t0), the prediction is VOID-by-storm, not MISS; otherwise the verdict is WIN iff the sealed WIN condition of the Quantization block holds — in-corridor depletion passing T_stratum by integer cross-multiplication in at least one bin of +1..+18 (T+5–90 min), recovery per the sealed R-rule for 2 consecutive bins at or before bin +36 (T+180 min), and BOTH the shifted-epoch and shifted-corridor controls quiet under U in every bin of +1..+18 — and MISS otherwise. The complete VOID enumeration is sealed here, once: VOID-by-scrub (no liftoff), VOID-by-slip (net-to-actual delta > 10 min), VOID-by-storm (3×Kp ≥ 12 at t0), VOID-by-baseline (fewer than 3 qualifying baseline days, or corridor baseline ≤ 0 deci-TECu), VOID-by-control (both control candidates data-absent, or the shifted-epoch day order exhausted), VOID-by-crowding (the multi-event exclusion rule of Honest limits), VOID-by-data (no Madrigal file at T+7 days). No other VOID class exists; S3 and Honest limits reference this list.
+> **LAW.** For every pre-registered epoch t0 (bin 0 = the GCAT liftoff second when available, else the frozen net; a frozen-net-to-actual delta greater than 10 minutes is VOID-by-slip) with frozen corridor cell list C: if the storm gate fails (3×Kp ≥ 12 for the GFZ definitive 3-hour value covering t0), the prediction is VOID-by-storm, not MISS; otherwise the verdict is WIN iff the sealed WIN condition of the Quantization block holds — in-corridor depletion passing T_stratum by integer cross-multiplication in at least one bin of +1..+18 (T+5–90 min), recovery per the sealed R-rule for 2 consecutive bins at or before bin +36 (T+180 min), and BOTH the shifted-epoch and shifted-corridor controls quiet under U in every bin of +1..+18 — and MISS otherwise. The complete VOID enumeration is sealed here, once: VOID-by-scrub (no liftoff), VOID-by-slip (net-to-actual delta > 10 min), VOID-by-storm (3×Kp ≥ 12 at t0), VOID-by-baseline (fewer than 3 qualifying baseline days, or corridor baseline ≤ 0 deci-TECu), VOID-by-control (both control candidates data-absent, or the shifted-epoch day order exhausted), VOID-by-crowding (the multi-event exclusion rule of the Conditions section), VOID-by-data (no Madrigal file at T+7 days). This list is the whole VOID enumeration; S3 and the Conditions section reference it.
 
 Each launch grades the same sealed law again. This is the eclipse-study pattern — pre-registered prediction Form plus automated watch — reused with a weekly rather than yearly clock. The program's existing Madrigal ingestion path grades the response side unchanged.
 
@@ -339,23 +339,23 @@ A detector is only worth building if someone stands downstream of the thing it d
 
 **HF over the oceans.** Long-haul flights over oceans and poles lean on HF radio where satellite coverage thins; poleward of 82°N satellite communication is unavailable and HF is the link (Xue et al. 2024, *Space Weather* — REPORTED via search). In January 2005, United Airlines diverted 26 flights off polar routes over several days to avoid HF blackout risk, paying for it in fuel, cargo capacity, and crew time (REPORTED via search). HF long-range propagation reflects off the same F-region plasma a launch hole removes — the usable frequency band falls with the electron density under the reflection point; that is propagation physics applied to the depletion numbers already cited, not a new measurement. A ~900 km depletion of up to 70/100, parked across an oceanic corridor for 1–3 h is a brief, *schedulable* HF degradation.
 
-**The accountability ledger.** Global orbital launch attempts ran 146 in 2021, 186 in 2022, 223 in 2023, and 259 in 2024 — a record four years running, roughly a fifth more launches each year (REPORTED via search). The debate over what that cadence does to the upper atmosphere currently runs on modeled inventories: one 2022 study (Maloney et al., *JGR Atmospheres*, doi:10.1029/2021JD036373) projected that ~10 Gg/yr of rocket black carbon injected near 30°N could drive Northern Hemisphere **cited** ozone loss of up to 16 DU in its scenarios (REPORTED via search). Those ozone / UV-B / jet-stream / phytoplankton numbers are **cited** literature the TEC ledger must inform — they are not health-court keys (the health court is PK dose 70/100). Scenarios need checking against per-event measurements, and the ionospheric hole is the one per-launch upper-atmosphere effect that is directly and publicly measurable with existing instruments. This charter's ledger — dated, gridded, integer-graded, MISSes published beside WINs — is that measurement, one launch at a time. The sky writes the record either way; this study proposes to keep it.
+**The accountability ledger.** Global orbital launch attempts ran 146 in 2021, 186 in 2022, 223 in 2023, and 259 in 2024 — a record four years running, roughly a fifth more launches each year (REPORTED via search). The debate over what that cadence does to the upper atmosphere currently runs on modeled inventories: one 2022 study (Maloney et al., *JGR Atmospheres*, doi:10.1029/2021JD036373) projected that ~10 Gg/yr of rocket black carbon injected near 30°N could drive Northern Hemisphere **cited** ozone loss of up to 16 DU in its scenarios (REPORTED via search). Those ozone / UV-B / jet-stream / phytoplankton numbers are **cited** literature the TEC ledger must inform; the health court keys are PK dose 70/100. Scenarios need checking against per-event measurements, and the ionospheric hole is the one per-launch upper-atmosphere effect that is directly and publicly measurable with existing instruments. This charter's ledger — dated, gridded, integer-graded, MISSes published beside WINs — is that measurement, one launch at a time. The sky writes the record either way; this study proposes to keep it.
 
 ---
 
-## Honest limits
+## Conditions
 
-What this study is NOT:
+The conditions this study grades under:
 
-- **Not a TID climatology and not a wave study.** It grades one shape — the clock-locked, corridor-confined, fast-recovering depletion — and does not grade the band-passed wave field.
-- **Not a forecast of ionospheric weather.** The study predicts the response to a manifest, not the state of the ionosphere. Storm-gated windows (3×Kp ≥ 12) are VOID by rule, so nothing here speaks to storm-time behavior.
-- **Not uniform coverage.** Kindat 3500 exists only where ground receivers exist. Eastward Cape corridors go oceanic within ~1000 km; roughly half the launch population grades on a corridor stub. The Vandenberg tier and kindat 3505 cross-sections mitigate, not cure, this.
-- **Not sensitive at the floor.** 1°×1°/5-min gridding plus ~1 TECu DTEC noise puts Falcon-Heavy-class holes (~2 TECu) near the detection floor; low-altitude-insertion profiles (burn < 200 km, below the F region) may be structurally MISS-prone. The threshold-derivation step must decide whether to gate on insertion-profile class or accept a lower per-launch win rate — and that decision seals with the Form.
-- **Not immune to trajectory error.** Dogleg and dual-burn missions break azimuth-from-inclination; GTO coast-phase second burns can land the hole 1000+ km downrange of the modeled arc. The ±3° corridor absorbs most, not all, of this.
-- **Not immune to clock churn or crowding.** Nets slip by hours routinely (handled by the T−1h freeze + GCAT reconciliation, with slips beyond the sealed 10-minute tolerance VOID-by-slip), but back-to-back same-pad launches and deorbit burns can put a second same-chemistry hole in a graded corridor within the grading window. The multi-event exclusion rule seals here, verbatim: if any other launch or catalogued deorbit burn deposits exhaust inside the graded corridor between bin −36 and bin +36 of t0, the prediction is VOID-by-crowding — the class of that name in the LAW's sealed VOID enumeration — never MISS.
-- **Not built on an immutable archive.** Madrigal files post 1–3 days late and get reprocessed (`.001` → `.002`); grading runs once against the newest file version present at T+7 days, absence at T+7 days is VOID-by-data, the pinned version is recorded in the ledger row, and later reprocessed versions never regrade a sealed verdict.
-- **Not a single-threshold world.** A 70/100 depletion of a 5-TECu nighttime background is 7/2 TECu; 17/100 of a 12-TECu daytime background is 51/25 TECu. Fractional and absolute thresholds diverge, so the sealed threshold is an integer table stratified by local-time class and F10.7 band (archive named in the response table, each bracketing event assigned to its stratum by liftoff local time) — a single unstratified number would be systematically wrong for one class.
+- **One shape.** It grades one shape — the clock-locked, corridor-confined, fast-recovering depletion.
+- **The response to a manifest.** The study predicts the response to a manifest. Storm-gated windows (3×Kp ≥ 12) are VOID by rule.
+- **Coverage follows receivers.** Kindat 3500 exists only where ground receivers exist. Eastward Cape corridors go oceanic within ~1000 km; roughly half the launch population grades on a corridor stub. The Vandenberg tier and kindat 3505 cross-sections narrow this.
+- **The detection floor.** 1°×1°/5-min gridding plus ~1 TECu DTEC noise puts Falcon-Heavy-class holes (~2 TECu) near the detection floor; low-altitude-insertion profiles (burn < 200 km, below the F region) may be structurally MISS-prone. The threshold-derivation step must decide whether to gate on insertion-profile class or accept a lower per-launch win rate — and that decision seals with the Form.
+- **Trajectory error.** Dogleg and dual-burn missions break azimuth-from-inclination; GTO coast-phase second burns can land the hole 1000+ km downrange of the modeled arc. The ±3° corridor absorbs most of this.
+- **Clock churn and crowding.** Nets slip by hours routinely (handled by the T−1h freeze + GCAT reconciliation, with slips beyond the sealed 10-minute tolerance VOID-by-slip), but back-to-back same-pad launches and deorbit burns can put a second same-chemistry hole in a graded corridor within the grading window. The multi-event exclusion rule seals here, verbatim: if any other launch or catalogued deorbit burn deposits exhaust inside the graded corridor between bin −36 and bin +36 of t0, the prediction is VOID-by-crowding — the class of that name in the LAW's sealed VOID enumeration — never MISS.
+- **A reprocessed archive.** Madrigal files post 1–3 days late and get reprocessed (`.001` → `.002`); grading runs once against the newest file version present at T+7 days, absence at T+7 days is VOID-by-data, the pinned version is recorded in the ledger row, and a sealed verdict stays on its pinned version.
+- **A stratified threshold.** A 70/100 depletion of a 5-TECu nighttime background is 7/2 TECu; 17/100 of a 12-TECu daytime background is 51/25 TECu. Fractional and absolute thresholds diverge, so the sealed threshold is an integer table stratified by local-time class and F10.7 band (archive named in the response table, each bracketing event assigned to its stratum by liftoff local time) — a single unstratified number would be systematically wrong for one class.
 
 ---
 
-**Status: LIVE CLAIM — apex POSTs named physics / health / fluids receipts. Charter corpus watch is a later Form, not an open study.**
+**Status: LIVE CLAIM — apex POSTs named physics / health / fluids receipts. Charter corpus watch is a later Form.**

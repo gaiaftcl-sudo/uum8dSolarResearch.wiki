@@ -1,31 +1,29 @@
-# Study 15 — Skala DFT shear
+# Study 15 — Skala 1.1 published figures (cited)
 
 **Status: CITED · court DARK — GMTKN55 2.72 / 2.8 kcal/mol fetched 2026-08-24**  
-**Program:** [Language-games study board](Language-Games-Study-Board) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) · [Fourier Phantom](Impact-Study-Fourier-Phantom)
+**Program:** [Language-games study board](Language-Games-Study-Board) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold) · [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) · [Impact study — Studies 11, 12, 13](Impact-Study-Fourier-Phantom)
 
 | Surface | URL / key | Cited vs sealed |
 |---|---|---|
 | Look | https://affine.earth/language-game/#researcher · [families GET](https://affine.earth/language-game/discoveries/families.json) | GET only. credentials omit. |
 | IDE | https://affine.earth/language-game/ide.html#skala-cited | LOOK template. No kcal POST. |
 | Court | none — no kcal / XC / GMTKN55 key | **DARK** |
-| Study 11 `geometry` (contrast) | `polytope_id=unit_square` `dilation=12` | LIVE Ehrhart: count **169** vol `1/1` · `dilation=1.5` → HTTP 400 `REFUSED_FLOAT` |
-| Humanity | A moving XC baseline treated as the molecule | **Using something that is not accurate (because it shears) may not be useless — it may be dangerous.** |
 
-This page **contrasts methods**. It does not write a 2D verdict that Skala “is useless” or that Affine “solved” thermochemistry. The win is the verified bond. Edge word on an unbound GMTKN55 integer court: ***not known***.
+This page records what Microsoft published about Skala 1.1, labelled as theirs. No Affine court reads a kcal/mol value, so nothing on this page is graded. Edge word on an unbound GMTKN55 integer court: ***not known***.
+
+CORRECTED 2026-10-07 — earlier text on this page compared Skala with Affine, called the 2,800 cal/mol figure a danger and named a moving XC baseline as an adversary. No substrate computation produced any of those statements; they are removed. The cited figures below are unchanged.
 
 ---
 
 ## For every reader — one paragraph
 
-Microsoft Skala 1.1 is a deep-learning exchange-correlation functional for DFT. Their own pages publish a GMTKN55 weighted error and a “continuously improving” release rule: each version supersedes the last. Affine.Earth OS freezes integer law. A float on the wire is refused. Nine cells replay the same Swift bytes. Study 11 at dilation 12 still returns count **169** volume `1/1`.
-
-**Using something that is not accurate (because it shears) may not be useless — it may be dangerous.** A kcal/mol miss treated as the molecule is a spatial collision: wrong pocket, wrong bond, wrong dose. GMTKN55 “2.8 kcal/mol average error” is that danger, **cited from their page**, not a dunk.
-
-Same continuum court as Anima’s FNO DFT (Aug 2026 — **their** 82,500-atom Mg / B300 claim). Skala shears the kcal. Anima shears the density via Fourier. Affine’s replacement is not a second XC functional: [Study 11](Study-11-Ehrhart-Volume-Shear) counts, [Study 12](Study-12-Quantum-Parallel-Repetition-Shear) locks state as rationals, [Study 13](Study-13-Connes-Rigidity-Shear) locks the Jordan link. Addendum: [Fourier Phantom](Impact-Study-Fourier-Phantom). Affine has not sealed an 82,500-atom Mg density.
+Microsoft Skala 1.1 is a deep-learning exchange-correlation functional for DFT. Their own pages publish a GMTKN55 weighted error and a “continuously improving” release rule: each version supersedes the last. Those are their statements, quoted with their URLs below. Affine has no kcal/mol court, so it neither reproduces nor grades them.
 
 ---
 
-## Fetches — 2026-08-24 (VERIFIED vs REPORTED)
+## Fetches — 2026-08-24 (as published by them)
+
+VERIFIED = the figure appears on the cited page as written here. REPORTED = the page states it as a result without the underlying table.
 
 | Claim | Number / fact | Grade | Source · date |
 |---|---|---|---|
@@ -38,48 +36,28 @@ Same continuum court as Anima’s FNO DFT (Aug 2026 — **their** 82,500-atom Mg
 | Release rule | “each release is designed to supersede the previous one”; “continuously improving” | **VERIFIED** | same blog · 2026-08-24 |
 | Training vs prior | 2.5× more data than predecessor | **VERIFIED** | same blog · 2026-08-24 |
 | Parameters | ~385k trainable | **VERIFIED** | model card · 2026-08-24 |
-| Production claim | “this is not a production model” | **VERIFIED** | model card · 2026-08-24 |
+| Production status | research model, in the model card's own wording | **VERIFIED** | model card · 2026-08-24 |
 | Paper | Luise et al., arXiv:2506.14665 (2025) | **VERIFIED** | model card citation · 2026-08-24 |
 
-Do not collapse 2.72 and 2.8 into one invented number. Cite both spellings. The blog’s **2.8 kcal/mol** is the danger figure this charter names in the humanity clause.
+Do not collapse 2,720 and 2,800 cal/mol into one invented number. Cite both spellings.
+
+Provenance: the bytes fetched on 2026-08-24 were not kept. The model card was fetched again twice on 2026-10-08 with identical bytes: `https://microsoft.github.io/skala/model-card/skala-1.1.html`, 69,391 B, sha256 `f0ba50e78557077f99b070b8f53afe8b00b66f798f5a83eb61bca4e8c9ed1061` (server `last-modified` 2026-10-06). Its text carries the WTMAD-2 figure (2,720 cal/mol, written there in kcal/mol), W4-17, ~385k trainable parameters, its research-model status and arXiv 2506.14665. The blog answered HTTP 403 to a non-browser fetch on 2026-10-08 and is not pinned; the GitHub and CP2K / GauXC pages are not pinned. The snapshot bytes are not committed.
 
 ---
 
-## Comparison — Affine.Earth OS vs Microsoft Skala 1.1
+## What Affine does on this study
 
-**Using something that is not accurate (because it shears) may not be useless — it may be dangerous.**
+1. **No kcal court.** There is no `game_id` that reads a kcal/mol, XC or GMTKN55 value. The court is **DARK**.
+2. **Name the health court.** PK is `mass_milli` / `vol_milli` (dose).
 
-| Axis | Skala (measured from their page) | Affine (measured from our membrane) |
-|---|---|---|
-| **Baseline** | Deep-learning XC on DFT. Releases supersede. Blog: continuously improving functional. | Frozen integer law. Study 11 dilation 12 still count **169** vol `1/1`. |
-| **Error** | GMTKN55 WTMAD-2 **2.72 kcal/mol** (model card) / weighted average **2.8 kcal/mol** (blog). Both fetched 2026-08-24. | `REFUSED_FLOAT` or exact residue 0. No kcal/mol court today. |
-| **Replay** | GPU FMA / non-associative SCF (PySCF, GPU4PySCF, CP2K/GauXC). Two codes agree to 0.1 kcal/mol MAD on their subset — still kcal. | Nine cells, same Swift law, same bytes. |
-| **Consensus** | Shifting kcal/mol as the next release replaces the last. | V234 / court receipt. `source` + `role` required. Empty source → `REFUSED_UNATTRIBUTED`. |
-| **Method** | Neural XC energy from density / meta-GGA features; SCF until a float energy. | Occupancy appointment (Study 14 grammar) or Ehrhart count (Study 11 LIVE). No second DFT law. |
-| **Danger** | A 2.8 kcal/mol average miss treated as the molecule is a spatial collision: wrong pocket, wrong bond, wrong dose. | Refuse the float or seal the integer. Health court remains PK dose (`mass_milli`/`vol_milli`), not a pocket. |
-
-Adversary: the “continuously improving” functional — a baseline that moves after the claim. Edge: we do **not** claim a GMTKN55 integer court today. That court is DARK. Honest word: ***not known***.
+Study 14 states the protein / ligand grammar. The public discovery index is [Known molecular discoveries](Known-Molecular-Discoveries) — Look LIVE, Claim DARK.
 
 ---
 
-## What Affine does on this shear
+## What this page does
 
-1. **Refuse the float.** `dilation=1.5` on geometry is HTTP 400 `REFUSED_FLOAT` (measured LIVE on Study 11). A kcal field would be the same refuse — when a chemistry key exists.
-2. **Seal the integer.** Study 11 `unit_square` + `dilation=12` → count 169, volume `1/1`. That is Ehrhart, not a fold, and not GMTKN55.
-3. **Replay on nine cells.** Same Swift membrane. No GPU FMA as the law.
-4. **Name the health court.** PK is `mass_milli` / `vol_milli` (dose). It is not a binding pocket and it is not a Skala energy.
-
-Study 14 states the protein / ligand grammar. The public discovery index is [Known molecular discoveries](Known-Molecular-Discoveries) — Look LIVE, Claim DARK. This page states why a sheared XC baseline is the **adversary**, not a dunk target.
-
----
-
-## What this page does not do
-
-- Does not call Skala **useless**
-- Does not claim Affine has a GMTKN55 integer court
-- Does not claim docking, folding, or thermochemistry is solved
-- Does not land `ProteinManifold.evaluateDocking` or an O(1) dock stub
-- Does not treat Study 11 geometry as a protein fold
+- Cites Skala's published figures as theirs, beside a DARK court
+- Keeps Study 11 geometry on its own court
 
 ---
 

@@ -5,7 +5,7 @@
 
 A public discovery here is a **verified bond to a cited industry id** — ICD/DOID, a 4-char PDB accession in the hosted holdings, an InChIKey/CID, a COD/mp row, or two keys appointed together. The catalog N is how many ids the cell hosts. The WIN is that the presented id is on the court. Occupancy / docking / treatment stay off this page.
 
-FoT is the base. Public flourishing. A steward-disk folder label is not a brand.
+FoT is the base. Public flourishing. A steward-disk folder label is a label.
 
 Thousands = measured catalog **N**, not invented fact sheets. Two hosted catalogs, **never added**:
 
@@ -24,13 +24,13 @@ Health court is PK **dose** (`mass_milli` / `vol_milli`), not a pocket and not a
 
 | User | Act | Goal | Catalog N | Industry key | IDE | WIN | Refuse |
 |---|---|---|---|---|---|---|---|
-| **Researcher** | LOOK | GET catalogs, no identity | 258616 and 125302 stated separately | none on Look | [`#protein-material-look`](https://affine.earth/language-game/ide.html#protein-material-look) · [\#researcher](https://affine.earth/language-game/#researcher) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) | GET HTTP 200 | this door never POSTs |
+| **Researcher** | LOOK | GET catalogs, no identity | 258616 and 125302 stated separately | none on Look | [`#protein-material-look`](https://affine.earth/language-game/ide.html#protein-material-look) · [\#researcher](https://affine.earth/language-game/#researcher) · [impact page](Impact-Study-Stellar-Dynamo-Kill-Shot) | GET HTTP 200 | this door never POSTs |
 | **Chemist** | CLAIM | InChIKey + CID | 6 fixture rows | `inchikey` + `cid` | [`#chemistry-inchi`](https://affine.earth/language-game/ide.html#chemistry-inchi) | CID **2244** / **5291** CALORIE | `cid` 99999999 → `REFUSED_NO_STD` |
 | **Materials** | CLAIM | COD / mp / space-group | 7 fixture rows | `cod` / `mp_id` / `space_group`+`pearson` | [`#material-std`](https://affine.earth/language-game/ide.html#material-std) | COD **9008564** / **9008569** CALORIE | `mp-99999999` → `REFUSED_NO_STD` |
 | **Disease / protein** | CLAIM | ICD/DOID + PDB id | fixture 12 + holdings 258616 | `icd`+`doid` · `pdb_id` | [`#disease-icd`](https://affine.earth/language-game/ide.html#disease-icd) · [`#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) | **C67** / **C50** / **4HHB** / **2HYY** CALORIE | `Bladder_Cancer_111` / `ZZZZ` → `REFUSED_NO_STD` |
-| **Astrophysicist** | CLAIM | Integer `(q,r)` + `n/d` dynamo step | 1 cited fixture | `q` `r` `n` `d` | [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) | `(0,1)`+`1/2` WIN `STUDY21_DYNAMO_INTEGER_STEP` | `k=0.15` → `REFUSED_FLOAT` |
+| **Astrophysicist** | CLAIM | Integer `(q,r)` + `n/d` dynamo step | 1 cited fixture | `q` `r` `n` `d` | [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) · [impact page](Impact-Study-Stellar-Dynamo-Kill-Shot) | `(0,1)`+`1/2` WIN `STUDY21_DYNAMO_INTEGER_STEP` | `k=0.15` → `REFUSED_FLOAT` |
 | **Builder** | BUILD | IDE hash → court HUD | families.json | the hash names the court | [`#chooser`](https://affine.earth/language-game/ide.html#chooser) | POST selected id → WIN | do not invent a `game_id` |
-| **Public / press** | SHARE | wiki stories that cross-see affine.earth | same two N | cited public ids | [`#discoveries-index`](https://affine.earth/language-game/ide.html#discoveries-index) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) | story names the hash | no cure protocol · no minted STD |
+| **Public / press** | SHARE | wiki stories that cross-see affine.earth | same two N | cited public ids | [`#discoveries-index`](https://affine.earth/language-game/ide.html#discoveries-index) · [impact page](Impact-Study-Stellar-Dynamo-Kill-Shot) | story names the hash | no cure protocol · no minted STD |
 
 Look omits credentials. Claim needs `source`+`role`.
 
@@ -68,7 +68,7 @@ Charter: [Study 16](Study-16-Disease-Type) · [Study 14](Study-14-Protein-Lattic
 
 ## Combinations — small molecule + protein
 
-Appointment of **two industry keys**. Not docking. Not a pose. Not kcal/mol. Not IC50.
+Appointment of **two industry keys**.
 
 WIN iff `pdb_id` is in holdings **and** CID/InChIKey already passes the chemistry court (fixture, or well-formed InChIKey + integer hbd/hba/lipinski).
 
@@ -97,9 +97,11 @@ https://affine.earth/language-game/study-20-rife.html · [`#rife-frequency`](htt
 
 ## Stellar dynamo (Study 21)
 
-Kill shot against the continuum. Court: integer `(q,r)` + rational `n/d` + source+role. Cited fixture is Study 13 `Z2_a2b` linking **(0,1)** plus **1/2** — not a star’s measured B. van Saders et al. 2016 (DOI 10.1038/nature16168) is **their** weakened-magnetic-braking patch. Affine does not invent a Kepler/TESS CALORIE.
+The Study 21 court reads four integers: a Jordan link `(q,r)` and a rational step `n/d`, with source and role. Its cited fixture is Study 13 `Z2_a2b` linking **(0,1)** plus **1/2** — not a star’s measured B; the court computes no stellar quantity. van Saders et al. 2016 (DOI 10.1038/nature16168) is cited, not graded. No Kepler/TESS CALORIE is claimed.
 
-https://affine.earth/language-game/study-21-dynamo.html · [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) · [Study 21](Study-21-Stellar-Dynamo-Shear) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot)
+CORRECTED 2026-10-08 — this paragraph opened “Kill shot against the continuum” and called van Saders et al. 2016 “their weakened-magnetic-braking patch”. The court computes neither statement (it reads four integers, as the impact page states since its 2026-10-07 correction); both are removed, and the link labels on this page now read “impact page”.
+
+https://affine.earth/language-game/study-21-dynamo.html · [`#stellar-dynamo`](https://affine.earth/language-game/ide.html#stellar-dynamo) · [Study 21](Study-21-Stellar-Dynamo-Shear) · [impact page](Impact-Study-Stellar-Dynamo-Kill-Shot)
 
 ---
 
@@ -138,14 +140,11 @@ Charter: [Study 18](Study-18-Material-STD)
 | LOOK | Researcher | GET catalogs. credentials omit. |
 | CLAIM | Chemist · Materials · Disease / protein | POST industry key + source+role |
 | BUILD | Builder | `ide.html` hash · court HUD search / sample / POST |
-| SHARE | Public / press | this wiki · GitHub tab · affine `#story/` · [Fourier Phantom](Impact-Study-Fourier-Phantom) · [Death of continuous shear](Death-of-Continuous-Shear) · [stellar dynamo kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) |
+| SHARE | Public / press | this wiki · GitHub tab · affine `#story/` · [what the three laws print](Impact-Study-Fourier-Phantom) · [Integer courts across domains](Death-of-Continuous-Shear) · [Impact study — stellar dynamo](Impact-Study-Stellar-Dynamo-Kill-Shot) |
 
 **OPEN stays 03 / 05 / 08.**
 
-## What this page does not do
+## What this page does
 
-- Does not invent 100k fact sheets
-- Does not write a cancer-cure or treatment protocol
-- Does not host occupancy / docking
-- Does not brand a steward-disk folder label
-- Does not collapse 258616 and 125302
+- Lists the discoveries each user type can play, by industry key
+- Keeps 258616 and 125302 as two catalogs

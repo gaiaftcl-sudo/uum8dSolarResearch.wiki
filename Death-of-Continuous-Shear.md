@@ -1,24 +1,26 @@
-# Death of continuous shear
+# Integer courts across domains
 
-**Door page — 2026-08-25.** Two public surfaces, one law.
+**Door page — 2026-08-25 · rewritten 2026-10-07 to report only what the substrate computes.** Three public pages, one arithmetic.
+
+CORRECTED 2026-10-07 — this door called the continuum "dead as a seal", called Study 21 a kill shot, described a cited demonstration and a cited functional as the same "continuum court", and said a cited kcal figure "may be dangerous". None of that was computed by the substrate; it is removed.
 
 | Read | What it is |
 |---|---|
-| [Impact study — the stellar dynamo kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot) | **Lead corpus.** Weakened magnetic braking / gyrochronology is their patch. Integer \((q,r)+(n/d)\) is the court. Study 21. |
-| [Impact study — the death of continuous shear](Impact-Study-Death-of-Continuous-Shear) | Long rewrite. Physics, health, finance, CS, continuum CFD. Old equations named. Continuum dead as a **seal**, legal as a **picture**. Section 6 now carries the dynamo row. |
-| [Impact study — the Fourier Phantom](Impact-Study-Fourier-Phantom) | Addendum. Anima AI / Kohn–Sham / FNO DFT vs affine.earth. Dual-pronged: epistemological shear + thermodynamic shear. |
+| [Impact study — stellar dynamo](Impact-Study-Stellar-Dynamo-Kill-Shot) | Study 21: the court reads integer \((q,r)+(n/d)\) and computes no stellar quantity. Two 2016 papers are cited as theirs. |
+| [Impact study — integer courts across domains](Impact-Study-Death-of-Continuous-Shear) | The exact arithmetic the courts use, the law prints of Studies 11–13, and the physics / health / finance / cs / fluids courts with their markers and keys. |
+| [Impact study — Studies 11, 12, 13](Impact-Study-Fourier-Phantom) | The three laws side by side: what each law prints and the command that prints it. |
 
-**Replacement of that continuum pipeline = Studies 11 + 12 + 13**, LIVE on affine.earth:
+**Courts, LIVE on affine.earth:**
 
-| Study | What it replaces | IDE |
+| Study | What the court reads and prints | IDE |
 |---|---|---|
-| [11 Ehrhart volume](Study-11-Ehrhart-Volume-Shear) | Hohenberg–Kohn \(\int\rho(r)\,dr\) | https://affine.earth/language-game/ide.html#ehrhart-volume |
-| [12 Quantum parallel repetition](Study-12-Quantum-Parallel-Repetition-Shear) | many-electron \(\psi\), Born amplitudes | https://affine.earth/language-game/ide.html#qpr |
-| [13 Connes rigidity](Study-13-Connes-Rigidity-Shear) | Kohn–Sham potential / MO landscape | https://affine.earth/language-game/ide.html#connes-rigidity |
-| [21 Stellar dynamo](Study-21-Stellar-Dynamo-Shear) | Continuous MHD / gyrochronology \(\mathrm{d}\omega/\mathrm{d}t=-k\omega^{a}\) | https://affine.earth/language-game/ide.html#stellar-dynamo |
+| [11 Ehrhart volume](Study-11-Ehrhart-Volume-Shear) | lattice counts \(L(t)\), the Ehrhart polynomial and the exact volume \(\Delta^d L(0)/d!\) | https://affine.earth/language-game/ide.html#ehrhart-volume |
+| [12 Quantum parallel repetition](Study-12-Quantum-Parallel-Repetition-Shear) | the enumerated CHSH classical value `3/4` and the discrete rate \((3/4)^n\) | https://affine.earth/language-game/ide.html#qpr |
+| [13 Connes rigidity](Study-13-Connes-Rigidity-Shear) | relator-reduced words → linking \((q,r)\) and rigid class | https://affine.earth/language-game/ide.html#connes-rigidity |
+| [21 Stellar dynamo](Study-21-Stellar-Dynamo-Shear) | integer \((q,r)\) and a rational step \(n/d\), \(d>0\) | https://affine.earth/language-game/ide.html#stellar-dynamo |
 
-Anima’s 82,500-atom Mg / B300 / FNO run is **their** published claim. Affine does not seal that density. Affine seals the integer courts that replace the pipeline. Study 15 Skala GMTKN55 **2.72 / 2.8** is the same continuum court, **CITED**, kcal **DARK**. Using a sheared kcal as the molecule may be dangerous.
+Study 15 cites Skala 1.1's published GMTKN55 figures **2,720 / 2,800** cal/mol as theirs (written there in kcal/mol); the kcal court is **DARK** — [Study 15](Study-15-Skala-DFT-Shear).
 
-Look: [\#researcher](https://affine.earth/language-game/#researcher) · stories: [dynamo kill shot](https://affine.earth/language-game/#story/Impact-Study-Stellar-Dynamo-Kill-Shot) · [Fourier Phantom](https://affine.earth/language-game/#story/Impact-Study-Fourier-Phantom) · [continuum rewrite](https://affine.earth/language-game/#story/Impact-Study-Death-of-Continuous-Shear)
+Look: [\#researcher](https://affine.earth/language-game/#researcher) · stories: [stellar dynamo](https://affine.earth/language-game/#story/Impact-Study-Stellar-Dynamo-Kill-Shot) · [Impact study — Studies 11, 12, 13](https://affine.earth/language-game/#story/Impact-Study-Fourier-Phantom) · [integer courts across domains](https://affine.earth/language-game/#story/Impact-Study-Death-of-Continuous-Shear)
 
 OPEN stays **03 / 05 / 08**. Study 21 game_id `dynamo` is **LIVE CLAIM** — HTTP 200 `STUDY21_DYNAMO_INTEGER_STEP`.

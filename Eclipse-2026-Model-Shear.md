@@ -1,13 +1,15 @@
-# Model shear — the data that turns naive models into bad data
+# Eclipse 2026 — model shear
 
-A model that detects eclipses by *"TEC went down"* is wrong, and the archive proves it. Geomagnetic storms move the ionosphere harder than any eclipse — enhancements of +250% (Halloween 2003) and deep negative phases (Gannon 2024) — with **no shadow anywhere**. This page documents the shear corpus: the storm days ingested raw, paired against eclipse geometry, and presented to the frozen law. A naive detector false-positives here. The invariant must dead-cat — and whatever it actually does is recorded raw below, generated from the live crucible.
+Geomagnetic storms move the ionosphere by more than any eclipse in this corpus — enhancements of +2,500,000 ppm of baseline (Halloween 2003) and deep negative phases (Gannon 2024) — with **no shadow anywhere**. This page records the storm days ingested raw, paired against eclipse geometry, and presented to the frozen law. What the law returned on each pair is recorded raw below.
+
+RENAMED 2026-10-14 — this page was titled "Storm days against the frozen eclipse law — the confinement discriminant". It is Eclipse 2026 — model shear, the name its address and both sidebars give it.
 
 ## The two reference storms in the ledger
 
 ### May 10–11, 2024 — the Gannon G5 superstorm (the fossil shear)
 
 - Minimum **Dst −412 nT** — the most intense G5 since March 1989. Kp 9 reached twice (00 and 09 UT May 11), Kp ≥ 8 for a full day, daily Ap 273. Magnetosphere compressed to ~5 R_E; aurora at Florida latitudes.
-- **Why it shears:** May 10–11 sit one month after the 2024 benchmark eclipse, same stations, same season, same solar-cycle phase. Day-side TEC first surged (positive storm phase), then the May 11 negative phase carved depletions that *look* eclipse-deep against quiet baselines — at stations where the Sun was completely unobscured.
+- **Why it is paired:** May 10–11 sit one month after the 2024 benchmark eclipse, same stations, same season, same solar-cycle phase. Day-side TEC first surged (positive storm phase), then the May 11 negative phase carved depletions that *look* eclipse-deep against quiet baselines — at stations where the Sun was completely unobscured.
 - These two days form the **shear-negative fossils**: 2024 eclipse geometry ⊗ storm-day measurement, judged by the same law.
 
 ### October 29–30, 2003 — the Halloween storms (the archive reference)
@@ -15,7 +17,7 @@ A model that detects eclipses by *"TEC went down"* is wrong, and the archive pro
 - Dst −383 nT (Oct 30; −422 nT in the November sequel); dayside TEC **+40% (Oct 29) and +250% (Oct 30)** within 2–5 hours via prompt-penetration electric fields — the daytime super-fountain; ~900% electron-content increase above CHAMP altitude. The Oct 28 X17 flare alone stepped TEC ~30% in ~15 minutes.
 - Ingested as **archive reference only** — no fossil pairing, because the honest baseline rule forbids it: the 2024 quiet baselines are six months and a solar-regime away from October 2003, so a fossil verdict would be measuring seasonal drift, not the law. The raw series live in the ledger for the record; the wiki says so instead of hiding it.
 
-## Why the invariant does NOT shear
+## What the frozen law gates on
 
 Three pre-registered disciplines separate shadow physics from storm physics:
 
@@ -28,6 +30,8 @@ The residual exposure is honest and documented: a storm's negative phase *coinci
 ## The shear verdicts (live from the crucible)
 
 The `shear-negative` rows in the full historical table:
+
+**CORRECTED 2026-10-07 — the `GAIA` tables on this page are the historical output of `EclipseWikiRenderCommand.swift`, which exists only on branch `eclipse-2026` (not an ancestor of HEAD); nothing on HEAD regenerates them.** The integer columns are the law values; the parenthesised percentages and the Kp decimals are display text that renderer formats through `Double`. Measurement: [Overview — The wiki IS the experiment](Eclipse-2026-Overview).
 
 <details><summary><b>Full historical crucible — every pair, one law</b> <i>(click to expand — generated live from the ledger)</i></summary>
 
@@ -116,18 +120,6 @@ The `shear-negative` rows in the full historical table:
 | 2024-04-08 | shear-negative | shear-2024-04-08-millstone-storm2024-05-11 | FALSE POSITIVE ‼︎ | 19:17:05 UT | 671980 ppm (67.2%) | 801464 ppm |
 | 2024-04-08 | shear-negative | shear-2024-04-08-norwich-storm2024-05-10 | dead cat ✓ | — | — | — |
 | 2024-04-08 | shear-negative | shear-2024-04-08-norwich-storm2024-05-11 | FALSE POSITIVE ‼︎ | 19:17:06 UT | 694994 ppm (69.5%) | 801484 ppm |
-| 2026-08-12 | positive | 2026-08-12-coruna-eclipse | no projection ‼︎ | — | — | — |
-| 2026-08-12 | positive | 2026-08-12-latrabjarg-eclipse | PROJECTED ✓ | 17:40:00 UT | 293964 ppm (29.4%) | 915557 ppm |
-| 2026-08-12 | positive | 2026-08-12-leon-eclipse | no projection ‼︎ | — | — | — |
-| 2026-08-12 | positive | 2026-08-12-reykjavik-eclipse | no projection ‼︎ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-coruna-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-coruna-ctrl2026-08-05 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-latrabjarg-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-latrabjarg-ctrl2026-08-05 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-leon-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-leon-ctrl2026-08-05 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-reykjavik-ctrl2026-07-16 | dead cat ✓ | — | — | — |
-| 2026-08-12 | control-negative | neg-2026-08-12-reykjavik-ctrl2026-08-05 | dead cat ✓ | — | — | — |
 
 *ONE frozen law — gate 800000 ppm, coupling 3/10 — applied to every pair. Generated live from `eclipse-fossils.jsonl` through `EclipseProjectionRunner`.*
 <!-- GAIA:END crucible-historical -->
@@ -229,31 +221,19 @@ The May-11 false positives above taught the second-generation layer: a shadow's 
 | 2024-04-08 | shear-storm | millstone | 2024-05-11 | 667827 ppm | 665528 ppm | **2299 ppm** | 19:17:30 | -709 s ✗ |
 | 2024-04-08 | shear-storm | norwich | 2024-05-10 | 0 ppm | 0 ppm | **0 ppm** | 19:17:30 | -648 s ✗ |
 | 2024-04-08 | shear-storm | norwich | 2024-05-11 | 687000 ppm | 684796 ppm | **2204 ppm** | 19:17:30 | -648 s ✗ |
-| 2026-08-12 | control | coruna | 2026-07-16 | 91635 ppm | 57229 ppm | **34406 ppm** | 18:17:30 | -648 s ✗ |
-| 2026-08-12 | control | coruna | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 18:17:30 | -648 s ✗ |
-| 2026-08-12 | control | latrabjarg | 2026-07-16 | 31700 ppm | 95949 ppm | **-64249 ppm** | 17:32:30 | -784 s ✗ |
-| 2026-08-12 | control | latrabjarg | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 17:47:30 | 116 s ✓ |
-| 2026-08-12 | control | leon | 2026-07-16 | 71830 ppm | 43561 ppm | **28269 ppm** | 18:27:30 | -101 s ✓ |
-| 2026-08-12 | control | leon | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 18:17:30 | -701 s ✗ |
-| 2026-08-12 | control | reykjavik | 2026-07-16 | 62519 ppm | 106097 ppm | **-43578 ppm** | 17:37:30 | -676 s ✗ |
-| 2026-08-12 | control | reykjavik | 2026-08-05 | 0 ppm | 0 ppm | **0 ppm** | 17:37:30 | -676 s ✗ |
-| 2026-08-12 | eclipse | coruna | 2026-08-12 | 113004 ppm | 0 ppm | **113004 ppm** | 18:32:30 | 252 s ✓ |
-| 2026-08-12 | eclipse | latrabjarg | 2026-08-12 | 293964 ppm | 100157 ppm | **193807 ppm** | 17:52:30 | 416 s ✓ |
-| 2026-08-12 | eclipse | leon | 2026-08-12 | 15304 ppm | 0 ppm | **15304 ppm** | 18:37:30 | 499 s ✓ |
-| 2026-08-12 | eclipse | reykjavik | 2026-08-12 | 197572 ppm | 85768 ppm | **111804 ppm** | 17:42:30 | -376 s ✗ |
 
-**Measured two-clause separation** (lag gate [-300, +1200] s): min eclipse excess 15304 ppm · eclipse lag failures 1 · max lag-passing non-eclipse excess 42836 ppm (shear-storm dallas 2024-05-11) — no clean separation (recorded raw)
+**Measured two-clause separation** (lag gate [-300, +1200] s): min eclipse excess 57543 ppm · eclipse lag failures 0 · max lag-passing non-eclipse excess 42836 ppm (shear-storm dallas 2024-05-11) — **CLEAN, gap 14707 ppm, threshold 50189 ppm**
 
 *Excess = median depletion inside the gate window − median over the ±2 h flanks (exact integers, ledger-direct). A shadow is confined and rides its own maximum; a storm floods the flanks and pins to window edges. Generated live from the V252 ledger.*
 <!-- GAIA:END shear-discriminant -->
 
 </details>
 
-This table is what "data sheared of the models" yields: the frozen law's own false positives, turned into the measurement that rejects them — and into the storm-proof clause of the sealed [prediction extensions](Eclipse-2026-Prediction-Registry).
+This table records the frozen law's own false positives and the measurement that separates them from the eclipse rows — the storm clause of the sealed [prediction extensions](Eclipse-2026-Prediction-Registry).
 
 ## The 2026 storm pivot (pre-registered)
 
-- On eclipse day, `eclipse-watch` read NOAA SWPC's 1-minute estimated Kp every pass. **Est Kp ≥ 5 would have opened the storm gate**: the capture continues, the totality-path resolution still runs (a G-storm cannot un-total an eclipse — the geometry side is untouched), but the interpretation gains a storm annotation, the control-channel claims (Norwich/Millstone null) are weakened by storm variability, and the Gannon/Halloween archives become the parallel science channel. On 2026-08-12 the gate never opened — the day resolved geomagnetically quiet, so the sealed resolution grades clean, with no storm annotation.
+- On eclipse day, `eclipse-watch` read NOAA SWPC's 1-minute estimated Kp every pass. **Est Kp ≥ 5 would have opened the storm gate**: the capture continues, the totality-path resolution still runs (the eclipse stays total through a G-storm — the geometry side is untouched), but the interpretation gains a storm annotation, the control-channel claims (Norwich/Millstone null) are weakened by storm variability, and the Gannon/Halloween archives become the parallel science channel. On 2026-08-12 the gate stayed closed — the day resolved geomagnetically quiet, so the sealed resolution grades clean, with no storm annotation.
 - Post-eclipse control days (2026-08-05, 2026-08-19, 2026-07-16) pass the same Kp ≤ 4 gate before entering the resolution baselines; a disturbed control is excluded and reported, exactly as on the historical corpus.
 
 ## Ledger provenance

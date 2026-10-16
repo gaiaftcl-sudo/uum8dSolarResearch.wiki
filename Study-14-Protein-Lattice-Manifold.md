@@ -12,7 +12,7 @@
 | Court | `POST /language-invariant/game/pdb/ingest` | format + holdings membership of a **presented** id. Unknown id → `REFUSED_NO_STD`. |
 | Occupancy / pocket | complementary occupancy is the grammar, not a dock | **DARK** |
 | Industry siblings | [Study 16 ICD](Study-16-Disease-Type) · [Study 17 InChIKey](Study-17-Chemistry-InChIKey) · [Study 18 material STD](Study-18-Material-STD) · [user doors](Discoveries-By-User) | **LAW FROZEN** — each key is a public industry code in the court's fixture |
-| `health` court | `mass_milli` / `vol_milli` | PK **dose**. Not a binding pocket. Not ozone. |
+| `health` court | `mass_milli` / `vol_milli` | PK **dose**. Not ozone. |
 | Study 11 `geometry` | `polytope_id` + `dilation` | Ehrhart volume. **Not** a protein fold. |
 | Humanity | Small- and large-molecule discovery keyed to public identifiers | a presented PDB id that nine cells replay to the same answer |
 
@@ -25,24 +25,6 @@ The win is the **verified bond**, not custody of a fold and not a true/false “
 ## For every reader — one paragraph
 
 A protein on this court is a **presented 4-character PDB accession** that is a member of the hosted holdings (the court's `holdings_n`). The win is that membership — the verified bond to a public RCSB id — not custody of a fold and not a true/false “discovery” bit. Occupancy (each voxel 0 or 1) and complementary pocket geometry are the *intended* lattice game and stay DARK until an integer occupancy key exists. Play **4HHB** or **2HYY** on `#pdb-holdings`; the hologram that appears is the existing proteins/frame, not a dock of that id.
-
----
-
-## Three people died in August. The math that would have spared them already exists.
-
-**Applied — the safety instrument in real drug decisions: [This would have been flagged](The-Verdict-a-Regulator-Could-Re-Derive) (CAR-T, a veto before Phase 1) · [The safety question made exact](The-Safety-Question-Made-Exact) (zilganersen for Alexander disease, a re-derivable seal).**
-
-In August 2026, three people in clinical trials died, and two of the largest drug companies on Earth stopped their programs overnight. Novartis halted eight trials of a cell therapy for lupus, MS, rheumatoid arthritis and other autoimmune diseases; Bristol Myers Squibb paused its own. The therapy was meant to retrain the immune system to stop attacking the patient's own body. Instead the engineered cells multiplied out of control, and the immune system turned on the people it was built to save. *([FierceBiotech](https://www.fiercebiotech.com/biotech/novartis-bristol-myers-squibb-halt-car-t-cell-trials-due-immune-events) · [Endpoints](https://endpoints.news/three-deaths-in-car-t-trials-prompt-halt-by-novartis-bristol-myers-programs-also-paused/) · [BioPharma Dive](https://www.biopharmadive.com/news/novartis-bristol-myers-autoimmune-cell-therapy-trial-halt/829218/))*
-
-They did not die because the biology is unknowable. They died because of **how their safety was decided** — as a statistical average, judged over a trial, that could be confirmed only by putting the therapy into a human being and waiting. The misfit was there from the first day, written into the exact shape of how the therapy meets the body. The tools in standard use blur that shape into a probability, so no one could see it — and that kind of math only ever gives its answer one way: in a patient.
-
-**There is another way to decide it, and it is not a someday.** Whether one molecule fits another is not a probability — it is an exact geometric fact, a key meeting a lock, and it can be computed before a single cell is made. Computed exactly, the therapies that do not fit are **refused on a screen, not discovered in a person.** That is the whole of what this wiki does, in every field it touches: take a blurred statistical instrument and replace it with an exact one that refuses when the fit is wrong, instead of guessing and hoping.
-
-**We could be saving lives with this today.** The method is built and proven — anyone can run the exact court on a laptop right now and get the same answer as every other machine on Earth. The one thing that was not standing between those three people and that therapy is the exact geometric court for this class of molecule, which no one has built yet. That is engineering, not a missing discovery — and three deaths are the argument for building it now.
-
-*Said plainly, so nothing is oversold: this page does not claim it already caught this case, and the molecular fold court is what this study is chartered to build, not something already running. The claim is smaller and heavier — that the misfit did not have to be found in a body. The proof that an exact court refuses where a statistical one only guesses is measured on other substrates ([Study 34](Study-34-Observer-Invariant-Verdict), [Study 35](Study-35-The-Safety-Brain-That-Forgets)); here, the subject under grading is the instrument — never the medicine, and never a person.*
-
-![The substrate builds a compound, folds it the one way the body can use, and refuses the harmful misfold — before it reaches a patient](images/substrate-finds-the-flaw.svg)
 
 ---
 
@@ -73,7 +55,7 @@ The twenty genetically encoded amino acids are a **cited** macro-alphabet, not a
 |---|---|---|
 | IUPAC–IUB JCBN, *Nomenclature and Symbolism for Amino Acids and Peptides*, Recommendations 1983, *Eur. J. Biochem.* **138**, 9–37 (1984); also *Pure Appl. Chem.* **56**, 595–624 (1984) | One- and three-letter codes for the coded amino acids and peptides | **cited** (standard nomenclature; not a membrane ingest) |
 
-A future ledger row that burns those codes is a next increment. This charter does not claim that burn.
+A future ledger row that burns those codes is a next increment.
 
 ---
 
@@ -101,7 +83,7 @@ Complementary occupancy is the grammar:
 - ligand occupied cells (1) must sit inside those 0s
 - clash = ligand 1 on a protein 1
 
-That is the **shape**. It is not an implemented O(1) SQLite lookup, not a millisecond dock, and not `ProteinManifold.evaluateDocking`. Honest word until a key exists and a prove seals it: ***not known***. Pocket Claim stays DARK.
+That is the **shape**. The edge word until a key exists and a prove seals it: ***not known***. Pocket Claim stays DARK.
 
 ---
 
@@ -120,7 +102,7 @@ Humanity: discovery keyed to public identifiers. The same four Falcon acts apply
 
 ## Review ledger — how a researcher walks thousands of named public discoveries
 
-This is Look → Claim → Build → Share applied to a **public discovery ledger**. It does not invent rows. It does not write a cookbook.
+This is Look → Claim → Build → Share applied to a **public discovery ledger**. Every row is a public discovery.
 
 | Act | What happens | Status this hour |
 |---|---|---|
@@ -131,11 +113,11 @@ This is Look → Claim → Build → Share applied to a **public discovery ledge
 
 **Instructions** means public, labeled, cited: INN, indication (on the source document), PDB / PubChem / ChEMBL / DailyMed id, manufacture *class* (recombinant / chemical / extracted) from FDA / EMA / label / PDB, and links to that document. It does **not** mean a step-by-step synthesis. C-007: no pathogen enhancement, no military, no unpublished manufacture.
 
-Low-friction walk (chooser → **4HHB** / **2HYY** → WIN + hologram): [Low-friction user flows](Low-Friction-User-Flows.md#protein). Hologram is the existing proteins/frame, not a dock: [How the IDE hologram works](How-the-IDE-Hologram-Works).
+Low-friction walk (chooser → **4HHB** / **2HYY** → WIN + hologram): [Low-friction user flows](Low-Friction-User-Flows#protein). Hologram is the existing proteins/frame, not a dock: [How the IDE hologram works](How-the-IDE-Hologram-Works).
 
 Walk: [Known molecular discoveries](Known-Molecular-Discoveries) · [catalog JSON](https://affine.earth/language-game/discoveries/catalog.json) · [IDE `#pdb-holdings`](https://affine.earth/language-game/ide.html#pdb-holdings) · claim [study-14-pdb.html](https://affine.earth/language-game/study-14-pdb.html) · Look panel [\#researcher](https://affine.earth/language-game/#researcher). Generated-candidate hashes (not playable without an industry key): [protein-material-aggregates.json](https://affine.earth/language-game/discoveries/protein-material-aggregates.json) · IDE [`#protein-material-look`](https://affine.earth/language-game/ide.html#protein-material-look).
 
-**Combinations (pdb + CID):** appoint two keys that already pass their own courts. [Combinations](Discoveries-By-User.md#combinations--small-molecule--protein) · IDE [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 17](Study-17-Chemistry-InChIKey). 1N8Z has no small-molecule CID. Occupancy stays DARK.
+**Combinations (pdb + CID):** appoint two keys that already pass their own courts. [Combinations](Discoveries-By-User#combinations--small-molecule--protein) · IDE [`#complex-pair`](https://affine.earth/language-game/ide.html#complex-pair) · [Study 17](Study-17-Chemistry-InChIKey). 1N8Z has no small-molecule CID. Occupancy stays DARK.
 
 **Hologram after WIN:** existing lattice frame GET `/language-invariant/game/proteins/frame?w=512&h=512&t=800`, not a dock. The frame's bodies come from the mined corpus, read at a 65,536-message epoch. Without a pin, the epoch is the live corpus head at the moment the request lands, so the bytes change as the head advances, and two cells that read different epochs return different bytes. The response names the epoch it read in its `X-Affine-Game-Corpus-Epoch` header. Pinning that epoch with `&at_seq=` gives the same bytes on every cell while the epoch is still inside the bond stream's retention window:
 
@@ -154,14 +136,10 @@ CORRECTED 2026-10-07 — this line carried sha256 `97f1bd07ae7d77e867c9708d601ff
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not write `ProteinManifold.evaluateDocking` or a true/false discovery court
-- Does not claim docking is a millisecond O(1) solved problem
-- Does not claim Affine solved folding
-- Does not grade Skala, DFT+DL, float MD, AlphaFold or any other method
-- Does not POST Study 11 geometry as a protein fold
-- Does not treat the health court as a binding pocket
+- Charters the protein lattice shape and its review ledger
+- Keeps Study 11 geometry and the health court's PK dose each on its own court
 - Does not invent discovery rows or IC50
 - Does not write a synthesis cookbook — instructions are source links + cited manufacture class
 

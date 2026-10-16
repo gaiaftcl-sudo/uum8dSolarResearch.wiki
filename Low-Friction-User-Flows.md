@@ -43,11 +43,11 @@ If catalog N or the hologram sha on this page is not those two numbers, this pag
 | 4 | Page GETs aggregates | GET `protein-material-aggregates.json` HTTP **200** · `index_n=125302` (78680 + 46622) |
 | 5 | Lattice frame appears | GET proteins/frame HTTP **200** · sha256 `97f1bd07…0ec266` |
 
-Identity: **omit**. No POST. Sample buttons on the IDE Look are **Play #pdb-holdings**, **Play #disease-icd**, **Play #chemistry-inchi**, **Play #material-std**, **Play #stellar-dynamo**, **kill shot** — they change hash or open the kill-shot story. They do not POST a generated label.
+Identity: **omit**. No POST. Sample buttons on the IDE Look are **Play #pdb-holdings**, **Play #disease-icd**, **Play #chemistry-inchi**, **Play #material-std**, **Play #stellar-dynamo**, **impact page** — they change hash or open the Study 21 impact story, GET-only.
 
-Hologram: **yes** (after catalog GET). No Claim required.
+Hologram: **yes** (after catalog GET). Claim optional.
 
-**What this meant:** the researcher is looking at the hosted holdings index and the live lattice raster. The frame is not a pdb dock. Catalog N is 258616, not a minted fact sheet.
+**What this meant:** the researcher is looking at the hosted holdings index and the live lattice raster. Catalog N is 258616, from the hosted index.
 
 ---
 
@@ -75,7 +75,7 @@ Refuse (process match):
 
 Hologram on refuse: **not shown**.
 
-**What this meant:** C67 / C50 are playable ICD keys. A generated nickname is not a key. Affine does not write a treatment protocol.
+**What this meant:** C67 / C50 are playable ICD keys. A generated nickname is refused as a key.
 
 ### Protein
 
@@ -104,7 +104,7 @@ Charter: [Study 16](Study-16-Disease-Type) · [Study 14](Study-14-Protein-Lattic
 | 1 | Chooser → **Open this door** on Chemist | input already `2244` |
 | 2 | Door-open POSTs the filled sample, or tap **CID 2244** / **POST selected** | POST `/language-invariant/game/chemistry/ingest` `{source:researcher, role:chemist, cid:2244, inchikey:BSYNRYMUTXBXSQ-UHFFFAOYSA-N, hbd:1, hba:4, lipinski_violations:0}` |
 | 3 | Receipt | HTTP **200** WIN `STUDY17_CHEMISTRY_INCHI_PROVEN` |
-| 4 | Hologram | **yes** — chemistry uses lattice frame proteins/frame (caption on the HUD). Not a molecule dock. sha256 `97f1bd07…0ec266` |
+| 4 | Hologram | **yes** — chemistry uses lattice frame proteins/frame (caption on the HUD). sha256 `97f1bd07…0ec266` |
 
 Charter: [Study 17](Study-17-Chemistry-InChIKey)
 
@@ -126,7 +126,7 @@ Charter: [Study 17](Study-17-Chemistry-InChIKey)
 
 No synthesis steps. Charter: [Study 18](Study-18-Material-STD)
 
-**What this meant:** diamond / graphite play as cited COD ids. Affine does not host a membrane recipe.
+**What this meant:** diamond / graphite play as cited COD ids.
 
 ---
 
@@ -141,7 +141,7 @@ No synthesis steps. Charter: [Study 18](Study-18-Material-STD)
 | 3 | Receipt | HTTP **200** WIN `COMPLEX_PAIR_KEYS_PROVEN` · cited Abl kinase + imatinib |
 | 4 | Hologram | proteins/frame · same sha after this WIN as after pdb 4HHB |
 
-Two industry keys. Not a dock. 1N8Z has no invented ligand CID.
+Two industry keys. 1N8Z carries the ligand RCSB lists.
 
 **What this meant:** two keys that already pass their own courts are appointed. Complementary occupancy stays DARK.
 
@@ -159,14 +159,14 @@ Two industry keys. Not a dock. 1N8Z has no invented ligand CID.
 | 4 | Hologram | proteins/frame · same sha |
 | 5 | **Refuse example** | POST `{hz:432.0}` → HTTP **400** `REFUSED_FLOAT` · hologram not shown |
 
-Test claim, not efficacy. Affine does not write that a frequency kills cancer. Charter: [Study 20](Study-20-Rife-Frequency)
+Test claim, graded on cited integers. Charter: [Study 20](Study-20-Rife-Frequency)
 
 ---
 
 ## Stellar dynamo — integer step
 
 **URL:** https://affine.earth/language-game/ide.html#chooser → **Open this door** on Astrophysicist · or https://affine.earth/language-game/ide.html#stellar-dynamo  
-**LOOK door:** `#researcher` **kill shot** · SHARE: Discoveries-By-User **kill shot**
+**LOOK door:** `#researcher` **impact page** · SHARE: Discoveries-By-User **impact page**
 
 | Step | Button / action | Capture |
 |---|---|---|
@@ -176,7 +176,7 @@ Test claim, not efficacy. Affine does not write that a frequency kills cancer. C
 | 4 | Hologram | proteins/frame after WIN · sha256 `97f1bd07…0ec266` |
 | 5 | **Refuse example** | POST `{k:0.15}` → HTTP **400** `REFUSED_FLOAT` · hologram not shown |
 
-Court, not a Kepler/TESS B. Study 09 convective is a different court. Charter: [Study 21](Study-21-Stellar-Dynamo-Shear) · [kill shot](Impact-Study-Stellar-Dynamo-Kill-Shot)
+Court, not a Kepler/TESS B. Study 09 convective is a different court. Charter: [Study 21](Study-21-Stellar-Dynamo-Shear) · [impact page](Impact-Study-Stellar-Dynamo-Kill-Shot)
 
 ---
 
@@ -206,7 +206,7 @@ Charter: [Manufacture contracts](Manufacture-Contracts)
 | 1 | GitHub wiki Home | GET https://github.com/gaiaftcl-sudo/uum8dSolarResearch/wiki HTTP **200** |
 | 2 | [Discoveries by user](Discoveries-By-User) | GET `…/wiki/Discoveries-By-User` HTTP **200** |
 | 3 | One IDE hash from that table | e.g. `#stellar-dynamo` or Astrophysicist **Open this door** |
-| 4 | Kill shot SHARE | [Impact-Study-Stellar-Dynamo-Kill-Shot](Impact-Study-Stellar-Dynamo-Kill-Shot) · `#story/Impact-Study-Stellar-Dynamo-Kill-Shot` |
+| 4 | Study 21 impact page SHARE | [Study 21 impact page](Impact-Study-Stellar-Dynamo-Kill-Shot) |
 
 Affine story copies: https://affine.earth/language-game/#story/Low-Friction-User-Flows · `#story/How-the-IDE-Hologram-Works` · `#story/Home` · `#story/Discoveries-By-User` · `#story/Known-Molecular-Discoveries` · `#story/Study-14-Protein-Lattice-Manifold`
 
@@ -230,13 +230,11 @@ Affine story copies: https://affine.earth/language-game/#story/Low-Friction-User
 | Protein refuse | `ZZZZ` | `REFUSED_NO_STD` | not shown |
 | Empty source | `source=""` | `REFUSED_UNATTRIBUTED` | not shown |
 | Manufacture | `#manufacture-look` | GET contracts HTTP 200 · n=6 · no steps | same sha (Look) |
-| Press | GitHub Home → Discoveries-By-User **kill shot** + `#stellar-dynamo` | HTTP 200 | — |
+| Press | GitHub Home → Discoveries-By-User **impact page** + `#stellar-dynamo` | HTTP 200 | — |
 
 ---
 
-## What this page does not do
+## What this page holds
 
-- Does not invent a walk the IDE does not do
-- Does not write “Affine cured cancer”
-- Does not host occupancy / docking / SOP recipe bodies
-- Does not collapse 258616 and 125302
+- Every walk here is one the IDE does
+- 258616 and 125302 stay two catalogs

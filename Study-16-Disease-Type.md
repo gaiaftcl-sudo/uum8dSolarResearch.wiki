@@ -1,6 +1,6 @@
 # Study 16 — Disease type (ICD / DOID)
 
-**Status: LAW FROZEN + LIVE CLAIM — 2026-08-24 · E11 / DOID:9352 CALORIE · generated nicknames REFUSED_NO_STD**  
+**Status: LAW FROZEN + LIVE CLAIM — 2026-08-24 · E11 / DOID:9352 CALORIE · a key outside the fixture REFUSED_NO_STD**  
 **Program:** [Language-games study board](Language-Games-Study-Board) · [Study 14 — Protein lattice](Study-14-Protein-Lattice-Manifold) · [Study 17](Study-17-Chemistry-InChIKey) · [Study 18](Study-18-Material-STD)
 
 | Surface | URL / key | Grade |
@@ -14,15 +14,15 @@
 
 The win is the **verified bond** to a public industry code. Occupancy stays Study 14 grammar, not a dock. Health is PK dose (`mass_milli`/`vol_milli`), not a pocket. Complementary occupancy is not this court.
 
-Cancer-related play is this court plus PDB holdings — [Discoveries by user — Cancer-related](Discoveries-By-User.md#cancer-related-discoveries). **C67** + `DOID:11054` already WIN. OLS4 this hour also cites **C50** / **C18** / **C61** / **C64** / **C53** / **C34.1** / **C25.0** / **C43.9** / **C22.0**. Generated nicknames do not. This page is not a treatment protocol.
+Low-friction walk (chooser → **C67 · DOID:11054** → WIN + hologram): [Low-friction user flows](Low-Friction-User-Flows#disease--protein--claim).
 
-**Using something that is not accurate (because it shears) may not be useless — it may be dangerous.**
+Cancer-related play is this court plus PDB holdings — [Discoveries by user — Cancer-related](Discoveries-By-User#cancer-related-discoveries). **C67** + `DOID:11054` already WIN. OLS4 this hour also cites **C50** / **C18** / **C61** / **C64** / **C53** / **C34.1** / **C25.0** / **C43.9** / **C22.0**. A string outside the fixture's ICD/DOID keys answers `REFUSED_NO_STD`.
 
 ---
 
 ## Goal
 
-Name a disease the way the public already names it: **ICD-10** (or ICD-11 when a public row has it) and **DOID** when a public DOID exists. Generated labels (`Bladder_Cancer_111`) do not WIN.
+Name a disease the way the public already names it: **ICD-10** (or ICD-11 when a public row has it) and **DOID** when a public DOID exists. The court admits a key that matches the ICD/DOID patterns below and is present in the authored fixture; any other string (for example `Bladder_Cancer_111`) answers `REFUSED_NO_STD`.
 
 SOP-as-contract is this token. The recipe stays on disk.
 
@@ -36,13 +36,13 @@ SOP-as-contract is this token. The recipe stays on disk.
 | `doid` | exact token | `^DOID:[0-9]+$` |
 | `source` + `role` | required | empty source → HTTP 400 `REFUSED_UNATTRIBUTED` |
 
-No float field is a key. `confidence` / `overall_score` → HTTP 400 `REFUSED_FLOAT`.
+No float field is a key. `confidence` / `overall_score` → HTTP 400 `REFUSED_FLOAT` on the ingest path (`POST /language-invariant/game/disease/ingest`).
 
 ---
 
 ## Authored fixture (12 rows)
 
-Fetched OLS4 HTTP 200 **2026-08-25T11:19:20Z**. ICD-11 WHO `id.who.int` HTTP **401** this hour. Founder allows ICD-10 when that is the public row. Do not invent ICD-11 codes. Lung / pancreas / melanoma / liver use the OLS4 xref as written (C34.1 not C34).
+Fetched OLS4 HTTP 200 **2026-08-25T11:19:20Z**. ICD-11 WHO `id.who.int` HTTP **401** this hour. Founder allows ICD-10 when that is the public row. Do not invent ICD-11 codes. Lung / pancreas / melanoma / liver use the OLS4 xref as written (C34.1 not C34). Provenance: the 2026-08-25 OLS4 response bytes were not kept. Each row now carries a source pin — the OLS4 URL, its byte count and its sha256, from two identical fetches on 2026-10-07 — beside the row in `IndustryStandardCourts.swift` (`diseaseFixture`), and a WIN returns it as `cited_source_url` / `_bytes` / `_sha256` / `_fetched`.
 
 | icd10 | doid | cited label | fetch |
 |---|---|---|---|
@@ -89,12 +89,9 @@ Fetched OLS4 HTTP 200 **2026-08-25T11:19:20Z**. ICD-11 WHO `id.who.int` HTTP **4
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not ingest generated disease nicknames or sequences
-- Does not write `ProteinManifold.evaluateDocking`
-- Does not treat health as a pocket
-- Does not fill OPEN 03 / 05 / 08
-- Does not host SOP step bodies
+- Grades ICD/DOID keys from the fixture
+- Keeps OPEN on 03 / 05 / 08
 
-Swift: the shipped substrate · domain `disease`.
+Swift: `cells/xcode/Sources/InvariantCompiler/IndustryStandardCourts.swift` · domain `disease` in `LatticeDomainIntegration.swift`.

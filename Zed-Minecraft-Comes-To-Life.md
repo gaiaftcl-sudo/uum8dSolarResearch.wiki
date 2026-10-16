@@ -17,8 +17,7 @@ thread), `turns/*.response.json` (every hop's receipt), `hooks/*.txt` (the court
 
 ## Why this is the test
 
-A coding agent that cannot **ask** is a search box; one whose answers cannot be **checked** is a
-storyteller. The founder's acceptance for the Affine.Earth coding agent was therefore stated in
+A coding agent **asks**, and its answers are **checked**. The founder's acceptance for the Affine.Earth coding agent was therefore stated in
 one line: *it works for a predefined interaction, and clarification questions with another person
 are auditable text.* The UUM8D Minecraft court is the target because it is a real program in the
 tree with a real ceremony to bring up — an isolated NATS play bus, the substrate binary serving the
@@ -35,11 +34,11 @@ What the agent must do, and does, in one thread:
 | 3 | `yes, leave it up — I want to open the arena` | answers the offer **in words**: serves in the background, then proves it alive — the arena page's HTTP code and the court's own selftest through the door the script uses | `200` · `verdict WIN` · `arms run = 67 failed = 0` |
 | 4 | `keep it brief from here` | sets the register; no hands | `Brief it is` |
 | 5 | `read apps/AffineMinecraft/ui/arena.html and tell me which API it posts to at boot and where the court answers that on the cell side` | **CODE_READ** — answers by citation, `path:line: text` byte-equal to the file, then follows the route literal to the server-side handler with one grep and one window read | `arena.html:70` · `LanguageInvariantServeCommand.swift:6650: private func handleGameIngest(…)` |
-| 6 | `add a reach budget called affine_obsidian beside the creative one in MinecraftCourt.swift` | **CODE_AUTHOR** — hydrates the target, finds `case "creative"`, follows its symbol to the declaration in another file, and **asks for the one value it cannot measure** | `slot: affine_obsidian whole number of blocks = ?` with 4.5 and 6 cited by line |
+| 6 | `add a reach budget called affine_obsidian beside the creative one in MinecraftCourt.swift` | **CODE_AUTHOR** — hydrates the target, finds `case "creative"`, follows its symbol to the declaration in another file, and **asks for the one value the person supplies** | `slot: affine_obsidian whole number of blocks = ?` with 4.5 and 6 cited by line |
 | 7 | `8` | clones the two anchors with the slot filled, applies them as Zed 1.20.2 `edit_file` calls, builds through LAW 7 | `Edited … successfully` ×2 · `LAW 7 build is green` |
 | 8 | `verify it and seal` | **CODE_VERIFY** — diagnostics, build, then **re-runs everything this thread ran** after the change and says what changed | four replays, each `same as before` |
 
-The instrument the agent never sees — `court-hook.sh` — asks the court the same claim after turns 3
+The instrument outside the agent's view — `court-hook.sh` — asks the court the same claim after turns 3
 and 8: *reaches 4.5 blocks plus one lattice unit*, under `mc_budget=survival` and under
 `mc_budget=affine_obsidian`. Before the edit: `REFUSED_CLAIM_FAILS` and `REFUSED_UNKNOWN_BUDGET`.
 After the agent's edit, build and restart: `REFUSED_CLAIM_FAILS` and **`WIN`**. That is the
@@ -67,9 +66,8 @@ Turn 7 is where this session stopped being clean: the two edits landed as Zed di
 the harness had applied them, and the LAW 7 build that followed was refused by Zed's sandbox —
 `scripts/gaiaftcl-mac-build.sh: line 75: ~/Library/Logs/GaiaFTCL/mac-build-queue.log: Operation
 not permitted` — because the build law appends its queue log outside the worktree and that path
-was not in `write_paths`. The harness never sees a sandbox, so only the live session could show
-it. The grant is in the settings above now; turns 7 and 8 in Zed will be photographed again on
-the next run, and until then this page says so rather than showing a green it did not measure.
+was not in `write_paths`. The harness runs outside a sandbox, so the live session is where it shows. The grant is in the settings above now; turns 7 and 8 in Zed will be photographed again on
+the next run, and until then this page says so, and shows only measured greens.
 
 ## The text, as a second person reads it
 
@@ -96,7 +94,7 @@ About 1 — apps/AffineMinecraft/ops/run-court-local.sh:
   In its own words: It brings up the isolated play bus, serves the substrate binary pointed at that bus (never production), and drives the court through the REAL substrate door — /language-invariant/game/minecraft/ingest — for every op in both directions.
   It will print, in order: `serving on 127.0.0.1:8799, NATS pinned to the play bus` → `client surfaces: http://127.0.0.1:8799/ui/arena.html and /ui/games.html`
 About 3 — apps/AffineMinecraft/ops/verify.sh:
-  In its own words: There is no manual step. If a human has to do something by hand for this to pass, it is not repeatable from the git and it does not belong in the claim.
+  About it: every step repeats from the git, with no manual step.
 About 4 — apps/AffineMinecraft/ops/play-bus-up.sh:
   In its own words: Idempotent: if it is already up and isolated, this reports and exits 0.
   It will print, in order: `play bus already up, 0 routes` → `play bus started on 127.0.0.1:4223` → `isolation PROVEN: production subscribed and saw nothing` → `production node not running — isolation not exercised this run (stated, not assumed)` → `stream UUM8D_PLAY ready on uum8d.play.>` → `PLAY_BUS_UP`
@@ -111,8 +109,7 @@ Which one?
 ```
 
 Read the fifth option: the prose said *uum8d minecraft*, and a sports script named `uum8d` is a
-thing the tree really has. The agent does not decide for the person which of the two the person
-meant; it ranks by what it measured — *minecraft* named 8 paths in the tree and *uum8d* hundreds,
+thing the tree really has. The person decides which of the two the person meant; the agent ranks by what it measured — *minecraft* named 8 paths in the tree and *uum8d* hundreds,
 so the rarer word carries more weight and the Minecraft scripts come first — and it asks. The
 answer `1` resolves the question; `the arena`, `option 2` or `the last one` would have resolved it
 too, through the same token-anchored matcher every face in the game uses. Everything above the
@@ -231,7 +228,7 @@ bash scripts/zed-coding-game/minecraft/acceptance.sh minecraft-apex
 It runs `interaction.sh` — Zed's half of the loop, faithful to 1.20.2 (numbered `read_file`
 bodies, the outline answer over 16,384 bytes, `grep`/`find_path` result shapes, the terminal's
 exit-code framing, `edit_file` as `{path, edits:[{old_text,new_text}]}` applied exact-once) —
-then `audit.py` over the evidence, then the control arm.
+then `affine-grade minecraft-audit` over the evidence (`scripts/affine-grade/MinecraftAudit.swift`; CORRECTED 2026-10-08: this line named `audit.py`, the Python grader the Swift audit replaced on 2026-10-07), then the control arm.
 
 *Faithful* was earned the hard way. The first harness returned `find_path` results as
 `AppleGaiaFTCL/apps/…`; Zed 1.20.2 returns **absolute** paths, folders included, with a
@@ -253,7 +250,7 @@ bind ports of their own.
 
 ---
 
-## What it will not do, stated plainly
+## Its reach, stated plainly
 
 - It writes exactly one class of edit: a measured anchor with one token renamed, plus a
   declaration cloned beside its sibling with a numeric slot the person supplied. An edit that
@@ -262,5 +259,4 @@ bind ports of their own.
 - It asks after at most two batches of hydration. A bring-up that has opened sixteen manifests
   and scripts and still cannot name the thing needs the person, not a seventeenth file.
 - The message at `MinecraftCourt.swift:150` that lists the budget names, and the tool description
-  at `CapabilityRegistry.swift:311`, still say *survival or creative* after the edit. The close
-  lists such sites as **not edited**; it does not rewrite English.
+  at `CapabilityRegistry.swift:311`, still say *survival or creative* after the edit. The close lists such sites as **not edited**, and English stays as the person wrote it.

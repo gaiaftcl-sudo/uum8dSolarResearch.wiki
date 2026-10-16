@@ -1,6 +1,8 @@
-# Affine.Earth Math Court — public MCP bind
+# Affine.Earth MCP — public bind
 
 **Deterministic, no-float Math Court for agent builders.** Live remote: [affine.earth MCP](https://affine.earth/language-invariant/mcp). **Glama (approved):** [Affine Earth Math Court Remote](https://glama.ai/mcp/connectors/earth.affine/affine-earth-math-court-remote).
+
+RENAMED 2026-10-14 — this page was titled "Affine.Earth Math Court — public MCP bind". It is Affine.Earth MCP — public bind: how a client binds the one MCP connector. The press wiki's README copy was retired the same day.
 
 Public bind tree: [`clients/math-court-mcp/`](clients/math-court-mcp/) · Swift example: [`swift-example/`](clients/math-court-mcp/swift-example/) · [`MATH-COURT-MCP.md`](MATH-COURT-MCP) · [User guide](Math-Court-User-Guide) · [Example app](Math-Court-Example-App) · [Math Court on Glama](Affine-Math-Court-Glama)
 

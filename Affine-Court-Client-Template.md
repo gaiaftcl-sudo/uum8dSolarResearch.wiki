@@ -8,7 +8,7 @@ Live: `https://affine.earth/language-game/court-client.html` · source: `court-c
 (mirrored at `clients/math-court-mcp/briefs/generic-wasm-ide-client.brief.txt`).
 
 Every number on this page was measured on 2026-09-02 against the live nine-cell apex from the page
-itself, driven in a browser. Where something is committed and not yet serving, it says so.
+itself, driven in a browser. Where something is committed and serves after the next roll, it says so.
 
 ---
 
@@ -24,14 +24,14 @@ the cell, the shell it can load is Rust `#![no_std]` wasm32, and this page is th
 
 ### 1. Every court tool, from the tool's own schema
 
-`tools/list` → 51 tools → one button each, grouped into courts by name (Coding Court, Quantum & QMA,
+`tools/list` → 49 tools → one button each, grouped into courts by name (Coding Court, Quantum & QMA,
 Math Court, Corpus census, Exact geometry, Render & language games, Membrane & controller). Clicking
 a tool renders a form **generated from that tool's `inputSchema`** — enums become selects, objects
 and arrays become JSON boxes, everything else is a text field that posts a string. Nothing is
 hand-listed, so a fiftieth tool appears the moment the cell serves it, and a tool the cell stops
 serving disappears the same way.
 
-Measured 2026-09-17 per cell on all nine A records: `initialize` → `tools/list` → **51 tools, HTTP 200**; `math_court {}` → **50 domains**; *(read 49 and 49 on 2026-09-02 — the Coding Court's `cs` domain and two tools have joined since, and the count follows the fleet)*;
+Measured: `initialize` → `tools/list` → **49 tools, HTTP 200**; `math_court {}` → **49 domains**;
 `execute_exact_permanent` on the all-ones 3×3 → `WIN`, `energy_num 6`.
 
 ### 2. Local files → long-running UUM-8D language games
@@ -75,7 +75,7 @@ the picker) is the invariant it is graded against, and `expose`, `verify_jordan_
 Type the coding requirement. The page fills the twelve-field **ARTIFACT INGESTION BRIEF** from the
 template — the generic wasm IDE client brief, with your prompt appended to `Purpose` — and shows it.
 The artifact is **the caller's half**: paste source, drop a `.wasm`, or copy the composed
-`tools/call` and hand it to the MCP host that generates (Claude, Cursor, a CI agent — any of them
+`tools/call` and hand it to the MCP host that generates (Cursor, Zed, a CI agent — any of them
 posts the identical call, which is the point of a headless court). Then `execute_artifact_crucible`
 rules, and whatever it seals lands under **Returned modules**.
 
@@ -83,7 +83,7 @@ A returned `wasm.module` is:
 
 1. **digest-checked** — the blob is decoded and re-hashed; a mismatch with the declared `sha256` stops here, by name;
 2. **magic-checked** — the bytes must begin `00 61 73 6d 01`; an `artifact_kind` is an assertion and the magic is a fact;
-3. **instantiated** — the module's declared imports are read; `box_camera.project_x` and `project_y` are wired to `BoxCamera` in the served law module `AffineWasmClient.wasm` through the same adapter the landing page uses (`box_camera_project(x,y,z)` then lanes 4 and 5 of the law's Int32 out buffer; a return other than 1 crosses the boundary as `i32::MIN`), so the cell raster and this canvas cannot project differently. When the law module is not reachable the import is a **refusing** stub — every call answers `i32::MIN` and the shell parks the vertex — and the log says so; a stub never invents a coordinate;
+3. **instantiated** — the module's declared imports are read; `box_camera.project_x` and `project_y` are wired to `BoxCamera` in the served law module `AffineWasmClient.wasm` through the same adapter the landing page uses (`box_camera_project(x,y,z)` then lanes 4 and 5 of the law's Int32 out buffer; a return other than 1 crosses the boundary as `i32::MIN`), so the cell raster and this canvas cannot project differently. When the law module is not reachable the import is a **refusing** stub — every call answers `i32::MIN` and the shell parks the vertex — and the log says so; the stub answers only `i32::MIN`;
 4. **driven** — if it exports the IDE shell contract (`get_code_buffer_ptr`, `set_code_length`, `validate_edge_code`, `ingest_intent_vector`, `get_frame_buffer_ptr`, `memory`), the page writes your prompt into the 64 KB code buffer, asks the module to validate it as UTF-8, posts one intent vector under a monotonic sequence id, and paints the 600×600 frame onto the canvas. Any other module has its zero-argument exports listed and called.
 
 Measured on the live apex, posting the served 4,946-byte `affine_wasm_ide.wasm` as base64 with the
@@ -91,14 +91,14 @@ template brief:
 
 | step | result |
 |---|---|
-| `execute_artifact_crucible` | rung **7** `CALORIE_AFFINE_ARTIFACT_DELIVERED`, `law_checked false` (a posted module — the court says it did not scan source) |
+| `execute_artifact_crucible` | rung **7** `CALORIE_AFFINE_ARTIFACT_DELIVERED`, `law_checked false` (a posted module — the court says it read bytes) |
 | returned resource | `affine://artifact/affine_wasm_ide.wasm`, `application/wasm`, `artifact_kind wasm.module`, 4,946 bytes |
 | digest | recomputed in the page equals the declared `sha256`; bytes identical to what was posted |
 | instantiate | imports `box_camera.project_x`, `box_camera.project_y`; exports the full IDE shell contract |
 | drive | `validate_edge_code → 1`, `ingest_intent_vector` accepted, frame painted on the canvas — 800 lit pixels with `box_camera` resolved to the served law module (725 with the refusing stub, cross-origin from a dev box) |
 
 **The brief declares `Target Architecture: Rust no_std wasm32`**, because that is what the client
-shell is. That value is **committed and not yet serving**: the fleet binary at the time of writing
+shell is. That value is **committed and serves after the next roll**: the fleet binary at the time of writing
 knows three architectures and answers `REFUSED_UNKNOWN_ARCHITECTURE` for it, so the measurement above
 was taken with the brief's architecture line read as `Swift 6.4 ~Copyable`. The fourth case lands
 with the next binary roll, and this sentence is replaced by its per-cell measurement when it does.
@@ -142,19 +142,19 @@ await CourtClient.submitPromptBrief()            // compose the brief, post the 
 await CourtClient.instantiate(bytes, name)       // digest-checked module → canvas
 ```
 
-## What it deliberately is not
+## What it is
 
-- **Not a generator.** The page does not write Swift, Rust or assembler. Generation is the caller's half and the court says so (`REFUSED_NO_ARTIFACT`). The prompt box exists to compose the brief and the exact `tools/call`, so the MCP host that *does* generate posts the same call a CI runner would.
-- **Not a second law.** No projection, digest or quantiser lives here. The one hash it computes is SHA-256 over a returned blob, to check the court's own declared digest — a check, not a law.
-- **Not a verdict.** WIN, MISS, REFUSED and the rung are read off the cell's reply and shown. The page never derives one.
+- **A court client.** Generation is the caller's half and the court says so (`REFUSED_NO_ARTIFACT`). The prompt box exists to compose the brief and the exact `tools/call`, so the MCP host that *does* generate posts the same call a CI runner would.
+- **One law, served.** Projection, digest and quantiser live in the served law module. The one hash it computes is SHA-256 over a returned blob, to check the court's own declared digest — a check, not a law.
+- **The cell's verdict.** WIN, MISS, REFUSED and the rung are read off the cell's reply and shown as the cell sent them.
 
 ## Files
 
 | file | role |
 |---|---|
-| the court client page (private repo) | the page |
-| the court client script (private repo) | tools/list → forms; files → games; prompt → brief → crucible; module receive/instantiate/drive |
-| the client brief (private repo) | the twelve-field brief for the generic client (fetched by the page) |
+| `cells/xcode/Resources/language-game/court-client.html` | the page |
+| `cells/xcode/Resources/language-game/court-client.js` | tools/list → forms; files → games; prompt → brief → crucible; module receive/instantiate/drive |
+| `cells/xcode/Resources/language-game/court-client.brief.txt` | the twelve-field brief for the generic client (fetched by the page) |
 | `clients/math-court-mcp/briefs/generic-wasm-ide-client.brief.txt` | the same brief, for agents working from the clients tree |
 | `apps/AffineWasmIDE` | the Rust `#![no_std]` shell the brief describes; `affine_wasm_ide.wasm` is its built artifact |
 

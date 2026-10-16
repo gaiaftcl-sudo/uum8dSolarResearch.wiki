@@ -1,8 +1,18 @@
-# Shear studies — replayed through the Court Client · checkpoint 2026-09-02
+# Shear studies — replayed through the Court Client · checkpoint 2026-09-14
 
 **Every study with a court, posted from one browser page to the live nine-cell apex, in one pass.**
-**50 LIVE · 2 LEARN · 12 NOT_ON_MCP of 64 rows.** Endpoint `https://affine.earth/language-invariant/mcp`,
-`tools/list` 49, run started 11:36:32Z and finished 11:36:55Z.
+**52 LIVE · 0 LEARN · 12 NOT_ON_MCP of 64 rows.** Endpoint `https://affine.earth/language-invariant/mcp`,
+run started 15:15:36Z and finished 15:15:57Z. The 2026-09-02 walk was 50 LIVE · 2 LEARN · 12 NOT_ON_MCP.
+
+CORRECTED 2026-10-08 — LIVE and LEARN were this page's own classifier, not a court field. The replay
+classifier was removed on 2026-10-07: the page now records each court's own status and the answer's
+bytes and sha256, and compares nothing. The fixture has since changed. `court-client.studies.json` is
+51,726 B, sha256 5247bce17a9a1411…, with 67 rows: 55 post to an MCP tool and 12 have none. Posted twice
+to a court built from the tree (HTTP face, 2026-10-08), each of the 55 rows answered with one
+structuredContent digest both times. The courts' own status counts: CALORIE 47, CONTRACT 3, and one
+each of PROVEN_CONTAINED, JOINT_LEDGER, CALORIE_SPACE_WX and REFUSED_NO_PROJECTION. `verify_jordan_bond`
+carries no status field; it answers with proven AFFINE_JZ_SHEAR_ZERO. The 2026-09-14 figures above are
+the record of that day.
 
 This is the final checkpoint the founder asked for: the shear-studies program graded not by each
 study's own page, not by a shell script, but by the **generic wasm IDE client** — the same surface a
@@ -10,11 +20,11 @@ visitor uses — posting the strings each study page cites and recording what th
 
 - The page: [Court Client](Affine-Court-Client-Template) · `https://affine.earth/language-game/court-client.html` → *replay all studies*
 - The fixture the page posts: `court-client.studies.json` (one row per study; strings unchanged)
-- The record of this run: `clients/math-court-mcp/evidence/court-client-checkpoint-20260902.json`
+- The record of this run: `clients/math-court-mcp/evidence/court-client-checkpoint-20260914.json`
+- Prior walk: `clients/math-court-mcp/evidence/court-client-checkpoint-20260902.json`
 - Re-take it: open the page, press **replay all studies**, download the JSON.
 
-**LIVE** = the cell accepted the strings and answered a court status that is not `REFUSED_*`; a `MISS`
-can be LIVE — the appointment was graded and the sky numbers were not a hit. **LEARN** = refused or
+**LIVE** = the cell accepted the strings and answered a court status outside `REFUSED_*`; a `MISS` can be LIVE — the appointment was graded and the sky numbers missed it. **LEARN** = refused or
 unreachable. **NOT_ON_MCP** = the study has no court domain on this surface; listed so the gap is visible.
 
 ---
@@ -61,10 +71,10 @@ unreachable. **NOT_ON_MCP** = the study has no court domain on this surface; lis
 | court | verdict | cell said | proven marker |
 |---|---|---|---|
 | physics — the table is the court | **LIVE** | `CONTRACT` | `PHYSICS_TABLE_IS_THE_COURT` |
-| qcd — freedom is dilation | **LIVE** | `CURE` (the fixture is graded and does not hold) | `QCD_FREEDOM_IS_DILATION` |
-| health — dose is rational | **LEARN** | `REFUSED_NO_INSTANCE · missing arm_counts` — see below | — |
+| qcd — freedom is dilation | **LIVE** | `CALORIE` | `QCD_FREEDOM_IS_DILATION` |
+| health — dose is rational | **LIVE** | `CALORIE` | `HEALTH_DOSE_IS_RATIONAL` |
 | finance — the tick is the court | **LIVE** | `CALORIE` | `FINANCE_TICK_IS_THE_COURT` |
-| cs — no-float seal | **LEARN** | `REFUSED_NO_INSTANCE · missing den2, num2` — see below | — |
+| cs — no-float seal | **LIVE** | `CALORIE` | `CS_NO_FLOAT_SEAL` |
 | fluids — integer flux | **LIVE** | `CALORIE` | `FLUID_INTEGER_FLUX` |
 | complex — pair keys | **LIVE** | `CALORIE` | `COMPLEX_PAIR_KEYS_PROVEN` |
 
@@ -96,13 +106,9 @@ that still passed would have meant the court had stopped reading.
 integer-list parser over a JSON array; the comma-string form answered `REFUSED_CITED_MISMATCH`. The
 fixture carries arrays of decimal strings and the study answers LIVE.
 
-**Two courts cannot be reached through the `math_court` tool today — that is the finding, not the
-fixture.** `health` grades on `arm_counts` and `cs` grades on `num2`/`den2`, and both fields were posted;
-the tool's forwarder copies only the keys in its `courtBodyKeys` list into the court body, and those
-keys are not on it, so the court sees them as absent. The REST ingest carries them; the MCP face does
-not. The repair (the forwarder derives its key set from the catalog's `may_ingest` plus the grader
-table, so a court cannot read a field the tool cannot carry) is **committed at HEAD and not yet
-serving**; both rows read LEARN here until the next binary roll, and this page is re-run then.
+**health and cs are LIVE.** The 2026-09-02 LEARN pair (`REFUSED_NO_INSTANCE` on `arm_counts` / `den2,num2`)
+is gone: this walk posted the same fixture and the cell answered `CALORIE` `HEALTH_DOSE_IS_RATIONAL` and
+`CALORIE` `CS_NO_FLOAT_SEAL`. QCD answered `CALORIE` (it answered `CURE` on 2026-09-02).
 
 **Twelve studies have no court on this surface.** 03, 04, 05, 08, 10, 15, 26, 27, 29, 30 are OPEN or
 charter-only on the board and have never had a domain; 28 (wet-bulb) and 32 (taxi-out) are SEALED on
@@ -110,8 +116,8 @@ local gates and their courts are not on the MCP. They are listed, not omitted.
 
 ## Reading the numbers
 
-50 LIVE of the 52 rows that have a court is the measurement. The two LEARN rows are one defect in
-one forwarder, named above with its fix. Nothing on this page was computed by the page: every status,
-marker and energy is the cell's own reply, and the page's only arithmetic is a tally.
+52 LIVE of the 52 rows that have a court is the measurement. Zero LEARN. Nothing on this page was
+computed by the page: every status, marker and energy is the cell's own reply, and the page's only
+arithmetic is a tally.
 
 Program index: [Shear Studies](Shear-Studies-Index) · method: [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) · the MCP: [user guide](Affine-Earth-MCP-User-Guide)

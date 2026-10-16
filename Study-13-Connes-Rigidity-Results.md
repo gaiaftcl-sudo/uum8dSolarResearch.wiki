@@ -1,86 +1,53 @@
 # Study 13 — Results: Connes rigidity as Eisenstein linking
 
-## For every reader
+**Status: LOCAL PROVER GRADE — not Connes's operator-algebra theorem.**  
+Charter: [Study 13](Study-13-Connes-Rigidity-Shear) · Alignment: [Conjecture map](Conjecture-Alignment-UUM8D) · Bundle: [Peer-review](Peer-Review-Conjecture-Bundle)
 
-1. **A group word walks the Eisenstein hex lattice.** Generators \(a,b,a^{-1},b^{-1}\) step axial \((q,r)\). The terminal coordinate is the linking invariant — two integers, not a von Neumann spectral radius.
-2. **Relators fold the walk onto the presentation.** \(\mathbb{Z}/2\) folds \(a\) to a parity; free abelian \(\mathbb{Z}^2\) commutes letters to a net translation; the \(S_3\) fragment stays freely reduced and bounded.
-3. **The float spectral adversary shears.** It reports \(|q|+|r|+1\). The discrete length is \(|q|+|r|\). They never agree. Continuous operator-algebra norms are the wrong reader.
-
-Charter: [Study 13](Study-13-Connes-Rigidity-Shear) · Corpus: [Corpus](Study-13-Connes-Rigidity-Corpus) · Ledger: `corpus/study-13/study13_ledger.json`
-
-**Live court (2026-08-23):** `POST https://affine.earth/language-invariant/game/algebra/ingest` — explorer: [Lattice role endpoints](Affine-Earth-Lattice-Endpoints). Measured: `word=Z2_aba` → verdict **WIN**. Corpus words: `Z2_a2b` `Z2_aba` `Z2_abAB` `Z2_ba` `S3_abab`.
+This page was **missing from both wiki trees** (git history has no `Study-13-*-Results.md`). The press sidebar already linked it. The grade lives in Swift.
 
 ---
 
-## Frozen law (sealed 2026-08-22T18:00:00Z)
+## Where the numbers come from
 
-| Symbol | Meaning | Sealed value |
-|---|---|---|
-| Lattice | Eisenstein hex, axial | \(\Delta a=(1,0),\ \Delta b=(0,1)\) |
-| Invariant | Terminal linking | \((q,r)\in\mathbb{Z}^2\) |
-| **WIN** | Rigid class \(\neq\) `NON_RIGID` **and** adversary \(\neq |q|+|r|\) | — |
-| **Adversary** | Float spectral proxy | \(|q|+|r|+1\) |
-
-No float crosses a seal.
-
----
-
-## Primary grades — presentation corpus
-
-**5 / 5 WIN**
-
-| Word | Presentation | Reduced | Link \((q,r)\) | Rigid class | Adv | Verdict |
-|---|---|---|---|---|---:|---|
-| `Z2_a2b` | \(\mathbb{Z}/2\) | `b` | (0, 1) | `RIGID_CYCLE` | 2 | **WIN** |
-| `Z2_aba` | \(\mathbb{Z}/2\) | `b` | (0, 1) | `RIGID_CYCLE` | 2 | **WIN** |
-| `Z2_abAB` | free abelian \(\mathbb{Z}^2\) | \(\varepsilon\) | (0, 0) | `RIGID_COMMUTATIVE` | 1 | **WIN** |
-| `Z2_ba` | free abelian \(\mathbb{Z}^2\) | `ab` | (1, 1) | `RIGID_TRANSLATION` | 3 | **WIN** |
-| `S3_abab` | \(S_3\) fragment | `abab` | (2, 2) | `RIGID_BOUNDED` | 5 | **WIN** |
-
-`Z2_a2b` and `Z2_aba` land on the **same** link after the \(\mathbb{Z}/2\) relator. That is rigidity: two different words, one invariant.
-
-`Z2_abAB` is the commutator \([a,b]\). On free abelian \(\mathbb{Z}^2\) it is the identity — link \((0,0)\).
-
----
-
-## What this WIN means
-
-| Layer | Result |
+| Piece | Path |
 |---|---|
-| **Math** | Group structure that Connes rigidity asks about in \(L(G)\) survives as a discrete linking class on the Eisenstein lattice. |
-| **Science** | Words that are the same element after relators share a coordinate. Words that are translations keep a nonzero link. The classification does not use a spectrum. |
-| **Compute** | Integer generator steps replace continuous operator norms. The float spectral proxy is offset by one on every row — it never names the invariant. |
+| Engine | `cells/xcode/Sources/InvariantCompiler/ConnesRigidityEngine.swift` |
+| Unified prove | `ConjectureWorkloadProver.proveLocal()` → `ConnesRigidityEngine.gradeCorpus()` |
+| CLI | `gaiaftcl prove conjecture-workload` |
+| Marker | `STUDY13_CONNES_RIGIDITY_PROVEN` |
+| Enum charter field | still `"CHARTER_SEALED"` in `Study13FrozenThresholds` |
+| Pass rule in prover | every corpus word WIN |
 
-Connes rigidity, in the UUM-8D reading: **the group is the Jordan-bonded walk.** Continuous von Neumann algebras are the named adversary that fail.
-
----
-
-## Falsifiers
-
-| Falsifier | Effect |
-|---|---|
-| Any corpus word classifies `NON_RIGID` after the sealed relator | Primary **MISS** |
-| Adversary equals \(|q|+|r|\) | Adversary no longer shears |
-| Two \(\mathbb{Z}/2\) words that should identify land on different \((q,r)\) | Relator law broken |
+Public court face: `math_court` domain `algebra`. **Not a Glama tool named Connes / QFT / spectral gap.**
 
 ---
 
-**Status: LAW FROZEN — 5/5 primary WIN · 5/5 adversary MISS. Re-run: `python3 corpus/study-13/study13_grade.py`.**
+## Wired corpus (five words)
+
+WIN iff the relator-reduced word classifies as a rigid class of its presentation (not `NON_RIGID`).
+
+| Label | Presentation | Link \((q,r)\) | Class | Verdict |
+|---|---|---|---|---|
+| `Z2_a2b` | cyclic \(\mathbb{Z}/2\) | \((0,1)\) | `RIGID_CYCLE` | **WIN** |
+| `Z2_aba` | cyclic \(\mathbb{Z}/2\) | \((0,1)\) | `RIGID_CYCLE` | **WIN** |
+| `Z2_abAB` | free abelian \(\mathbb{Z}^2\) | \((0,0)\) | `RIGID_COMMUTATIVE` | **WIN** |
+| `Z2_ba` | free abelian \(\mathbb{Z}^2\) | \((1,1)\) | `RIGID_TRANSLATION` | **WIN** |
+| `S3_abab` | \(S_3\) fragment | \((2,2)\) | `RIGID_BOUNDED` | **WIN** |
+
+**5 / 5 WIN** — each row is the line `<word>: WIN class=… link=(q,r)` printed by `gaiaftcl prove conjecture-workload`. Positions follow `relatorReduced` then `linkingPosition` in the engine.
+
+CORRECTED 2026-10-07 — this table carried an "Adversary" column (+1 on every row) and the WIN rule required that integer to differ from \(|q|+|r|\); the prover passed with 4 of 5 words. The integer was \(|q|+|r|+1\) by construction, so it carried nothing the law computed. The column and that half of the rule are removed, and the prover now requires every corpus word.
 
 ---
 
-## Public flourishing, as an exact quantity
+## What this is
 
-This study's law is served as domain `algebra` on the live catalogue, and that domain declares an
-entropy triple which satisfies an identity anyone can check:
+**This is:** five integer walks on the Eisenstein hex. Relators fold words; the sealed object is \((q,r)\).
 
-> **6/5 − 1/5 = 1/1**
+The charter's published rigid/non-rigid group-pair archive is the next Results corpus.
 
-The continuous form of this law carries **6/5** of structural entropy — more than one. Adopting
-the exact form removes exactly **1/5**. What remains is **unity: one answer, replayable on any
-machine, by anyone.** That is what the public gets: linking (q,r) is a table, not a spectral object.
+Re-run:
 
-Verified by [`reproduce/flourishing-entropy-ledger.swift`](reproduce/flourishing-entropy-ledger.swift),
-which carries a control arm proving the identity can fail. Nine of the forty-eight served domains
-declare such a triple; the other thirty-nine do not, and are not counted.
-
+```bash
+gaiaftcl prove conjecture-workload
+```

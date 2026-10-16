@@ -4,6 +4,8 @@ Stage 1 of the arc: the substrate ingested the 2024 total-eclipse archive raw an
 
 ## The verdict (generated live from the corpus)
 
+**CORRECTED 2026-10-07 — the `GAIA` tables on this page are the historical output of `EclipseWikiRenderCommand.swift`, which exists only on branch `eclipse-2026` (not an ancestor of HEAD); nothing on HEAD regenerates them.** The integer columns are the law values; the parenthesised percentages and the Kp decimals are display text that renderer formats through `Double`. Measurement: [Overview — The wiki IS the experiment](Eclipse-2026-Overview).
+
 <details><summary><b>The sealed 2024 verdict — all 28 pairs</b> <i>(click to expand — generated live from the ledger)</i></summary>
 
 <!-- GAIA:BEGIN crucible-benchmark -->
@@ -66,9 +68,9 @@ What the table shows, in words:
 | 2024 benchmark | projection | shadow-projection | 7/7 | CALORIE | `89afd825011f060e` | 2026-07-16T16:01:47Z |
 | 2026 prediction | prediction-2026-08-12 | shadow-projection | PREREGISTERED | CALORIE | `c3e6841a206b8058` | 2026-07-16T16:02:00Z |
 | 2026 prediction extensions | prediction-extensions-2026-08-12 | shadow-projection | PREREGISTERED | CALORIE | `b106d2926b1bf2cf` | 2026-07-16T18:54:39Z |
-| historical universality | historical-universality | shadow-projection | 16/20 | CURE | `cdf43e80f06f10a3` | 2026-08-18T16:42:21Z |
+| historical universality | historical-universality | shadow-projection | 15/16 | CURE | `6fe49bee70289fee` | 2026-07-16T18:14:09Z |
 
-*Loaded and fingerprint-checked from a local operator path at render time.*
+*Loaded and fingerprint-checked from `~/.gaiaftcl/franklin/invariants/` at render time.*
 <!-- GAIA:END forms-registry -->
 
 ## Reproduction runbook (from a cold machine)

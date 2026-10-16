@@ -3,9 +3,9 @@
 **Status: measured 2026-08-25T21:35:58Z — existing lattice frame. No protein-dock hologram.**  
 **Walks:** [Low-friction user flows](Low-Friction-User-Flows) · [Study 11 Ehrhart](Study-11-Ehrhart-Volume-Shear)
 
-Researchers and claimants see a **receipt + the frame that already paints**. Affine does not invent a pdb occupancy hologram. `ProteinManifold.evaluateDocking` is not stubbed.
+Researchers and claimants see a **receipt + the frame that already paints**. The frame is the one the lattice already renders.
 
-Meaning = **integer seal + lattice raster**. Not a training deck. Not a molecule dock. Not a stellar surface.
+Meaning = **integer seal + lattice raster**.
 
 ---
 
@@ -26,9 +26,9 @@ Meaning = **integer seal + lattice raster**. Not a training deck. Not a molecule
 
 Same sha after pdb 4HHB WIN. `t=800` did not change. Prior hour `a3f6f2bb6f73078c10b411fbcf1e4bfcc694d591e27c8c06a0f7342fe414235e` was the previous raster at this same URL. Earlier still `c4dae839391998605fa264d7622aa688f3f4e463432febe88e44e7872756ddd4`.
 
-The HUD paints this frame in two places only: after a Look catalog/contracts GET (no Claim), and after a Claim WIN (HTTP 2xx). Refuse leaves the figure hidden.
+The HUD paints this frame in two places only: after a Look catalog/contracts GET, and after a Claim WIN (HTTP 2xx). Refuse leaves the figure hidden.
 
-This is the **same URL** the court HUD `<img id="courtPlayHologramImg">` loads after a Look catalog GET and after every WIN. Home Look `#researcher` loads the same URL into `<img id="researcherHologramImg">`. It is not a hologram of 4HHB or 2HYY. It is the live LatticeRender protein-fold raster.
+This is the **same URL** the court HUD `<img id="courtPlayHologramImg">` loads after a Look catalog GET and after every WIN. Home Look `#researcher` loads the same URL into `<img id="researcherHologramImg">`. It is the live LatticeRender protein-fold raster.
 
 A second existing raster (not what the HUD loads after WIN):
 
@@ -36,7 +36,7 @@ A second existing raster (not what the HUD loads after WIN):
 
 Evidence: `evidence/docs-drift-20260825/`
 
-`backdrop-filter` on the IDE chrome is CSS blur. It is not a hologram `filter:` law and was not changed.
+`backdrop-filter` on the IDE chrome is CSS blur, and stays as it is.
 
 ---
 
@@ -67,7 +67,7 @@ Process:
 | [`#protein-material-look`](https://affine.earth/language-game/ide.html#protein-material-look) | GET catalog 258616 + aggregates 125302 | same proteins/frame |
 | [`#manufacture-look`](https://affine.earth/language-game/ide.html#manufacture-look) | GET contracts n=6. Zero steps | same proteins/frame after GET |
 | [`#ehrhart-volume`](https://affine.earth/language-game/ide.html#ehrhart-volume) | Template POSTs Study 11 geometry | Court receipt. No dedicated png on this hash. |
-| [`#gym`](https://affine.earth/language-game/ide.html#gym) | Gym view. Franklin hologram card | `hologram-manifold.js` + `franklin-law-plot.js` |
+| [`#gym`](https://affine.earth/language-game/ide.html#gym) | Retired 2026-10-14: the Gym view and the IDE's Franklin figure are gone; `#gym` lands on the IDE and its Studies rail | — |
 | [`/language-game/`](https://affine.earth/language-game/) | Main UI stage | Same hologram scripts. `#capture` records the canvas |
 | `#disease-icd` · `#pdb-holdings` · `#chemistry-inchi` · `#material-std` · `#complex-pair` · `#rife-frequency` · `#stellar-dynamo` | POST industry key + source+role | After WIN: proteins/frame |
 
@@ -85,10 +85,7 @@ Meaning = seal + frame. No training paragraph required. Dynamo WIN uses this sam
 
 ---
 
-## What this page does not do
+## What this page does
 
-- Does not invent a `#protein-dock` hash
-- Does not stub `ProteinManifold.evaluateDocking`
-- Does not claim the proteins frame is the presented PDB
-- Does not add an MCP tool
-- Does not change hologram `filter:` / `backdrop-filter`
+- Shows the proteins frame the lattice renders, beside the presented PDB id
+- Uses the MCP tools already served

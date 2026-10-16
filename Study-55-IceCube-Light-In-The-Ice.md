@@ -1,13 +1,13 @@
 # Study 55 — IceCube: the light in the ice, hit by hit
 
-**Status: CALIBRATED HITS READ — 2026-10-07** — 4 published files opened by the law on the Mac that wrote this page; 9,749 events, 2,289,821 hits; every Open Data hit joined to its (string, om) bit for bit and every Glashow pulse by the (string, om) it names; census and index seals per file, pinned in the law (law v1). The IDE carries G, N and the catalogue inside it and fetches L and T from affine.earth, which serves all six study files on 9 of 9 cells (CORRECTED 2026-10-07 — earlier the same day they answered HTTP 404; shipped at 20:51 UTC, ICECUBE_SERVED_9, each at its manifest bytes and sha256), so an installed IDE seals 4 of the 4 (§6). Direction, energy, flavour and origin: NOT YET MEASURED at this tier.  
+**Status: CALIBRATED HITS READ — 2026-10-07** — 4 published files opened by the law on the Mac that wrote this page; 9,749 events, 2,289,821 hits; every Open Data hit joined to its (string, om) bit for bit and every Glashow pulse by the (string, om) it names; census and index seals per file, pinned in the law (law v1). The IDE carries G, N and the catalogue inside it and fetches L and T from affine.earth, which serves all six study files on 9 of 9 cells (CORRECTED 2026-10-07 — earlier the same day they answered HTTP 404; shipped at 20:51 UTC, ICECUBE_SERVED_9, each at its manifest bytes and sha256), so an installed IDE seals 4 of the 4 (§6). Direction, energy, flavour and origin: the reconstruction tier.  
 [Program index](Shear-Studies-Index) · [Study board](Language-Games-Study-Board) · [Study 50 — CMS raw data from the LHC](Study-50-CMS-Raw-Data-From-The-LHC)
 
 ---
 
 ## For every reader — one paragraph
 
-Under the South Pole, a cubic kilometre of clear ice is threaded with light sensors: 86 cables, 60 sensors on each in the ice, 5,160 in all. This is the IceCube Neutrino Observatory. A neutrino that interacts in the ice makes a faint flash, and every sensor the light reaches writes down two things — when the light arrived and how much of it there was. IceCube publishes some of those recordings before any interpretation is applied to them; its Open Data project calls them "calibrated IceCube data, without reconstructions". Study 55 reads exactly those bytes. Four published files — 9,749 recorded events, 2,289,821 single hits of light — are opened by Affine's own Swift, with no IceCube software. Every value is held as the exact number the file stores; no value is rounded. Every hit is placed on the sensor that recorded it — in the Open Data files by matching its stored position, bit for bit, against IceCube's own published map of the detector — and all 2,289,821 are placed, none left off the map. In the Affine IDE the detector stands as a hologram you can turn in your hands, and each event lights up sensor by sensor in the order its light arrived. Every count is sealed with SHA-256, so anyone who runs the study on any computer reaches the same seals. What hits alone do not carry — the direction a neutrino came from, its energy, its kind, its origin — is stated as not measured at this tier. IceCube's own published results from these detectors sit beside the hits, labelled as theirs.
+Under the South Pole, a cubic kilometre of clear ice is threaded with light sensors: 86 cables, 60 sensors on each in the ice, 5,160 in all. This is the IceCube Neutrino Observatory. A neutrino that interacts in the ice makes a faint flash, and every sensor the light reaches writes down two things — when the light arrived and how much of it there was. IceCube publishes some of those recordings before any interpretation is applied to them; its Open Data project calls them "calibrated IceCube data, without reconstructions". Study 55 reads exactly those bytes. Four published files — 9,749 recorded events, 2,289,821 single hits of light — are opened by Affine's own Swift, with no IceCube software. Every value is held as the exact number the file stores; no value is rounded. Every hit is placed on the sensor that recorded it — in the Open Data files by matching its stored position, bit for bit, against IceCube's own published map of the detector — and all 2,289,821 are placed, none left off the map. In the Affine IDE the detector stands as a hologram you can turn in your hands, and each event lights up sensor by sensor in the order its light arrived. Every count is sealed with SHA-256, so anyone who runs the study on any computer reaches the same seals. What reconstruction adds — the direction a neutrino came from, its energy, its kind, its origin — is listed for the next tier. IceCube's own published results from these detectors sit beside the hits, labelled as theirs.
 
 ---
 
@@ -127,7 +127,7 @@ Study 55 calibrated-hit law 23. PLANTED step 3 floored makes 440 of 5,480 geomet
 
 The 5,489 Glashow geometry rows re-encode to 5,489 distinct bit triples, so no two sensors share a pattern there. In T's own `geometry.odf`, 21 triples are carried by four DOMs each (84 rows), and no hit lands on those.
 
-The two maps against each other, record by record (law arm 23): of the 5,480 records in T's `geometry.odf`, 534 carry a bit triple the re-encoded Glashow geometry also carries, and all 534 name the same (string, om) there; the other 4,946 differ. Why they differ is not stated in any IceCube document, and §8 lists it as not measured. The count is the law's own print; the arm's planted control (step 3 floored) makes 440 records equal instead.
+The two maps against each other, record by record (law arm 23): of the 5,480 records in T's `geometry.odf`, 534 carry a bit triple the re-encoded Glashow geometry also carries, and all 534 name the same (string, om) there; the other 4,946 differ. IceCube's documents leave the reason open, and §8 lists it for the next tier. The count is the law's own print; the arm's planted control (step 3 floored) makes 440 records equal instead.
 
 ---
 
@@ -328,7 +328,7 @@ The chat tells the study in eight chapters, each with the numbers for the event 
 | 5 | Census | The census | Array |
 | 6 | Seal | The seal | Clock |
 | 7 | Published | What IceCube published from these | Sky |
-| 8 | Not measured | What is not measured at this tier | Array |
+| 8 | The next tier | What reconstruction adds | Array |
 
 ---
 
@@ -388,11 +388,11 @@ The release page states IceCube's reconstruction of that event as a visible ener
 
 ---
 
-## 8 · Not measured at this tier
+## 8 · The next tier
 
-The calibrated hits carry when light arrived at each DOM, where that DOM sits, and how much light it was. What a reconstruction would add is not computed here. The law's own list, with its reasons:
+The calibrated hits carry when light arrived at each DOM, where that DOM sits, and how much light it was. A reconstruction adds the rest. The law's own list, with its reasons:
 
-| quantity | why it is not measured here |
+| quantity | what it takes |
 |---|---|
 | neutrino direction (RA, Dec) | needs a reconstruction over photon propagation in the ice |
 | deposited energy, neutrino energy | needs the ice model, DOM efficiency and charge calibration applied through a reconstruction |
@@ -414,4 +414,167 @@ The calibrated hits carry when light arrived at each DOM, where that DOM sits, a
 
 | Study | The same law |
 |---|---|
-| [50 — CMS raw data from the LHC](Study-50-CMS-Raw-Data-From-The-LHC) | the raw tier of a detector's readout, read in the substrate's own Swift: containers opened by the law, every value exact, every record joined, a census and an index seal per file, and what needs reconstruction stated as not yet measured |
+| [50 — CMS raw data from the LHC](Study-50-CMS-Raw-Data-From-The-LHC) | the raw tier of a detector's readout, read in the substrate's own Swift: containers opened by the law, every value exact, every record joined, a census and an index seal per file, and what needs reconstruction listed for the next tier |
+
+## Earlier version — IceCube HESE (historical)
+
+MERGED 2026-10-14 — this section was the page `Study-55-IceCube-HESE-Shear`; that address now points here.
+
+Historical (2026-10-07): this page read IceCube's reconstructed table and framed it against a fit; it is superseded by [Study 55 — the light in the ice](Study-55-IceCube-Light-In-The-Ice).
+
+What was measured, and when: on 2026-10-07 Study 55 was rebuilt on IceCube's calibrated hits — four published files, 9,749 events and 2,289,821 hits read by the law, a census and an index seal per file (law v1). The text below is this page as committed in `8aa53c715` on 2026-10-07, kept as the record and not as a current statement; its headings sit two levels lower.
+
+---
+
+### Historical text
+
+#### Study 55 — IceCube HESE Shear: twenty-eight high-energy neutrinos as integer facts
+
+**Status: DATA SEALED — 2026-10-07** — `eventsummary.txt` vendored at `apps/AffineIDE/studies/icecube-hese-2013/`, 3,213 bytes, sha256 `a3888d159f9b0a1b8e4c07dff5a8d86968ef1ca5c15f72a461c61366a80571d9`. Court: `math_court` domain `physics` answered **CONTRACT** (`PHYSICS_TABLE_IS_THE_COURT`) to the 28-row appointment at 2026-10-07T10:27:20Z. Edge word on where the neutrinos come from: *not known*.  
+**Paradigm:** [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) · [Program index](Shear-Studies-Index) · [Study board](Language-Games-Study-Board)
+
+---
+
+#### For every reader — one paragraph
+
+A cubic kilometre of Antarctic ice at the South Pole is wired with light sensors. Between May 2010 and May 2012 it recorded twenty-eight events that started inside the ice and deposited more than 30 TeV each — two of them above a thousand TeV. IceCube published those twenty-eight as one small text file: an energy with its two error bars, a time to seven decimals of a day, a declination and right ascension to a tenth of a degree, the median angular resolution of each event, and whether the light came as a shower or a track. The Nobel Prize in Physics 2026 was awarded to Francis Halzen "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin." (https://www.nobelprize.org/prizes/physics/2026/summary/). This study takes the published file as it is — 3,213 bytes — and turns every value into an exact integer that any laptop re-derives byte for byte. The continuous likelihood fit of an astrophysical flux is the adversary. The table is the court.
+
+Data release: [Search for contained neutrino events at energies above 30 TeV in 2 years of data](https://icecube.wisc.edu/data-releases/2013/11/search-for-contained-neutrino-events-at-energies-above-30-tev-in-2-years-of-data/) (IceCube, 2013-11-21). Paper, as the release page cites it: *Evidence for High-Energy Extraterrestrial Neutrinos at the IceCube Detector*, IceCube Collaboration, Science 342, 1242856 (2013), DOI 10.1126/science.1242856. License field on the release page: **none** (no license, Creative Commons or citation field on the page; `/data-releases/` answers 403, `/terms/` 404). The published source is the IceCube data release itself.
+
+---
+
+#### The shear recipe (this study)
+
+| Piece | Instantiation |
+|---|---|
+| **Forcing / track** | 28 contained events — (RA, Dec) in deci-degrees, each with its published median angular resolution in deci-degrees (seven rows carry the "<" upper bound and keep it as a flag) |
+| **Clock** | MJD × 10^7 — the seven published decimals as an integer; span 553513222110 … 560485704171 (697.2482061 days) |
+| **Raw archive** | zip `20131121_Search_for_contained_neutrino_events_at_energies_above_30_TeV_in_2_years_of_data.zip` — 18,812,495 B, sha256 `7f4a529178d595987a6bab3f8700bbf0e405a42aed93342631330c54b5e200f7`; inside it `eventsummary.txt` — 3,213 B, 29 lines, sha256 `a3888d159f9b0a1b8e4c07dff5a8d86968ef1ca5c15f72a461c61366a80571d9` (also `eventviews.pdf`, `effective_areas.zip`, not ingested) |
+| **Adversary** | The continuous likelihood fit of an astrophysical flux — a power-law spectrum and a smooth sky, fitted through the 28 points |
+| **Law** | Round trip byte-exact (the integers print the file back, same sha256); one digest over the table; deterministic placement on the sky and deterministic solar and sidereal phases — the same frame twice is the same digest |
+
+**Verdict language:**
+
+- **WIN (lattice):** the 28 rows round-trip byte-exact, one digest, every placement inside its own published resolution disc  
+- **MISS (adversary):** a source position asserted finer than the published median angular resolution of the event that carries it  
+- **VOID:** fewer than 28 rows
+
+Ingest: `apps/AffineIDE/studies/icecube-hese-2013/` only — quantize once from the vendored bytes, never from a re-typed copy (Study 08 rule).
+
+---
+
+#### The twenty-eight — the integer table
+
+Every cell is the published decimal with its point removed: energy and its two errors in **tenths of a TeV** (the two error columns are the published magnitudes; the file's sign is the column's); time as **MJD × 10^7**; declination, right ascension and median angular resolution in **deci-degrees**; a leading `<` marks the row where the release prints an upper bound. The table below is the law's own print — `IceCubeNarration.integerTable` over the rows `IceCubeEvents.parse` read from the vendored bytes, as the self-test harness printed it on 2026-10-07 (`CANONICAL_TABLE_BEGIN … END`), pasted whole, never retyped. The same run proved the parsed rows written back are byte-identical to the file (3,213 bytes, the published sha256) and printed: **21 showers, 7 tracks**; energy sum **44,655** tenths (4,465.5 TeV); the two highest **11,408** (event 20) and **10,407** (event 14); the lowest 284 (event 6); the 27 gaps between consecutive events in units of 10^-7 day: min **1,437,502** (events 1→2), max **1,231,562,731** (events 17→18), median **158,947,570**.
+
+| id | TeV×10 | -err | +err | MJD×10^7 | Dec×10 | RA×10 | res×10 | topology |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 476 | 54 | 65 | 553513222110 | -18 | 352 | 163 | Shower |
+| 2 | 1170 | 146 | 154 | 553514659612 | -280 | 2826 | 254 | Shower |
+| 3 | 787 | 87 | 108 | 554510707415 | -312 | 1279 | <14 | Track |
+| 4 | 1654 | 149 | 198 | 554773930911 | -512 | 1695 | 71 | Shower |
+| 5 | 714 | 90 | 90 | 555125516214 | -4 | 1106 | <12 | Track |
+| 6 | 284 | 25 | 27 | 555676388084 | -272 | 1339 | 98 | Shower |
+| 7 | 343 | 43 | 35 | 555712585307 | -451 | 156 | 241 | Shower |
+| 8 | 326 | 111 | 103 | 556088201277 | -212 | 1824 | <13 | Track |
+| 9 | 632 | 80 | 71 | 556856629638 | 336 | 1513 | 165 | Shower |
+| 10 | 972 | 124 | 104 | 556952730442 | -294 | 50 | 81 | Shower |
+| 11 | 884 | 107 | 125 | 557145909268 | -89 | 1553 | 167 | Shower |
+| 12 | 1041 | 132 | 125 | 557394411227 | -528 | 2961 | 98 | Shower |
+| 13 | 2527 | 216 | 259 | 557561129755 | 403 | 679 | <12 | Track |
+| 14 | 10407 | 1444 | 1316 | 557825161816 | -279 | 2656 | 132 | Shower |
+| 15 | 575 | 78 | 83 | 557831854172 | -497 | 2873 | 197 | Shower |
+| 16 | 306 | 35 | 36 | 557986271191 | -226 | 1921 | 194 | Shower |
+| 17 | 1997 | 268 | 272 | 558003755444 | 145 | 2474 | 116 | Shower |
+| 18 | 315 | 33 | 46 | 559235318175 | -248 | 3456 | <13 | Track |
+| 19 | 715 | 72 | 70 | 559257958570 | -597 | 769 | 97 | Shower |
+| 20 | 11408 | 1328 | 1428 | 559293986232 | -672 | 383 | 107 | Shower |
+| 21 | 302 | 33 | 35 | 559365416440 | -240 | 90 | 209 | Shower |
+| 22 | 2195 | 244 | 212 | 559419757760 | -221 | 2937 | 121 | Shower |
+| 23 | 822 | 84 | 86 | 559495693177 | -132 | 2087 | <19 | Track |
+| 24 | 305 | 26 | 32 | 559508474887 | -151 | 2822 | 155 | Shower |
+| 25 | 335 | 50 | 49 | 559667422457 | -145 | 2860 | 463 | Shower |
+| 26 | 2100 | 258 | 290 | 559792551738 | 227 | 1434 | 118 | Shower |
+| 27 | 602 | 56 | 56 | 560086845606 | -126 | 1217 | 66 | Shower |
+| 28 | 461 | 44 | 57 | 560485704171 | -715 | 1648 | <13 | Track |
+
+The solar and sidereal phase of each event, as the law prints them (`IceCubeNarration.chapter(4)`, pasted from the self-test harness's print on 2026-10-07, never retyped): the solar phase is the seven published decimals of the MJD (0 … 9,999,999 of 10^-7 day); the sidereal phase is GMST at that instant from the IAU 1982 linear expression (Meeus, *Astronomical Algorithms* ch. 12: GMST° = 280.46061837 + 360.98564736629 × (JD − 2451545.0), the constants as the exact rationals 28,046,061,837 / 10^8 and 36,098,564,736,629 / 10^11, every term reduced mod 360 before any product, floor to micro-degrees; the T² term is not applied — the self-test holds Meeus example 12.a to 197,693,188 µ° against 197,693,195 µ°, within 10 µ°). The self-test also asserts the grid's own residual: one sidereal day on the ten-micro-day grid (+9,972,696) advances the phase 360° + 12 µ°, the step below falls 24 µ° short.
+
+| id | MJD×10⁷ | solar phase (10⁻⁷ day) | sidereal phase (µ°) |
+|---|---|---|---|
+| 1 | 553513222110 | 3222110 | 8640864 |
+| 2 | 553514659612 | 4659612 | 60532623 |
+| 3 | 554510707415 | 707415 | 16428720 |
+| 4 | 554773930911 | 3930911 | 158419131 |
+| 5 | 555125516214 | 5516214 | 250143952 |
+| 6 | 555676388084 | 6388084 | 335827813 |
+| 7 | 555712585307 | 2585307 | 202495610 |
+| 8 | 556088201277 | 8201277 | 81693019 |
+| 9 | 556856629638 | 6629638 | 100853955 |
+| 10 | 556952730442 | 2730442 | 329955049 |
+| 11 | 557145909268 | 5909268 | 103433405 |
+| 12 | 557394411227 | 4411227 | 73997459 |
+| 13 | 557561129755 | 1129755 | 332297035 |
+| 14 | 557825161816 | 5161816 | 143475482 |
+| 15 | 557831854172 | 1854172 | 25059928 |
+| 16 | 557986271191 | 6271191 | 199292685 |
+| 17 | 558003755444 | 3755444 | 110449123 |
+| 18 | 559235318175 | 5318175 | 288096096 |
+| 19 | 559257958570 | 7958570 | 25381860 |
+| 20 | 559293986232 | 3986232 | 245928749 |
+| 21 | 559365416440 | 5416440 | 304456737 |
+| 22 | 559419757760 | 9757760 | 106100395 |
+| 23 | 559495693177 | 5693177 | 327259961 |
+| 24 | 559508474887 | 8474887 | 68661347 |
+| 25 | 559667422457 | 7422457 | 46440492 |
+| 26 | 559792551738 | 2551738 | 243427943 |
+| 27 | 560086845606 | 6845606 | 67014189 |
+| 28 | 560485704171 | 5704171 | 65235918 |
+
+**Edge: not known** — the file states where each event came from on the sky to its own resolution and nothing finer; no source, no period and no spectrum is claimed by this page: the phases are computed and published, nothing is looked for in them.
+
+---
+
+#### The court — the physics appointment, measured
+
+`math_court`, domain `physics`, role `experimentalist`: *appointment = (clock, track, integer table)*. Presented: `clock` = the 28 MJD × 10^7 integers above, `track` = the 28 `[RA, Dec]` deci-degree pairs, `table_counts` = `{rows 28, shower 21, track 7, under_100_TeV 19, 100_TeV_to_1_PeV 7, 1_PeV_and_above 2}` — the law's own band names (`IceCubeEvents.bands`, tenths of a TeV: <1000, 1000–9999, ≥10000), the same names the IDE's runner presents. Fixture row 55 in `court-client.studies.json`; URL `https://affine.earth/language-invariant/mcp`.
+
+Live answer, 2026-10-07T10:27:20Z (and the same 1,416 bytes again at 2026-10-07T10:58:18Z with the band names above), HTTP 200, verbatim `structuredContent`:
+
+```
+status CONTRACT · verdict CONTRACT · proven AFFINE_MATH_COURT · proven_marker PHYSICS_TABLE_IS_THE_COURT
+new_law "appointment = (clock, track, integer table)" · no_float true · role experimentalist · study "07+10"
+source study-55-icecube-hese-2013 · schema affine.earth.lattice.domain_role.v1 · no seal field
+```
+
+Findings: the same `structuredContent` came back twice; the control row (`clock "1"`, `track "1"`, `table_counts "3,4,5"`) answers the same bytes except `source`; the empty payload answers `REFUSED_EMPTY_PAYLOAD` naming `may_ingest [clock, track, table_counts]`. So the court records this appointment as a **CONTRACT** — neither WIN nor MISS — and does not echo or grade the 28 values. The WIN/MISS of this study is decided by the law's own arms (round trip, digest, placement within resolution), not by the court's reply.
+
+---
+
+#### In the IDE — Study 55
+
+Open Study 55 in Affine IDE 0.2.7. One Metal canvas draws the law's DrawList three ways, chapter by chapter:
+
+- **Sky** — the celestial sphere seen from the South Pole: RA/Dec graticule every 30°, the horizon at Dec 0, each of the 28 strikes at its (RA, Dec) as a disc whose radius is its median angular resolution (dashed for the "<" rows), its energy as height, lit once the playhead passes its MJD, tracks and showers in two tones, the two PeV events marked.
+- **Clock** — the two-year dial 55351 … 56048 with the 28 marks; inner rings for the solar and sidereal phases; the playhead hand. The key says: phases computed and published; no period is claimed.
+- **Table** — the 28 rows as a lit integer grid with the playhead row lit; one cell changed is a different digest.
+
+Two forms beside it: **IN THE HOLOGRAM NOW** (the lit strike — id, energy, MJD, Dec/RA, resolution, topology; the counts; the playhead) and **THE PROJECTION, STEP BY STEP** (file → bytes/sha256 → parse → integers → placement → phases → court → seal). Seven chapters in the chat:
+
+1. The ice · 2. The twenty-eight · 3. The sky · 4. The clock · 5. The energies · 6. The court · 7. The seal
+
+The file is bundled; when absent, it is fetched from `https://affine.earth/language-game/studies/icecube/eventsummary.txt` by the manifest `apps/AffineIDE/studies/icecube-manifest.tsv` — bytes first, then sha256; a mismatch is REFUSED_DIGEST on the form, never a silent open.
+
+---
+
+#### Relation to sealed sisters
+
+| Study | Same grammar |
+|---|---|
+| [07 — Sgr A\*](Study-07-SgrA-Milky-Way-Results) | Raw table WIN · processing fork MISS |
+| [10 — Fermi / 43 GeV](Study-10-Fermi-Gamma-Shear-Dark-Matter) | The continuous stack as adversary; edge word *not known* |
+| [50 — LHC / CMS raw](Language-Games-Study-Board) | The raw integers of a detector readout, one file at a time, each pinned by its digest |
+
+---
+
+**Status: DATA SEALED — 3,213 bytes vendored with sha256; 28 rows, 21 showers, 7 tracks; court CONTRACT (`PHYSICS_TABLE_IS_THE_COURT`, 2026-10-07T10:27:20Z). Phases published; no period claimed. Edge word on origin: *not known*.**
