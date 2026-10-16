@@ -262,3 +262,6 @@ On the main Franklin chat, two suggested starting points now walk sealed bonds:
 Both return human residual speech only. Research story stays the wiki path; chat stays the peer.
 
 **Architecture taught by shear studies (measured 2026-09-17):** ranked curriculum (Studies 11/06/07/12/13/22/25/09/14 + Minecraft) — [Affine.Earth Architecture Taught by Shear Studies](Affine-Earth-Architecture-Taught-By-Shear-Studies). Evidence `SHEAR_STUDIES_TEACH_PIPELINE_PROVEN`.
+
+**Affine Studio Cinema & NLE (`AFFINE-SPEC-STUDIO-026`):** 705,600,000 Hz Flicks clock, OTIO/FCPXML interchange, 120-page Fountain script compiler, 16-bit tetrahedral 3D LUT compositor, 3D quadrance room acoustics, and 6-deliverable C2PA Merkle sealer — [Affine Studio Cinema and NLE Specification](Affine-Studio-Cinema-And-NLE-Specification). Evidence `AFFINE_STUDIO_FULL_SUITE_PROVEN`.
+
