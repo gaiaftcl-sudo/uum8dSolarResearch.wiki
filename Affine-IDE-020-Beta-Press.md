@@ -25,6 +25,24 @@ Affine IDE is how UUM-8D language games land on a Mac: domain stages that look l
 - **affine.earth, one page bar** — every page carries the same bar (Start here · Courts · Studies · Tools · Read · Watch · Affine IDE, then More), each study page takes its title from the catalog, and the site states what Affine.Earth does on every page.
 - **Graded before it ships** — the release regression opens each workspace, fires its rows, runs the agent's two arms and records their digests (`121 of 121` arms over 79 studies) before Franklin signs off.
 
+#### The Swift 6.4 UUM-8D Calculator — captured in every use
+
+![Use 1 — Stage 1 & 3: UUM-8D Coordinate Inspector (S4 × C4), Study 11 Ehrhart Polytope Volume L(unit_square, 12)=169, and Gyroid 520 nm Collapse](../images/affine-ide-027-calc-stage1-inspector.png)
+
+![Use 2 — Stage 1: Active Float Refusal (HTTP 400 REFUSED · AFFINE_JZ_PARSE) and Franklin Socratic Scale Remediation](../images/affine-ide-027-calc-stage1-float-trap.png)
+
+![Use 3 — Stage 2 & 4: Side-by-Side Shear Diff on Study 36 Fermat Near-Miss (3987^12 + 4365^12 vs 4472^12)](../images/affine-ide-027-calc-stage2-fermat-shear.png)
+
+![Use 4 — Wing A: Pure Mathematics, Algebra & Quantum Courts (Forms A1–A5, sealing 20-digit primorial rational past Int64.max)](../images/affine-ide-027-calc-wing-a-math-quantum.png)
+
+![Use 5 — Wing B: Clinical, Genomic & Molecular Courts (Forms B1–B4, verifying PDB/ClinVar/ChEMBL/NCT accession tuple)](../images/affine-ide-027-calc-wing-b-clinical-genomic.png)
+
+![Use 6 — Wing C: Fusion, 1 nm Lithography & Hardware Courts (Forms C1–C3, rational pi-bracket Greenwald density safety)](../images/affine-ide-027-calc-wing-c-fusion-litho.png)
+
+![Use 7 — Wing D: Planetary, Astro, Seismic & High-Energy Physics Courts (Forms D1–D3, CERN CMS 4-lepton & IceCube neutrino ingest)](../images/affine-ide-027-calc-wing-d-planetary-hep.png)
+
+![Use 8 — Wing E: Actuarial, Finance & Markets + 25-Language Chiral RTL Flip (Forms E1–E2 in Arabic AR with Parity P = -1)](../images/affine-ide-027-calc-wing-e-actuarial-rtl.png)
+
 ### What 0.2.6.6 β brought (2026-10-10)
 
 - **Study 56 — MATH, read exactly** — all 12,500 MATH problems read by the substrate's own law: 10,533 answer keys close to a whole number or a fraction of whole numbers and 1,967 cannot, each with the law's reason; sealed blind, then set beside what OpenAI published, theirs labelled. In 0.2.7 the IDE's Study 56 stage reads the sealed record. [Read Study 56](Study-56-MATH-Read-Exactly)

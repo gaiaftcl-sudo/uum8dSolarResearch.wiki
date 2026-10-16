@@ -27,6 +27,40 @@ Read it in your language — same meaning, exactly. The language pills on this h
 
 Release notes: [Affine IDE — release notes](Affine-IDE-020-Beta-Press) · [Open UUM-8D Calculator](https://affine.earth/language-game/calculator.html) · [Download Affine IDE 0.2.7 β](https://affine.earth/download/AffineIDE-0.2.7.dmg)
 
+### The Swift 6.4 UUM-8D Calculator — captured in every use
+
+![Use 1 — Stage 1 & 3: UUM-8D Coordinate Inspector (S4 × C4), Study 11 Ehrhart Polytope Volume L(unit_square, 12)=169, and Gyroid 520 nm Collapse](../images/affine-ide-027-calc-stage1-inspector.png)
+
+- **Use 1 — Stage 1 & 3: UUM-8D Coordinate Inspector (`M⁸ = S⁴ × C⁴`) & Gyroid 520 nm Collapse.** An 8-lane integer tuple (`1,2,3,4,5,6,7,8|1`) seals with `CALORIE · AFFINE_JZ_OP`, decomposing into **S⁴** spatial lattice lanes (`Z[ω]` norm `7` and 3D hex DGGS `q+r+s=0`) and **C⁴** logical rule/torsion lanes (`τ = 0/1`), locking Stage 3 to `OpCode 0x20 · COLLAPSE (Gyroid 520nm)` and Study 11 Ehrhart polytope volume `L(unit_square, 12) = 169`.
+
+![Use 2 — Stage 1: Active Float Refusal (HTTP 400 REFUSED · AFFINE_JZ_PARSE) and Franklin Socratic Scale Remediation](../images/affine-ide-027-calc-stage1-float-trap.png)
+
+- **Use 2 — Stage 1: Active Float Refusal & Socratic Scale Remediation.** Entering a decimal literal (`1.5,2,3,4,5,6,7,8|1`) triggers `HTTP 400 REFUSED · AFFINE_JZ_PARSE` at the door before any calculation runs, flips Stage 3 to `OpCode 0x21 · DIVERGENCE (Voronoi Shatter)`, and offers Franklin's one-click common-denominator lift to `3,4,6,8,10,12,14,16|2`.
+
+![Use 3 — Stage 2 & 4: Side-by-Side Shear Diff on Study 36 Fermat Near-Miss (3987^12 + 4365^12 vs 4472^12)](../images/affine-ide-027-calc-stage2-fermat-shear.png)
+
+- **Use 3 — Stage 2 & 4: Side-by-Side Shear Diff (Study 36 Fermat Near-Miss).** The Four-Piece Shear Recipe compares the 53-bit IEEE-754 float adversary — which evaluates `3987¹² + 4365¹² == 4472¹²` as `TRUE (6.3976656349686726e+43)` — beside the UUM-8D exact lattice court, which prints the exact 34-digit defect `Δ = 1211886809373872630985912112862690` (`REFUTED · FLT_NEARMISS_FRACTAL_SHEAR__EXACT_IS_OBSERVER_INVARIANT`).
+
+![Use 4 — Wing A: Pure Mathematics, Algebra & Quantum Courts (Forms A1–A5, sealing 20-digit primorial rational past Int64.max)](../images/affine-ide-027-calc-wing-a-math-quantum.png)
+
+- **Use 4 — Wing A: Pure Mathematics, Algebra & Quantum (Forms A1–A5).** Seals the 16-prime reciprocal sum `54766551458687142251 / 32589158477190044730` past the `Int64.max` horizon (`9,223,372,036,854,775,807`) using base-10⁹ limbs and Stein's binary GCD, alongside Fermat Near-Miss (`A2`), Study 56 MATH Step-Audit (`A3`), Ehrhart Polytope Volume (`A4`), and Quantum QMA Witness (`A5`).
+
+![Use 5 — Wing B: Clinical, Genomic & Molecular Courts (Forms B1–B4, verifying PDB/ClinVar/ChEMBL/NCT accession tuple)](../images/affine-ide-027-calc-wing-b-clinical-genomic.png)
+
+- **Use 5 — Wing B: Clinical, Genomic & Molecular (Forms B1–B4).** Verifies public registry accession keys (`1CRN|rs429358|CHEMBL25|NCT04280705`) across PDB, ClinVar, ChEMBL, and ClinicalTrials.gov holdings (`B3`), alongside the 20-nt CRISPR Off-Target Genome Counter (`B1`), Master Regulator VIPER Pair (`B2`), and Pharmacokinetic Trial Envelope (`B4`).
+
+![Use 6 — Wing C: Fusion, 1 nm Lithography & Hardware Courts (Forms C1–C3, rational pi-bracket Greenwald density safety)](../images/affine-ide-027-calc-wing-c-fusion-litho.png)
+
+- **Use 6 — Wing C: Fusion, 1 nm Lithography & Hardware (Forms C1–C3).** Brackets the tokamak Greenwald density limit on the rational interval `[3141592653/10⁹, 3141592654/10⁹]` (`C1`), audits the Si(100)-2×1 dimer trajectory at step 8,783 with `0/1` phase drift (`C2`), and seals Robotics Kinematic MMIO & Wet-Bulb thermal envelopes (`C3`).
+
+![Use 7 — Wing D: Planetary, Astro, Seismic & High-Energy Physics Courts (Forms D1–D3, CERN CMS 4-lepton & IceCube neutrino ingest)](../images/affine-ide-027-calc-wing-d-planetary-hep.png)
+
+- **Use 7 — Wing D: Planetary, Astro, Seismic & High-Energy Physics (Forms D1–D3).** Seals exact Minkowski 4-momentum contraction for CERN CMS 4-lepton invariant mass (`12509/100 GeV`) and IceCube Cherenkov neutrino energy (`290/1 TeV`) (`D3`), alongside Stratospheric Reentry Ablation (`D1`) and Seismic Treaty `mb − Ms` / Bessel Eclipse Cone (`D2`).
+
+![Use 8 — Wing E: Actuarial, Finance & Markets + 25-Language Chiral RTL Flip (Forms E1–E2 in Arabic AR with Parity P = -1)](../images/affine-ide-027-calc-wing-e-actuarial-rtl.png)
+
+- **Use 8 — Wing E: Actuarial, Finance & Markets + 25-Language Chiral RTL Projection (Forms E1–E2).** Seals the exact chain-ladder loss-reserve link ratio `182/145` (`E1`) and Order-Book Spoofing Torsion `47/2` (`E2`) while projecting the workspace into Arabic (`AR · Parity P = −1 RTL Chiral Flip`) with an invariant `SHA-256` receipt digest across all 9 cells.
+
 ## Earlier, in 0.2.6.6 β (2026-10-10): all of MATH, read exactly
 
 One law of whole numbers — **12 Swift files, 0 imports, no float** — read every one of MATH's **12,500** competition problems and OpenAI's **815,632** scored answers to 500 of them (theirs): all 12,500 keys and **815,612** of the answers have one verdict each; 20 answers are longer than the room of 10,000 digits and are named, not read. Sealed twice, 26 of 26 files byte-identical; compared twice, 13 of 13; 1, 2 or 5 agents, one seal. Affine IDE 0.2.7 β carries it to your Mac, and it is still beta.
