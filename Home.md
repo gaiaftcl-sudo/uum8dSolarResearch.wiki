@@ -8,22 +8,24 @@ Read it in your language — same meaning, exactly. The language pills on this h
 
 **Press leaf (25 languages):** [Affine IDE in 25 languages](Affine-Earth-Mac-IDE-Marketing-25) — one paragraph per flash-strip language introducing Affine.Earth and Affine IDE for Mac.
 
-### Affine IDE — one product, two builds
+### Affine IDE & UUM-8D Calculator — one product, two builds
 
 | Door | Open |
 |---|---|
+| **Swift 6.4 UUM-8D Calculator** — 5 wings (A–E), 17 exact court forms, 7 chapters, 7 presets, and the 4-stage pedagogical pipeline (S⁴ × C⁴ Ingress Gate, Side-by-Side IEEE-754 Shear Diff, 9-Cell Jordan Bond Seal Bar, and Franklin Socratic Guide). | [Open UUM-8D Calculator](https://affine.earth/language-game/calculator.html) · `affine_calculator_court` on all 9 cells |
 | **Affine IDE in the browser** — live wasm cell + apex ATC/proteins law frames + ADS-B meta + court/MCP. | [Open Affine IDE in the browser](https://affine.earth/language-game/ide.html) · [What runs in the browser](Affine-IDE-In-The-Browser) |
-| **Affine IDE for Mac** — Study 56 on its own stage and the Mathematics folder of all 12,500 MATH problems, each answering how the substrate read it; Mac-native study stages, live ADS-B scope, surface camera, chrome translate. The same product, built for the Mac. | [Affine IDE for Mac — install](Affine-IDE-Beta) · [Affine IDE — release notes](Affine-IDE-020-Beta-Press) · [DMG](https://affine.earth/download/AffineIDE-0.2.7.dmg) |
+| **Affine IDE for Mac** — Study 56 on its own stage and the Mathematics folder of all 12,500 MATH problems, each answering how the substrate read it; Swift 6.4 UUM-8D Calculator panel, Mac-native study stages, live ADS-B scope, surface camera, chrome translate. The same product, built for the Mac. | [Affine IDE for Mac — install](Affine-IDE-Beta) · [Affine IDE — release notes](Affine-IDE-020-Beta-Press) · [DMG](https://affine.earth/download/AffineIDE-0.2.7.dmg) |
 
-## New in 0.2.7 β (2026-10-15): the coding agent, the Composite workspace, and one IDE in two builds
+## New in 0.2.7 β (2026-10-16): the Swift 6.4 UUM-8D Calculator, the coding agent, the Composite workspace, and one IDE in two builds
 
+- **The Swift 6.4 Scientific, Medical & Engineering Calculator and 4-stage UUM-8D pedagogical pipeline** — 5 wings (Pure Mathematics & Quantum; Orbital, Solar & Aviation; Structural Biology, Genomics & Pharmacology; Clinical Trials, Regulatory & Financial; Craft, Acoustic, Survey & Translation), 17 exact court forms, 7 chapters, and 7 presets (`AffineCalculatorLaw` in `AffineCalculatorPanel` on the Mac, `/language-game/calculator.html` in the browser, and `affine_calculator_court` on all nine cells). Stage 1 refuses decimal floats at the door (`REFUSED_FLOAT`) and splits valid integer tuples into S⁴ spatial lattice coordinates and C⁴ logical torsion coordinates; Stage 2 runs the Four-Piece Shear Recipe side by side against the 53-bit IEEE-754 float adversary; Stage 3 toggles Look (`GET`) and Claim (`POST`) to seal a 9-cell Jordan bond with a 20+ digit denominator check against `Int64.max`; Stage 4 pairs every turn with Franklin's Socratic guide.
 - **The coding agent, and you approve every command** — one agent for Affine IDE for Mac, Affine IDE in the browser and Zed; every edit passes `CodeEditLaw` before a file changes, and a command runs only after you press **Run** on the card that shows it. `/code <task>` opens the agent on the Mac and in the browser.
 - **Composite, the first Craft workspace** — the comp's own frame on the canvas, layers on a timeline with keyframes, five panels, a menu bar per workspace, zoom from 1/64 to 64/1 in exact steps.
 - **One IDE, two builds** — Affine IDE in the browser is the same Swift compiled to wasm32: 89 studies and 404 Composite rows answer the same bytes as the Mac.
 - **The craft court's laws** — 38 exact operations, from blend modes and gradients to paths, booleans and the fit, each the same bytes on arm64 and wasm32.
 - **New releases announce themselves**, verified (size, SHA-256, notarization) before Open; and what you type stays yours: no prediction or completion runs on any field.
 
-Release notes: [Affine IDE — release notes](Affine-IDE-020-Beta-Press) · [Download Affine IDE 0.2.7 β](https://affine.earth/download/AffineIDE-0.2.7.dmg)
+Release notes: [Affine IDE — release notes](Affine-IDE-020-Beta-Press) · [Open UUM-8D Calculator](https://affine.earth/language-game/calculator.html) · [Download Affine IDE 0.2.7 β](https://affine.earth/download/AffineIDE-0.2.7.dmg)
 
 ## Earlier, in 0.2.6.6 β (2026-10-10): all of MATH, read exactly
 
@@ -106,9 +108,9 @@ Each folder of the IDE's own sidebar, with one fact anyone can re-measure from t
 
 **[Download Affine IDE 0.2.7 β](https://affine.earth/download/AffineIDE-0.2.7.dmg)** · [Read Study 56](Study-56-MATH-Read-Exactly) · [Read the research](Frontier-Models-In-Mathematics-Sampled-Or-Sealed) · [download page](https://affine.earth/download/) · [Install wiki](Affine-IDE-Beta) · still beta · Developer ID signed, notarized by Apple and stapled · verify the SHA-256 on the download page.
 
-## Earlier, in 0.2.6.5 β (2026-10-07): the IDE proves itself before it ships, and IceCube's neutrinos are read from the hits
+## Earlier (2026-10-07): the IDE proves itself before it ships, and IceCube's neutrinos are read from the hits
 
-**Affine IDE 0.2.6.5 β went out on 2026-10-07.** It is the first release that could not ship until it had proved itself. Before the roll, a release agent opens every study inside the built app. It reads what is on the screen: which stage drew, whether the frame is lit, what the chat says. It writes all of that into one record. The court on the nine cells grades that record and seals it against the sha256 of the disk image it came from. If one study opens on the wrong stage, Franklin does not sign, and nothing reaches you. The sealed record this release rolled on: 96 of 96 arms over 78 studies, bound to dmg `4daa481b270542b5…`.
+**On 2026-10-07, the IDE introduced pre-roll release proof.** Every release since then ships only after proving itself. Before the roll, a release agent opens every study inside the built app. It reads what is on the screen: which stage drew, whether the frame is lit, what the chat says. It writes all of that into one record. The court on the nine cells grades that record and seals it against the sha256 of the disk image it came from. If one study opens on the wrong stage, Franklin does not sign, and nothing reaches you. The sealed record that 2026-10-07 release rolled on: 96 of 96 arms over 78 studies, bound to dmg `4daa481b270542b5…` (in 0.2.7 β, 121 of 121 arms over 79 studies).
 
 **Study 55 reads IceCube's neutrinos from the hits.** IceCube publishes the light its sensors recorded as calibrated hits: a time, a charge and a sensor for each flash. The IDE reads those published bytes itself, byte for byte, with no float anywhere. It stands the detector's 86 strings in a hologram and lights each event sensor by sensor, in the order its light arrived. It read four published files, 9,749 events and 2,289,821 hits, and every hit joined to its sensor. Each file carries a census seal and an event-index seal, and any laptop re-derives both from the same bytes. The January 2013 run's 71 events seal to `237012b7…`. The Glashow event's 18,135 pulses, on 453 sensors across 30 strings, seal to `68360339…`. IceCube's own published table of 28 events appears beside the hits, labelled as IceCube's reconstruction. Where a neutrino came from, and how much energy it carried, needs reconstruction, the next tier. [Open the study](Study-55-IceCube-Light-In-The-Ice).
 

@@ -122,13 +122,13 @@ Each folder of the IDE's own sidebar, with one fact anyone can re-measure from t
 - **Domain stages** — EUROCONTROL's open 2022 flight list, read in whole minutes, admits 525,541 departures. At the 20 airports with at least 5,000 of them, each airport's floor is the taxi-out time one twentieth of the way up its own sorted record, and the minutes above those floors add up to exactly 1,224,355 across 338,254 departures. [Study 32](Study-32-Taxi-Out-Floor-Court)
 - **Health, finance, chemistry** — The Protein Data Bank's list of entries, as fetched on 2026-08-24, holds 258,616 ids. The protein court reads that list and prints 258,616 in every answer, and 4HHB, whose title at RCSB (theirs) names human deoxyhaemoglobin, is one of them. All nine cells serve the list with the same 1,816,323 bytes. [Study 14](Study-14-Protein-Lattice-Manifold)
 
-**[Download Affine IDE 0.2.6.6 β](https://affine.earth/download/AffineIDE-0.2.6.6.dmg)** · [Read Study 56](Study-56-MATH-Read-Exactly) · [Read the research](Frontier-Models-In-Mathematics-Sampled-Or-Sealed) · [download page](https://affine.earth/download/) · still beta · Developer ID signed, notarized by Apple and stapled · verify the SHA-256 on the download page.
+**[Download Affine IDE 0.2.7 β](https://affine.earth/download/AffineIDE-0.2.7.dmg)** · [Open UUM-8D Calculator](https://affine.earth/language-game/calculator.html) · [Read Study 56](Study-56-MATH-Read-Exactly) · [Read the research](Frontier-Models-In-Mathematics-Sampled-Or-Sealed) · [download page](https://affine.earth/download/) · still beta · Developer ID signed, notarized by Apple and stapled · verify the SHA-256 on the download page.
 
 ---
 
-# Earlier, in 0.2.6.5 β (2026-10-07): the IDE proves itself before it ships, and IceCube's neutrinos are read from the hits
+# Earlier (2026-10-07): the IDE proves itself before it ships, and IceCube's neutrinos are read from the hits
 
-**Affine IDE 0.2.6.5 β went out on 2026-10-07.** It is the first release that could not ship until it had proved itself. Before the roll, a release agent opens every study inside the built app. It reads what is on the screen: which stage drew, whether the frame is lit, what the chat says. It writes all of that into one record. The court on the nine cells grades that record and seals it against the sha256 of the disk image it came from. If one study opens on the wrong stage, Franklin does not sign, and nothing reaches you. The sealed record this release rolled on: 96 of 96 arms over 78 studies, bound to dmg `4daa481b270542b5…`.
+**On 2026-10-07, the IDE introduced pre-roll release proof.** Every release since then ships only after proving itself. Before the roll, a release agent opens every study inside the built app. It reads what is on the screen: which stage drew, whether the frame is lit, what the chat says. It writes all of that into one record. The court on the nine cells grades that record and seals it against the sha256 of the disk image it came from. If one study opens on the wrong stage, Franklin does not sign, and nothing reaches you. The sealed record that 2026-10-07 release rolled on: 96 of 96 arms over 78 studies, bound to dmg `4daa481b270542b5…` (in 0.2.7 β, 121 of 121 arms over 79 studies).
 
 **Study 55 reads IceCube's neutrinos from the hits.** IceCube publishes the light its sensors recorded as calibrated hits: a time, a charge and a sensor for each flash. The IDE reads those published bytes itself, byte for byte, with no float anywhere. It stands the detector's 86 strings in a hologram and lights each event sensor by sensor, in the order its light arrived. It read four published files, 9,749 events and 2,289,821 hits, and every hit joined to its sensor. Each file carries a census seal and an event-index seal, and any laptop re-derives both from the same bytes. The January 2013 run's 71 events seal to `237012b7…`. The Glashow event's 18,135 pulses, on 453 sensors across 30 strings, seal to `68360339…`. IceCube's own published table of 28 events appears beside the hits, labelled as IceCube's reconstruction. Where a neutrino came from, and how much energy it carried, needs reconstruction; at this tier it is not measured. [Open the study](Study-55-IceCube-Light-In-The-Ice).
 
@@ -136,7 +136,7 @@ Each folder of the IDE's own sidebar, with one fact anyone can re-measure from t
 
 **One rule for every study: the same bytes for every observer.** Every number a study shows must come from the substrate's own law, over bytes anyone can fetch, and read the same on every machine. We measured every study against that rule. Study 55 is the first brought into line, and this release leaves out the stage files whose numbers no law computed.
 
-The current build, Affine IDE 0.2.6.6 β, is on the [download page](https://affine.earth/download/).
+The current build, Affine IDE 0.2.7 β, is on the [download page](https://affine.earth/download/).
 
 ---
 

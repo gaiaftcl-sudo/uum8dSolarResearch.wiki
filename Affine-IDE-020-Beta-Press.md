@@ -12,8 +12,9 @@ RENAMED 2026-10-14 — this page was titled "Affine IDE 0.2.6.6 β — the subst
 
 Affine IDE is how UUM-8D language games land on a Mac: domain stages that look like the tools experts already trust, live data on the wire, and a chat that narrates every present and fold in plain language. The court you know — seated next to you.
 
-### What 0.2.7 β brings (2026-10-15)
+### What 0.2.7 β brings (2026-10-16)
 
+- **The Swift 6.4 Scientific, Medical & Engineering Calculator and 4-stage UUM-8D pedagogical pipeline** — 5 wings (Pure Mathematics, Algebra & Quantum; Orbital, Solar, Aviation & Atmospheric; Structural Biology, Genomics & Pharmacology; Clinical Trials, Regulatory & Financial; Craft, Acoustic, Survey & Translation), 17 exact court forms, 7 chapters, and 7 presets (`AffineCalculatorLaw` in `AffineCalculatorPanel` on the Mac, `/language-game/calculator.html` in the browser, and `affine_calculator_court` on all nine cells). Stage 1 refuses decimal floats at the door (`REFUSED_FLOAT`) and splits integer inputs into S⁴ spatial lattice coordinates and C⁴ logical torsion coordinates; Stage 2 runs the Four-Piece Shear Recipe side by side against the IEEE-754 float adversary; Stage 3 toggles Look (`GET`) and Claim (`POST`) to seal a 9-cell Jordan bond; Stage 4 pairs every turn with Franklin's Socratic guide.
 - **The coding agent, and you approve every command** — one agent for Affine IDE for Mac, Affine IDE in the browser and Zed. A proposer suggests an edit and `CodeEditLaw` decides, so a file changes only after the law has applied the edit. Before the agent runs a command, the chat shows it exactly as proposed with the project folder, and **Run** and **Don't Run**; only Run runs it. `/code <task>` in the chat opens the agent on the Mac and in the browser alike, and every edit the agent applies reaches the open tab as one step that Undo gives back.
 - **Zed's command ships in the app** — `affine-acp` is inside the signed Affine IDE, signed on its own and run once at packaging.
 - **New releases announce themselves** — 20 seconds after launch, every 6 hours and on wake, Affine IDE reads the release manifest; a new version shows a banner, and Download and check verifies the size, the SHA-256 and Apple's notarization before Open.
@@ -22,7 +23,7 @@ Affine IDE is how UUM-8D language games land on a Mac: domain stages that look l
 - **Affine IDE in the browser runs the same laws** — the browser build is the same Swift compiled to wasm32: 89 studies and 404 Composite rows answer the same bytes as the Mac, and every court the court client opened now opens in the IDE, its study's stage, ▶ Play and `/tools` in the chat.
 - **The craft court's laws** — 38 exact operations: blend modes, Porter–Duff composites and gradients; tone curves, colour spaces, ICC profiles and scopes; resampling and JPEG; selections and the Pencil; particles and the blur family; coverage, paths, shapes, booleans, the Pathfinder and the fit; and `doc.apply`, the Composite workspace's edit list. Each answers the same bytes on arm64 and wasm32.
 - **affine.earth, one page bar** — every page carries the same bar (Start here · Courts · Studies · Tools · Read · Watch · Affine IDE, then More), each study page takes its title from the catalog, and the site states what Affine.Earth does on every page.
-- **Graded before it ships** — the release regression opens each workspace, fires its rows, runs the agent's two arms and records their digests before Franklin signs off.
+- **Graded before it ships** — the release regression opens each workspace, fires its rows, runs the agent's two arms and records their digests (`121 of 121` arms over 79 studies) before Franklin signs off.
 
 ### What 0.2.6.6 β brought (2026-10-10)
 
