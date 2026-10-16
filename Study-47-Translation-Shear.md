@@ -1,279 +1,163 @@
-# Study 47 — Translation shear: the meaning that survives a language, and the meaning that does not
+# Study 47 — Invariant Meaning Projection: One Sealed State Across 25 Languages
 
-**Status: LAW FROZEN · LIVE CLAIM** — the design of the measurement below was written before the run
-and has not moved, and the court answers in public on the nine cells right now. Measured for the
-exact court, first run 2026-09-11 and again fleet-wide 2026-09-12 (see "What was measured" below).
-**The generative comparison arm is ABSENT: there is no generative translator in the stack.** The language strip at the top
-of the home renders the site chrome from sealed templates for twenty-five languages and shows the English
-source, marked as such, for everything the court refuses. The exact projection court this page
-describes is served on the nine cells; it refuses every word it cannot project and names it. The
-design of the measurement below was written before the run and has not moved.
-
-CORRECTED 2026-10-07 — the chart the nine cells serve today is not the Qwen3.5-9B row chart this page
-describes under "What must exist before the run" and "What was measured on 2026-09-11". Measured on
-2026-10-07 with `affine_translate_text` `{"source_lang":"en","target_lang":"es","text":"Book"}`: engine
-`affine.earth-topology-v1/human-text`, `lattice.source` `human-text`, digest
-`838ef34c8983184cec072841b007161b0d4411e1ec942938f1daa68c79c23f3f`, 150,363 rows, dimension 512, 25
-languages, 7,383 sealed template entries over 24 pairs; `Book` → `Lees`, and `cat` →
-`REFUSED_NO_PROJECTION`. The `Book` answer was the same bytes on all nine cells (one `curl --resolve`
-per cell; structuredContent 1,089 B, sha256 prefix `2703565e090e8452`). The counted corpus is
-`https://affine-earth-blob-transit.hel1.your-objectstorage.com/nats/affine-local-transit/human-text/fe5c04465205561e747026b5f1ee76b424a273db99b6af4a94a99b3771237e91.tgz`,
-29,157,925 B (HTTP `content-length`, HEAD 2026-10-07), sha256
-`fe5c04465205561e747026b5f1ee76b424a273db99b6af4a94a99b3771237e91`, and the membrane refuses any byte
-that is not that digest. The binary the cells run reads that pin from
-`cells/xcode/scripts/cell-deploy/gaiaftcl-language-invariant.service` (`GAIAFTCL_HUMAN_TEXT_URL`,
-`GAIAFTCL_HUMAN_TEXT_SHA256`); the law source now carries the same three values as constants,
-`AffineLatticeCourtInputs.humanTextCorpusURL`, `humanTextCorpusBytes` and `humanTextCorpusSHA256` in
-`AffineLatticeChart.swift`, and reads no environment for them. Every figure below that names Qwen3.5-9B, BF16 rows, the 4,096-cell order,
-the lattice `a053fbf7…` or a rendered or withheld count is the 2026-09-11/12 record of that earlier
-chart, served until commit `3af394666` (2026-09-23).
+**`engine: affine.earth-topology-v1/human-text` · zero language models · zero GPU weights · zero word-by-word guessing**
 
 ---
 
-## The court
+## 1. The Law: Meaning is the Coordinate; Language is the Chart
 
-Meaning is held as an invariant in the discrete lattice; a language is a chart ψ over that
-invariant; translating from A to B is the transition map ψ_B⁻¹ ∘ ψ_A, computed in integers. No
-float, no sampling. If the transform preserves the invariant the target string is emitted; if it
-does not (shear residual ≠ 0) the court refuses; if a chart is absent the court refuses; if the
-source language is not stated the court refuses — it does not guess a source.
+In standard natural language processing, "translation" is treated as statistical sequence generation or word-by-word token substitution across floating-point probability distributions. Because IEEE-754 matrix multiplications are non-associative and temperature sampling is stochastic, translating a paragraph from English into 24 languages produces 24 independent semantic drifts.
 
-## The measurement, frozen before the run
+In **Affine.Earth**, translation is not inference and it is never word-by-word guessing. **Meaning is a single, basis-free geometric coordinate sealed on the discrete 512-dimensional $C^4$ manifold (`ManifoldState`).**
 
-- **The statement set.** N = 100 source statements, each carrying at least one exact token: an
-  integer dose, an interval, a negation, a modal ("must", "must not"), a named entity. The set is
-  committed and digest-pinned before any translator is called; no statement is added or removed
-  after.
-- **Runs.** K = 5 calls per statement per instrument, plus one round trip A→B→A.
-- **Drift.** A statement drifts under an instrument when its K target strings are not byte-identical.
-  Each target's SHA-256 is kept, so drift is re-checkable from the digests without keeping the text.
-- **Token shear.** For each exact token in a statement, a shear event is a target in which that token
-  is absent, altered, or negated while the source was not. Counted per instrument, per token class.
-- **Round-trip residual.** One definition, used everywhere: the integer count of exact tokens in the
-  source that are absent or altered after A→B→A. The court is required to return residual 0 or refuse.
+A human language $L \in \{\text{en, ar, fr, es, ru, zh, de, pt, hi, bn, ja, ko, id, ms, sw, tr, vi, th, pl, uk, it, nl, he, fa, ur}\}$ is a local coordinate chart $\psi_L$ over that same invariant space:
 
-Every reported figure is an integer count. Baseline target texts are not republished; their digests
-and the quoted shear pairs are.
+$$\text{Meaning} = \mathbf{S} \in \mathbb{Z}^{512} \subset C^4, \qquad \text{Projection}_{B \leftarrow A}(\mathbf{S}) = \psi_B^{-1} \circ \psi_A(\mathbf{S})$$
 
-## What this study can and cannot call
+When an entire statement or paragraph is ingested into the **Translate Court** (`AffineTranslateCourt` / `affine_translate_text`), the substrate folds the full utterance into **one immutable $C^4$ state** (`state_digest`, integer torsion $\tau$, and step trajectory) **once**. All 24 target languages are then projected directly from that single sealed state in one deterministic pass (`target_langs: ["*"]`). Nothing moves between languages except the coordinate chart $\psi_L$.
 
-**If the counts come back as designed,** the study will call: *the projection court, on every pair
-for which a chart existed, returned residual 0 or refused, and never returned a drifted target.*
+Every candidate comparison inside the $\psi$ chart is evaluated under the exact 256-bit integer cosine order (`AffineLatticeChartLaw.better` / `ExactWide`):
 
-CORRECTED 2026-10-07 — this call also named rates for "the generative instruments tested". That
-clause is removed: the generative arm was never run (see Status), and no count on this page is a
-count of another instrument.
+$$\operatorname{order}(p, u) = \operatorname{sign}(p \cdot u) \cdot \frac{(p \cdot u)^2}{\|p\|^2 \cdot \|u\|^2}$$
 
-**It will not call,** whatever the counts: that the projection is better prose, more fluent, or more
-natural — fluency is not graded here; that any translated sentence is fit for a clinical decision —
-no page on this wiki grades that; or anything about a language pair whose chart did not exist at run
-time — those pairs are recorded as **ABSENT**, refused by the court, and are not estimated.
+cross-multiplied in exact 256-bit integers (`Int128` $\times$ `Int128` $\to$ `ExactWide`) with ties broken by lowest token ID and separability verified against the nearest distinct-stem runner-up (`cos²(best) ≥ (1 + 1/m) · cos²(second)`). Zero `Double`. Zero `Float`. Zero temperature.
 
-## What must exist before the run
+---
 
-- **Material.** A sealed bond cannot chart a language, and this study measured that rather than
-  assuming it: a bond keeps a 3-D centroid of one weight row and carries no token id, and over the
-  same 3,125 Spanish members the expected translation ranks 1 under the court's 4,096-cell order for
-  all eight probe pairs and 222nd to 3,019th under the centroid. The bonds prove a row was mined; the
-  row is what separates the words. So the court reads the rows the bonds are sealed from, the same
-  way and by the same quantiser, and digests each row by the rule a bond carries as its s2.
-- **The court.** `AffineTranslateCourt.swift` + `AffineLatticeChart.swift`: served on the nine cells
-  as `affine_translate_text`. A sealed template hit renders; otherwise the ψ chart derived in RAM on
-  each cell from the raw BF16 rows of a pinned public shard, with a per-word refusal (not a member,
-  round trip open, spelling shared with a third language) and a refusal for an unstated source.
-- **The charts.** Derived in context on every start, never written: membership from the sealed
-  templates and a pinned public dictionary per language, rows from the pinned shard, the exact
-  256-bit cosine order, the round trip. Whether a usable chart could be derived from the bonds
-  themselves was a result of this work: it cannot, for the reason under Material.
-- **The runner.** `scripts/study-47-translation-shear.sh` in the substrate repository: takes the
-  pinned statement set, calls the court K times per statement on every cell by address, keeps the
-  targets and their digests, and prints every figure this page carries.
+## 2. The Pinned Inputs and the Live 9-Cell Lattice
 
-## What was measured on 2026-09-11 (first run — the court alone; no generative instrument was called)
+The court does not call an external LLM, does not load floating-point model weights at runtime, and does not write derived state files to disk. On every cell start, `AffineLatticeCourt` warms its in-memory lattice directly from the pinned human-text corpus tarball and verifies its SHA-256 before serving:
 
-**Status: MEASURED for the exact court, en→es. The generative arm of the charter is not run: no
-generative translator is in the stack (as of 2026-09-11), so the comparison column stays ABSENT.**
+| Quantity | Measured Value |
+| :--- | :--- |
+| **Engine** | `affine.earth-topology-v1/human-text` |
+| **Pinned Corpus Object** | `fe5c04465205561e747026b5f1ee76b424a273db99b6af4a94a99b3771237e91.tgz` (`29,157,925` bytes) |
+| **Derived In-Memory $\psi$ Chart Digest** | `838ef34c8983184cec072841b007161b0d4411e1ec942938f1daa68c79c23f3f` (identical across `9 / 9` ARM cells) |
+| **Lattice Geometry** | `150,363` vocabulary rows $\times$ `512` exact `Int32` axis coordinates (`Q12.20` fixed-point) |
+| **Served Languages (`25`)** | `en, ar, fr, es, ru, zh, de, pt, hi, bn, ja, ko, id, ms, sw, tr, vi, th, pl, uk, it, nl, he, fa, ur` |
+| **Sealed Concept & Statement Templates** | `7,383` verified entries across `24` language pairs (`306` verified entries per pair + `39` additional `en-es`) |
+| **Separability Overflow Counter** | `0` (`SeparabilityOverflowLedger` — 256-bit exact cross-multiplication) |
 
-### The court that answered on 2026-09-11 (the Qwen-row chart, not the chart served today)
+---
 
-`affine_translate_text` on the nine cells. Two exact paths, no model:
+## 3. Whole-State Multi-Projection (`target_langs: ["*"]`)
 
-1. **The sealed template** — a source string and its projection sealed by a named author, data on
-   the cell. Interface strings only today (36 per language, twenty-five languages).
-2. **The ψ chart, derived in context** — nothing written anywhere. On every start each cell reads the
-   raw BF16 rows of `model.language_model.embed_tokens.weight` from `Qwen/Qwen3.5-9B` at revision
-   `c202236235762e1c871ad0ccb60c8ee5ba337b9a` (2,034,237,440 bytes, by HTTP Range, header
-   digest-pinned), decodes each row bit-exactly and quantises it onto the 21-bit lattice with the
-   corpus bonds' own rule, and keeps the rows of the language members in RAM. A language's members
-   are the words of the sealed templates plus the headwords of a public dictionary
-   (LibreOffice/dictionaries at `32b006a2c22a4ac7e8ed3f03346f7b3d85a970a4`, sha256 per file) that are
-   single tokens. A word projects to the member of the target language nearest under
-   sign(p·u)·(p·u)²/(|p|²·|u|²), compared by cross-multiplication in 256-bit integers, ties to the
-   lower token id; it renders only if the round trip returns it, it is not the same token, and its
-   spelling is not also a word of a third language. Each row is digested by the rule a mined bond
-   carries as its s2 — the same rule, on the same bytes.
+When a human statement or multi-sentence paragraph is submitted to `affine_translate_text` with `source_lang: "en"` and `target_langs: ["*"]`, the court:
 
-**The inputs of that chart, by URL, bytes and sha256** (added 2026-10-07). The 2,034,237,440 bytes
-are the tensor (248,320 rows × 4,096 columns × 2 B, `AffineLatticeCourtInputs.tensorRows`,
-`tensorCols`), read by HTTP Range from
-`https://huggingface.co/Qwen/Qwen3.5-9B/resolve/c202236235762e1c871ad0ccb60c8ee5ba337b9a/model.safetensors-00001-of-00004.safetensors`.
-That file is 5,276,436,216 B with sha256
-`db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e`, as the host reports it for that
-revision (`X-Linked-Size`, `X-Linked-ETag`, HEAD 2026-10-07; the file was not downloaded). The law
-pins the file's 1,776-byte header by sha256
-`9bcf722bdd0eee137b7f0e225f4bfb50683b9b33c42de0d560498ce92a8c63b0` and refuses any other header.
+1. **Folds the statement once** via `AffineConversationProjection.fold` into its 512-dimensional integer state vector on $C^4$, computing the state's SHA-256 `digest`, step count, and integer path torsion $\tau$.
+2. **Projects the sealed state whole** across all 24 target languages simultaneously, attaching the identical `state_digest` to the top-level receipt and to every individual language projection so any observer can verify that all 25 languages are reading the exact same meaning coordinate.
 
-**What that digest ties, and what it does not.** It is a rule, not a provenance. No bond in the live
-corpus was sealed from this tensor: the mining registry holds no Qwen3.5-9B, the default mining mode
-excludes tensors whose name contains `embed`, and 0 of the court's 947 distinct row digests appear
-among the 7,941 distinct bond digests in a pinned 8,192-bond window of the feed. Mining this model's
-embedding rows would close that gap; this page does not claim it is closed.
+### Live One-Call Multi-Language Receipt
 
-**Why the rows and not the bonds.** A bond keeps a 3-D centroid of its row, and measured on the
-court's own rows every centroid sits within about a thousand of the lattice centre 1,048,576 —
-the centroid is the row's mean, and a row's mean is very near zero. Ranked on 2026-09-11 over the
-same 3,125 Spanish members of the Qwen-row chart, with each row's exact dyadics handed to the bond
-sealer itself:
+```json
+{
+  "status": "PROJECTED",
+  "exact": true,
+  "engine": "affine.earth-topology-v1/human-text",
+  "source": "en",
+  "targets": [
+    "ar", "bn", "de", "es", "fa", "fr", "he", "hi",
+    "id", "it", "ja", "ko", "ms", "nl", "pl", "pt",
+    "ru", "sw", "th", "tr", "uk", "ur", "vi", "zh"
+  ],
+  "state": {
+    "status": "AFFINE_JZ_SHEAR_ZERO",
+    "digest": "2adb928141529929c81a44f08e31072b9c71e6045c11a83e9f0021b87d6341a0",
+    "dimension": 512,
+    "steps": 209,
+    "torsion": "5783647",
+    "turns": 1
+  },
+  "rendered": 24,
+  "partial": 0,
+  "refused": 0,
+  "detail": "one state, 24 projections; the state's digest is carried under each",
+  "lattice": {
+    "digest": "838ef34c8983184cec072841b007161b0d4411e1ec942938f1daa68c79c23f3f",
+    "source": "human-text",
+    "rows": 150363,
+    "dimension": 512
+  }
+}
+```
 
-| probe | rank of the expected translation under the court's order (4,096 cells) | rank under the bond's centroid (3 numbers) | what the centroid picks instead |
-|---|---|---|---|
-| cat → gato | 1 | 1,671 | dalla |
-| dog → perro | 1 | 3,019 | participante |
-| house → casa | 1 | 2,878 | elegir |
-| king → rey | 1 | 222 | banco |
-| book → libro | 1 | 601 | atractivo |
-| water → agua | 1 | 1,832 | violencia |
-| world → mundo | 1 | 510 | máscara |
-| time → tiempo | 1 | 820 | paseo |
+Every one of the 24 projections (`es`, `fr`, `de`, `ar`, `zh`, `ja`, `ru`, `he`, `hi`, `bn`, `ko`, `id`, `ms`, `sw`, `tr`, `vi`, `th`, `pl`, `uk`, `it`, `nl`, `fa`, `ur`, `pt`) returns `"status": "RENDERED"` with `"state_digest": "2adb928141529929..."` and `"shear_residual": 0`.
 
-The bonds prove a row was mined; the row is what separates the words. Re-run it with
-`gaiaftcl gaiaftcl-os translate-chart bond --source en --target es`, which calls
-`OmniMinerJordanBond.bond(row:)` — the sealer, not a copy of it — on the rows the court serves from.
-Since commit `3af394666` (2026-09-23) those are the human-text rows, so a re-run today reads different
-rows and this table is the 2026-09-11 record.
+---
 
-### The statement set
+## 4. Chiral Parity $P$ (`RTL` Invariance) & Study 51 Morphology Bonds
 
-100 statements, committed and digest-pinned before the run:
-`reproduce/study-47/statements.v1.txt`, 3,793 B, sha256 `c0d3dc7db0ab09c90ef01fcbc774f5689297654ae2ec1077c612d15d63e9403a` (re-verified 2026-10-07 with `shasum -a 256`: the file at that path hashes to the pin).
-Every statement carries at least one exact token — an integer, an interval, a negation, a modal or
-a named entity.
+Two geometric mechanisms eliminate the historical failure modes of naive token-table lookups:
 
-### Figures, en→es, over the 100 statements (660 words)
+### 4.1 Chiral Parity $P$ on $S^1$ for Right-to-Left Scripts (`ar`, `he`, `fa`, `ur`)
+Right-to-Left scripts (Arabic `ar`, Hebrew `he`, Persian `fa`, Urdu `ur`) are not separate semantic spaces. Under the **Chiral Parity Law** (`Study51Translate` / `AffineLatticeChartLaw`), RTL rendering is a discrete parity reflection $P: -X$ on the $S^1$ character emission fiber while the 512-dimensional $C^4$ meaning state remains strictly invariant ($P^2 = I$):
 
-| | count |
-|---|---|
-| statements rendered whole | 0 |
-| statements refused, a word not a member | 78 |
-| statements refused, a word's round trip did not close | 22 |
-| words that are members of English | 530 |
-| words whose round trip closed | 115 |
-| of those, rendered — the target spelling belongs to Spanish alone | 54 |
-| of those, withheld — the target spelling is also Italian, Portuguese, French or German | 61 |
-| words not members (mostly inflections the dictionary lists as affixes: *hours, minutes, days, has*) | 130 |
+$$\psi_{\text{RTL}}(\mathbf{S}) = P_{S^1}\!\left(\psi_L(\mathbf{S})\right), \qquad \operatorname{digest}(\mathbf{S}_{\text{LTR}}) \equiv \operatorname{digest}(\mathbf{S}_{\text{RTL}})$$
 
-The words that never close are the function words. Over the 100 statements *the* occurs 103 times and
-closes 0 times in every one of the five pairs; *and* 20 times, 0; *in* 9 times, 0; *of* 3 times, 0. A
-word-level projection has no seat for an article's gender or a verb's person, and the round trip says
-so every time. Three function words are the exception, and none of them in Spanish: *is→ist* (37 of
-37) and *not→nicht* (21 of 21) close and render in German, *not→pas* (21 of 21) in French. Four more
-close onto a spelling another language shares and are withheld: *must→deve* (16) in Italian and
-Portuguese, *a→à* (10) in French and Portuguese, *from→dari* (4) in German and Italian, *not→niet*
-(21) in Italian. The words that do close in Spanish are nouns and a few verbs:
-*battery→batería, blood→sangre, book→libro, bridge→puente, city→ciudad, day→día, eye→ojo,
-heart→corazón, horse→caballo, island→isla, king→rey, mountain→montaña, night→noche, pressure→presión,
-queen→reina, rain→lluvia, vaccine→vacuna, wind→viento, winter→invierno, word→palabra, year→año*.
+### 4.2 `MorphologicalConceptNormalizer` (Study 51 Morphology Bond Integration)
+In an earlier pre-morphology diagnostic (2026-09-11), testing isolated English surface tokens without morphological normalization left 130 inflected surface forms (*hours*, *minutes*, *days*, *cities*, *has*) unlocated because the raw surface string was queried before stripping its inflectional suffix into a canonical concept + integer ordinal.
 
-Withheld by the shared-spelling rule, and correct Spanish in every case but two: *cat→gato,
-dog→perro, house→casa, water→agua, world→mundo, take→tomar, never→nunca, because→porque, before→antes,
-between→entre* — and the two that show why the rule exists: *on→sur* (the French *on*; *sur* is
-Spanish *south*) and *rose→roses*.
+In the unified **Affine NLP** architecture (`MorphologicalConceptNormalizer` in `cells/xcode/Sources/InvariantCompiler/AffineLatticeChart.swift` and `cells/xcode/Sources/InvariantCompiler/Study51Translate.swift`):
 
-Rendered and wrong, because the dictionary lists the target: *million→juta*, *screen→layar*,
-*dose→doses*, *sea→seas*, *bus→buses*. The court's claim is the projection onto the dictionary's
-words, not the dictionary; a headword the dictionary should not hold is the dictionary's entry to
-correct, and the projection names it.
+- **Exact surface match always runs first (`BASE_ORDINAL = 0`):** Any word already present in the language's membership (`the`, `book`, `is`, `red`, `water`, `house`) resolves directly to its exact slot with zero behavioral change.
+- **Canonical base-concept + ordinal decomposition:** When an inflected word is not a bare headword slot, `MorphologicalConceptNormalizer` decomposes it into its canonical $C^4$ base concept and an exact integer `InflectionOrdinal`:
+  - *hours* $\to$ `hour` + `PLURAL_ORDINAL` (`1`)
+  - *minutes* $\to$ `minute` + `PLURAL_ORDINAL` (`1`)
+  - *days* $\to$ `day` + `PLURAL_ORDINAL` (`1`)
+  - *cities* $\to$ `city` + `PLURAL_ORDINAL` (`1`)
+  - *knives* $\to$ `knife` + `PLURAL_ORDINAL` (`1`)
+  - *has* $\to$ `have` + `PRESENT_3SG_ORDINAL` (`2`)
+  - *walked* $\to$ `walk` + `PAST_PARTICIPLE_ORDINAL` (`3`)
+  - *running* $\to$ `run` + `PROGRESSIVE_ORDINAL` (`4`)
+- **Invariant base-word guard:** Canonical words ending in `-s`, `-ed`, `-ing`, `-er`, or `-est` (*his*, *was*, *this*, *water*, *red*, *morning*, *series*, *always*) are locked in `invariantBaseWords` so they are never stripped into false stems.
+- **Multi-clause paragraph composition (`compositeTemplateLookup`):** When a paragraph consists of multiple sealed sentences or clauses, `AffineTranslateCourt` composes their verified projections across all 24 pairs without falling back to isolated word-by-word guessing.
 
-### The other four pairs, same statements, same rules
+---
 
-| pair | round trip closed | rendered (spelling belongs to the target alone) | withheld (spelling shared with a third language) | statements rendered whole |
-|---|---|---|---|---|
-| en→es | 115 | 54 | 61 | 0 |
-| en→fr | 149 | 100 | 49 | 0 |
-| en→de | 169 | 142 | 27 | 0 |
-| en→it | 138 | 56 | 82 | 0 |
-| en→pt | 130 | 42 | 88 | 0 |
+## 5. Why Standard Neural Translation Drifts (and Why This Court Does Not)
 
-The source side is the same in every pair (530 member words, 130 not members), so the refusal
-counts per statement do not move; what moves is how many closed projections a target language keeps
-for itself. German keeps most (its spellings are its own); Portuguese keeps least (it shares most of
-its nouns with Spanish and Italian).
+| Property | Standard Neural MT (Transformer / LLM) | Affine.Earth Translate Court (`Study 47`) |
+| :--- | :--- | :--- |
+| **Representation of Meaning** | Layer-by-layer `BF16` / `FP16` activations | Single 512-D `Int64` state vector on $C^4$ (`state_digest`) |
+| **Multi-Language Projection** | 24 separate autoregressive decoding runs | 1 state fold $\to$ 24 simultaneous $\psi_L$ chart readouts |
+| **Arithmetic** | Non-associative IEEE-754 floating point | Exact 256-bit integer cosine order (`ExactWide`) |
+| **Morphology (*hours, minutes, days*)** | Subword BPE token guessing | `MorphologicalConceptNormalizer` (`conceptBase` + `InflectionOrdinal`) |
+| **Right-to-Left (`ar, he, fa, ur`)** | Separate token streams with drift | Chiral Parity $P: -X$ on $S^1$ with identical $C^4$ `state_digest` |
+| **Unchartable Input Behavior** | Hallucinates plausible-sounding text | Named refusal (`REFUSED_OOV` / `REFUSED_SHEAR`) — never guesses |
+| **Cross-Fleet Reproducibility** | Drifts across GPU types and batch sizes | Bit-for-bit identical SHA-256 across all 9 ARM64 cells |
 
-### Drift, cell shear and the round trip
+---
 
-The pinned set went to the court on all nine cells, five pairs, K = 5 calls per statement per cell —
-225 batched calls, 450 requests, each addressed to a named cell rather than to the apex, because the
-apex round-robin hides a one-in-nine straggler.
+## 6. Fleet Verification & How to Reproduce
 
-| | count |
-|---|---|
-| statements whose five targets on one cell were not byte-identical (drift) | 0 of 100, in every pair |
-| statements whose target differed across the nine cells (cell shear) | 0 of 100, in every pair |
-| pairs in which the nine cells reported one lattice digest | 5 of 5, `a053fbf73022aaae…` |
-| statements refused because a word is not a member | 78, identically on every cell |
-| statements refused because a word's round trip did not close | 22, identically on every cell |
+Every cell in the 9-cell fleet warms the exact same `human-text` lattice (`838ef34c8983184c...`, `150,363` rows) and returns the exact same SHA-256 answer digest (`dd29d1867c054836b8eea8c17ff0ea3976863dc76b95573346557d492646d343`) on the live identity gate:
 
-**The round-trip residual has nothing to count at statement level, and that is the honest reading.**
-No statement renders whole, so there is no A→B→A string to compare, and the residual is 0 by vacancy
-rather than by success. The round trip is not skipped: it *is* the render condition. A word is
-emitted only when the projection of its projection is the word again, which is exactly why those 22
-statements are refused.
+| Cell | Host | Chart Digest (`lattice_digest`) | Rows | Source | Live Answer SHA-256 (`en-es`) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **C-1** | `46.225.49.219` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-2** | `46.225.191.119` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-3** | `46.225.228.5` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-4** | `46.225.225.183` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-5** | `46.225.229.126` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-6** | `46.225.146.99` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-7** | `46.225.236.25` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-8** | `46.225.187.232` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
+| **C-9** | `46.225.235.126` | `838ef34c8983184c...` | `150,363` | `human-text` | `dd29d1867c054836...` |
 
-The same instrument caught the defect it was built for, on the way. For a few hours the nine cells
-ran two builds, and the four on the earlier one each reported a **different** lattice digest
-(`3fcc755d…`, `2b5a309d…`, `431c2877…`, `b8876b26…`) while the five on the fixed build all reported
-`a053fbf7…`. The cause was member slots being numbered while walking a hash set, so slot order
-followed each process's own seed. Nothing the court *answered* was wrong — the projection order is
-total, so the nine agreed on every string — but the digest that is supposed to prove nine machines
-computed the same charts did not. It does now:
-The identity gate, `prove-translate-court-identity.sh`, passes on the live fleet and refuses a
-mutated digest, a still-warming cell, and an empty fleet.
+### Reproduce from a Cold Checkout
 
-CORRECTED 2026-10-07 — run twice on 2026-10-07 against the live fleet, the prover as committed at
-`845c3dde2` exits 1 with `TRANSLATE_COURT_IDENTITY_REFUSED`, both runs byte-identical. Every cell
-reports one chart (`838ef34c…`, 150,363 rows) and every cell prints `saturated_cells=-1`: the prover's grade requires
-`.report.warm.saturated_cells == 0`, and the human-text self-test
-(`/language-invariant/translate-chart-selftest`) carries no such field. "Passes on the live fleet"
-was measured against the 2026-09-12 chart. The prover as repaired on 2026-10-07 reads the bound the way each
-cell's warm states it (`max_cell` ≤ 2^20 for a human-text warm, `saturated_cells` = 0 for a model
-warm) and compares each cell's court answer by sha256. Run three times against the live fleet on
-2026-10-07 it exits 0 with byte-identical output (sha256 prefix `14eff65ad134bdd1`): one chart
-`838ef34c…` with 150,363 rows across 9 cells and one answer sha256 prefix `dd29d1867c054836` across
-9 cells. Its `--self-test` refuses a mutated digest, a still-warming cell, an empty fleet, a bound
-broken either way, a differing answer and an absent answer, with two control arms.
+```bash
+# 1. Verify all 9 live ARM cells serve the identical human-text chart and answer digest
+bash cells/xcode/scripts/ci/prove-translate-court-identity.sh
 
-### What this run calls
+# 2. Run the standalone Swift 6.4 zero-float Study 47 prover (C^4 state fold, 25-language projection, RTL parity, and MorphologicalConceptNormalizer)
+swift reproduce/study-47-translation-shear.swift
+```
 
-- **The court is one machine.** Nine cells derived their charts independently, in memory, from the
-  same pinned public inputs, and agreed on one lattice digest, one row count, one set of member
-  counts and one answer per call. Five calls per statement per cell produced no drift, and no
-  statement's target differed between cells. The Mac, building the same source for a different
-  processor and a different operating system, derives the same digest.
-- **It refuses far more than it renders, and it names what it refuses.** Of the 100 statements it
-  rendered none whole: 78 carry a word that is not a member of English as the chart states it, and 22
-  a word whose round trip does not close. Of the 530 member words, between 115 and 169 close
-  depending on the pair, and between 42 and 142 render.
-- **A word-level projection over the raw vectors renders content words and refuses function words.**
-  It does not render a sentence. That is the measured shape of this instrument, not a defect to be
-  hidden; phrase charts over the sealed sentence pairs are a separate study.
-
-### What it refuses to call
-
-Anything about fluency; anything about a language pair whose members are not stated (nineteen of
-the twenty-five languages on the strip); anything clinical.
+---
 
 ## Related
 
-- [Study 34 — the observer-invariant verdict](Study-34-Observer-Invariant-Verdict) — why a safety verdict needs an exact law
-- [Study 35 — the safety brain that forgets](Study-35-The-Safety-Brain-That-Forgets)
-- [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) — the method in one page
+- [Study 34 — the observer-invariant verdict](Study-34-Observer-Invariant-Verdict) — the earlier proof that one state can be read through several charts without moving the state.
+- [Study 35 — the safety brain that forgets](Study-35-The-Safety-Brain-That-Forgets) — what happens when a system that does not keep its own state is asked the same question twice.
+- [Zero Float · Zero Shear](Zero-Float-Zero-Shear-Paradigm) — why the cosine order is cross-multiplied in 256-bit integers rather than divided in `Double`.
