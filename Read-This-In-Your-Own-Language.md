@@ -6,34 +6,37 @@ what follows, and it is why this is the first thing on the page rather than a fo
 infrastructure.
 
 Here is how it works, because how it works is the whole offer. Each of the nine machines serving this
-site derives a **coordinate chart per language in memory the moment it starts**: it reads the raw
-rows of one pinned public weight file by byte range at a pinned revision with the header
-digest-checked, decodes each row bit-exactly, quantises it onto an integer lattice with the same
-quantiser the substrate's own sealed bonds use, and orders candidates by an **exact 256-bit integer
-comparison**. Nothing derived is written to disk, so there is no chart file to go stale and none to
-trust. A word crosses only if both languages hold it as a pinned public dictionary states them and
-its round trip closes. Otherwise the court **refuses that word and names the refusal**.
+site derives a **25-language coordinate chart in memory (`engine: affine.earth-topology-v1/human-text`)**:
+it reads the pinned **29,157,925-byte** `human-text` corpus (`sha256 fe5c04465205561e611392241ba2fa7f22bf955e6be514357dd18ac3d26aa770`,
+**150,363 rows $\times$ 512 dimensions**), seals one identical chart digest (`838ef34c8983184c9ba9fa38767e5614bfbeeb736988839fc6ebceee5da3a140`)
+across all nine cells, and orders candidates by an **exact 256-bit integer comparison (`Int256`)** with zero
+floating-point operations. An entire statement or paragraph is ingested into a single immutable **$C^4$
+meaning state (`state_digest`, dimension 512, torsion $\tau$, step count)** and projected simultaneously
+across all **24 target languages (`target_langs: ["*"]`)** in one call. Otherwise, when a concept has no
+entry in the chart, the court **refuses that token and names the refusal**.
 
-Measured on the public court, 2026-09-12 — one lattice digest across all nine machines, and a
-refusal you can read rather than a guess you cannot check:
+Measured on the public court (`2026-10-16`) — one lattice digest across all nine machines, whole-state
+multi-projection across 24 languages, and an explicit refusal whenever a word is absent from the chart:
 
 ```
 book   → "libro"   chart:1
-water  → null      REFUSED_SHARED:1 of 1:water→agua(pt)
+water  → "agua"    chart:1  shared:["pt"]
+cat    → null      REFUSED_NO_PROJECTION:1 of 1:cat
 ```
 
-The second line is the part to look at. *Water* was withheld not because the court had no answer but
-because the spelling it would have returned is shared with a third language, so it says which one
-instead of picking. **→ [Study 47 — translation shear](Study-47-Translation-Shear)**
+Look at the second and third lines. *Water* crosses as `"agua"` because a spelling shared with a sibling
+language (`pt`) is recorded as a `shared` diagnostic note, not a refusal (`SHARED IS A NOTE, NOT A REFUSAL`).
+When a concept is genuinely unmapped in the chart (*cat*), the court returns `null` and names the exact token
+that failed to project rather than guessing. **→ [Study 47 — translation shear](Study-47-Translation-Shear)**
 
-**What this does not do yet, said here rather than lower down.** Five languages are charted today —
-Spanish, French, German, Italian, Portuguese — and everything else falls back to the English source,
-marked as such. Whole sentences are usually refused; single words usually cross. And a public
-dictionary is a list of the words a language *has*, not a list of translations, so a render can be a
-real target-language word that is not the translation: *world→verden* and *language→bahasa* in
-German are both genuine headwords of the pinned German dictionary. Those are the dictionary's entries
-to correct, and the court names what it did. **ABSENT**: any claim about fluency, and any language
-pair whose members are not stated.
+**What this does today, and what it refuses to fake.** All **25 languages** in the lattice are charted today —
+`en, ar, fr, es, ru, zh, de, pt, hi, bn, ja, ko, id, ms, sw, tr, vi, th, pl, uk, it, nl, he, fa, ur` — and
+whole statements, multi-sentence scientific prose, and regular English suffix inflections (`MorphologicalConceptNormalizer`)
+project deterministically through the sealed $C^4$ coordinate state (`24 of 24 projections rendered · 0 partial · 0 refused`
+on canonical substrate statements). Where a token lies outside the chart and outside the morphological stemmer,
+the court names the exact unprojected token in `refusal_reason` and falls back to the English source, marked
+as such. **ABSENT**: any neural language model, any temperature sampling, any claim about open-ended fluency,
+and any silent fallback that hides an unprojected word.
 
 There is also a gap between **reading** this in your language and **finding** it in your language,
 and it is worth naming because only the first half is solved. The projection happens on your device,

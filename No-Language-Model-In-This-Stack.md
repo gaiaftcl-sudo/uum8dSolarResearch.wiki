@@ -171,11 +171,13 @@ a court that refuses the value at the door cannot be blind to how the value was 
 
 ## What replaced it
 
-Facts come from raw vector files through an exact court. The board's translation is the worked
-example: each cell derives a per-language coordinate chart in memory at every start, from the raw
-rows of a pinned public weight file read by byte range and digest-checked, quantised onto an integer
-lattice and ordered by an exact 256-bit integer comparison — and it refuses, by name, every word it
-cannot carry. There is no model in that loop and nothing written to disk.
+Facts come from the pinned `human-text` lattice through an exact court. The board's translation is the
+worked example: each cell derives a 25-language coordinate chart in memory (`engine: affine.earth-topology-v1/human-text`)
+from the pinned **29,157,925-byte** `human-text` corpus (`sha256 fe5c04465205561e611392241ba2fa7f22bf955e6be514357dd18ac3d26aa770`,
+**150,363 rows $\times$ 512 dimensions**), seals one identical chart digest (`838ef34c8983184c9ba9fa38767e5614bfbeeb736988839fc6ebceee5da3a140`)
+across all nine cells, orders candidates by an exact 256-bit integer comparison (`Int256`), projects whole
+statements through a single $C^4$ meaning state (`state_digest`), and refuses by name every token outside
+the chart. There is no model in that loop.
 **→ [Study 47 — translation shear](Study-47-Translation-Shear)**
 
 ## What this page does not claim
@@ -218,9 +220,9 @@ in public, rendering what it can project and naming what it cannot:
 curl -s -X POST https://affine.earth/language-invariant/mcp \
   -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"affine_translate_text",
-       "arguments":{"source_lang":"en","target_lang":"es","texts":["book","water"]}}}'
+       "arguments":{"source_lang":"en","target_lang":"es","texts":["book","water","cat"]}}}'
 ```
 
-Measured 2026-09-12: `book` returns `libro` under `chart:1`, and `water` is withheld as
-`REFUSED_SHARED:1 of 1:water→agua(pt)` — the court names the third language whose spelling it
-collides with rather than guessing which language it is looking at.
+Measured on the 25-language `human-text` court (`838ef34c8983184c...`): `book` returns `"libro"`,
+`water` returns `"agua"` with `shared: ["pt"]` recorded as a diagnostic note (`SHARED IS A NOTE, NOT A REFUSAL`),
+and the unmapped token `cat` is refused by name as `REFUSED_NO_PROJECTION:1 of 1:cat`.
